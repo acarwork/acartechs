@@ -102,8 +102,8 @@ function withAdReviewCleanup(html) {
   }
 
   const style = `<style id="acartechs-ad-review-cleanup">
-.acartechs-topbar,.acartechs-nav,.acartechs-nav-list .sub-menu{position:relative;z-index:40}
-.acartechs-nav-list .sub-menu{z-index:60!important}
+.acartechs-topbar,.acartechs-nav,.acartechs-nav-list,.acartechs-nav-list>.menu-item{position:relative;z-index:40}
+.acartechs-nav-list .sub-menu{position:absolute;z-index:60!important}
 .acartechs-login-modal,.acartechs-modal-card{z-index:10050!important}
 .acartechs-arcade-banner,.acartechs-arcade-thumb{position:relative;z-index:8}
 .acartechs-adsense-shell{position:relative!important;z-index:1!important;clear:both}

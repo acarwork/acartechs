@@ -116,8 +116,8 @@ const DYNAMIC_HEAD = `
 .acartechs-news-feed article a,.acartechs-trending-list a,.acartechs-feature-slide a{transition:transform .25s ease,box-shadow .25s ease}
 .acartechs-news-feed article:hover a,.acartechs-trending-list a:hover{transform:translateY(-2px)}
 .acartechs-fresh-pill{display:none!important}
-.acartechs-topbar,.acartechs-nav,.acartechs-nav-list .sub-menu{position:relative;z-index:40}
-.acartechs-nav-list .sub-menu{z-index:60!important}
+.acartechs-topbar,.acartechs-nav,.acartechs-nav-list,.acartechs-nav-list>.menu-item{position:relative;z-index:40}
+.acartechs-nav-list .sub-menu{position:absolute;z-index:60!important}
 .acartechs-login-modal,.acartechs-modal-card{z-index:10050!important}
 .acartechs-arcade-banner,.acartechs-arcade-thumb,.acartechs-arcade-banner-cta{position:relative;z-index:8}
 .acartechs-adsense-shell{position:relative!important;z-index:1!important;clear:both;margin:28px 0}
