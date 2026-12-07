@@ -42,6 +42,8 @@ SKIP_DIRS = {
     "sinema-dizi",
     "haberler",
     "uygulamalar",
+    "rehberler",
+    "uygulama-notlari",
     "hakkimizda",
     "iletisim",
     "gizlilik-politikasi",

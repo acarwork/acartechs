@@ -5,132 +5,36 @@ on:
     branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: acartechs-production
+  cancel-in-progress: false
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-
-      - name: Publish worker and keep existing assets
+      - name: Check deployment credentials
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          ACCOUNT_ID: "943b6417a91c0820d429a959d657f723"
         run: |
-          set -euo pipefail
-          AUTH="Authorization: Bearer ${CLOUDFLARE_API_TOKEN}"
-          API="https://api.cloudflare.com/client/v4/accounts/${ACCOUNT_ID}"
-
-          curl -fsS -H "$AUTH" "$API/workers/scripts" -o scripts.json
-          SCRIPT_NAME=$(python3 - <<'PY'
-          import json
-          data=json.load(open("scripts.json"))
-          if not data.get("success"):
-              raise SystemExit(data)
-          names=[item["id"] for item in data["result"]]
-          print("scripts:", ", ".join(names), file=__import__("sys").stderr)
-          for name in ("acartechs-git", "acartechs"):
-              if name in names:
-                  print(name)
-                  break
-          else:
-              raise SystemExit("worker name not found")
-          PY
-          )
-          echo "Worker: $SCRIPT_NAME"
-          BASE="$API/workers/scripts/${SCRIPT_NAME}"
-
-          curl -fsS -H "$AUTH" "$BASE/deployments" -o deployments.json
-          python3 - <<'PY'
-          import json
-          data=json.load(open("deployments.json"))
-          if not data.get("success"):
-              raise SystemExit(data)
-          deployments=data["result"]["deployments"]
-          version=deployments[0]["versions"][0]["version_id"]
-          open("previous-version.txt","w").write(version)
-          print("previous", version)
-          PY
-
-          rollback() {
-            local prev
-            prev=$(cat previous-version.txt)
-            echo "Rolling back to $prev"
-            cat > rollback.json <<EOF
-          {"strategy":"percentage","versions":[{"percentage":100,"version_id":"${prev}"}]}
-          EOF
-            curl -sS -X POST "$BASE/deployments" \
-              -H "$AUTH" \
-              -H "Content-Type: application/json" \
-              --data @rollback.json
-          }
-          trap 'if [ -f uploaded.ok ]; then rollback; fi' ERR
-
-          upload() {
-            local meta="$1"
-            curl -sS -X PUT "$BASE" \
-              -H "$AUTH" \
-              -F "metadata=@${meta};type=application/json" \
-              -F "worker.js=@src/worker.js;type=application/javascript+module" \
-              -o upload.json
-            python3 - <<'PY'
-          import json, sys
-          data=json.load(open("upload.json"))
-          print(json.dumps({k: data.get(k) for k in ("success","errors","messages")}, indent=2)[:4000])
-          sys.exit(0 if data.get("success") else 1)
-          PY
-          }
-
-          cat > metadata.json <<'EOF'
-          {
-            "main_module": "worker.js",
-            "compatibility_date": "2026-06-23",
-            "keep_assets": true,
-            "keep_bindings": ["assets"],
-            "bindings": [{ "type": "assets", "name": "ASSETS" }],
-            "assets": {
-              "config": {
-                "html_handling": "auto-trailing-slash",
-                "not_found_handling": "404-page",
-                "run_worker_first": true
-              }
-            },
-            "annotations": {
-              "workers/message": "Fix nav submenu position and keep existing assets"
-            }
-          }
-          EOF
-
-          if ! upload metadata.json; then
-            echo "Retry without explicit asset config"
-            cat > metadata-retry.json <<'EOF'
-          {
-            "main_module": "worker.js",
-            "compatibility_date": "2026-06-23",
-            "keep_assets": true,
-            "keep_bindings": ["assets"],
-            "bindings": [{ "type": "assets", "name": "ASSETS" }],
-            "annotations": {
-              "workers/message": "Fix nav submenu position and keep existing assets"
-            }
-          }
-          EOF
-            upload metadata-retry.json
+          if [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "::error::CLOUDFLARE_API_TOKEN is missing. Configure the existing account deployment token before publishing."
+            exit 1
           fi
-          touch uploaded.ok
-
-          sleep 8
-          curl -fsS "https://acartechs.com/?menu-check=$(date +%s)" -o home.html
-          python3 - <<'PY'
-          html=open("home.html", encoding="utf-8", errors="replace").read()
-          needle=".acartechs-nav-list .sub-menu{position:absolute;z-index:60!important}"
-          checks={
-              "menu-absolute": needle in html,
-              "nav": "Ana Sayfa" in html and "Teknoloji" in html,
-              "indir": 'href="/indir/"' in html,
-              "article": "acartechs-home" in html or "acartechs-page" in html,
-          }
-          print(checks)
-          if not all(checks.values()):
-              raise SystemExit(1)
-          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh archive feed
+        run: python scripts/export_live_feed.py
+      - name: Publish worker and static assets
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: "943b6417a91c0820d429a959d657f723"
+          wranglerVersion: "4.111.0"
+          command: deploy
