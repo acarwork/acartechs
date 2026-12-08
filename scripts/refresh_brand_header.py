@@ -24,6 +24,7 @@ for p in [*PUBLIC.rglob('index.html'),PUBLIC/'404.html']:
  s=p.read_text('utf-8')
  if '/assets/magazine/site.css' not in s:continue
  main=s.index('<main');prefix=s[:main];rest=s[main:]
+ if 'tabindex=' not in rest[:rest.index('>')]:rest=rest.replace('<main','<main tabindex="-1"',1)
  # Everything between the skip link and main is the shared site header.
  skip=re.search(r'<a class="skip".*?</a>',prefix,re.S)
  if not skip:continue
