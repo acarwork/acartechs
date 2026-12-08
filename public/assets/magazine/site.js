@@ -11,3 +11,6 @@ input.addEventListener('input',()=>{clearTimeout(timer);timer=setTimeout(search,
 
 // Keep the current category visible inside the horizontal mobile menu.
 {const nav=document.querySelector(".nav"),active=nav?.querySelector("[aria-current=page]");if(active&&nav.scrollWidth>nav.clientWidth){nav.scrollLeft=Math.max(0,active.offsetLeft-nav.offsetLeft-(nav.clientWidth-active.offsetWidth)/2);}}
+
+// Reuse category pictograms in the news filters without changing button labels.
+document.querySelectorAll('[data-filter]').forEach(button=>{const slug=button.dataset.filter==='all'?'':button.dataset.filter;const link=document.querySelector('.nav a[href="/'+(slug?slug+'/':'')+'"]');const icon=link?.querySelector('svg');if(icon&&!button.querySelector('svg')){button.prepend(icon.cloneNode(true));button.style.setProperty('--category-color',link.style.getPropertyValue('--category-color'));}});
