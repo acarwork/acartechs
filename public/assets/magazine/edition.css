@@ -181,3 +181,7 @@
 @media(min-width:1025px){.content-layout>.sidebar{position:sticky;top:24px;align-self:start}}
 
 .filter-category-link{display:inline-block;color:#0869b4;font-weight:650;text-decoration:underline;text-underline-offset:3px;padding:8px 0}
+
+/* Preserve the complete editorial image inside every image frame. */
+.photo img,.mini-story img,.article-cover{object-fit:contain;object-position:center}
+.feature:hover>.photo img,.card:hover .photo img{transform:none}
