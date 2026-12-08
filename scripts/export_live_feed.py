@@ -23,6 +23,8 @@ from html import unescape
 from pathlib import Path
 
 TR = timezone(timedelta(hours=3))
+WORKER = Path(__file__).resolve().parents[1] / 'src' / 'worker.js'
+REDIRECT_PATHS = {a for a, b in re.findall(r"\['(/[^']+)', '(/[^']+)'\]", WORKER.read_text(encoding='utf-8'))} if WORKER.exists() else set()
 
 SKIP_DIRS = {
     "assets",
@@ -148,7 +150,7 @@ def guess_category(slug: str, html: str) -> tuple[str, str]:
 
 def parse_article(path: Path) -> dict | None:
     slug = path.parent.name
-    if slug in SKIP_DIRS or slug.startswith("."):
+    if slug in SKIP_DIRS or slug.startswith(".") or f'/{slug}/' in REDIRECT_PATHS:
         return None
 
     try:

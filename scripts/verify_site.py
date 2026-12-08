@@ -3,6 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import json,re,xml.etree.ElementTree as ET
+from export_live_feed import REDIRECT_PATHS
 PUBLIC=Path(__file__).resolve().parents[1]/'public'
 class Page(HTMLParser):
  def __init__(self,s):super().__init__();self.h1=0;self.ids=[];self.refs=[];self.canonical=[];self.feed(s)
@@ -18,6 +19,7 @@ count=0;articles=0
 for p in PUBLIC.rglob('index.html'):
  s=p.read_text('utf-8')
  if '/assets/magazine/site.css' not in s:continue
+ if '/'+p.parent.name+'/' in REDIRECT_PATHS:continue
  count+=1;x=Page(s);assert x.h1==1,(p,'h1',x.h1);assert len(x.canonical)==1,(p,'canonical');assert len(x.ids)==len(set(x.ids)),(p,'duplicate ids');assert '\ufffd' not in s,p
  assert not re.search(r'<meta name="robots" content="[^"]*noindex',s),p
  assert 'Tasarım önizlemesi' not in s,p

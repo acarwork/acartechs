@@ -294,6 +294,7 @@ const DYNAMIC_BODY = `
 `;
 
 function normalizePath(pathname) {
+  if (pathname?.endsWith('/index.html')) pathname = pathname.slice(0, -10);
   if (!pathname || pathname === '/') {
     return '/';
   }
@@ -317,7 +318,13 @@ function redirectForPath(pathname) {
   if (normalized.startsWith('/author/')) {
     return '/';
   }
-  return REDIRECTS.get(normalized) || null;
+  let target = REDIRECTS.get(pathname) || REDIRECTS.get(normalized) || null;
+  const visited = new Set([normalized]);
+  while (target && REDIRECTS.has(target) && !visited.has(target)) {
+    visited.add(target);
+    target = REDIRECTS.get(target);
+  }
+  return target;
 }
 
 function withSearchNoindex(html) {
@@ -349,7 +356,7 @@ function withPolicyStylesheet(html) {
 }
 
 function withDynamicPolish(html) {
-  if (html.includes("/assets/magazine/site.css")) return html;
+  if (html.includes("/assets/magazine/site.css") || html.includes('<canvas id="game"')) return html;
   if (html.includes('id="acartechs-dynamic-js"')) {
     return withCorporateNav(withPolicyStylesheet(html));
   }
