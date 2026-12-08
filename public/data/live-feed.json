@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:37:00+03:00",
+  "updatedAt": "2026-12-08T16:41:56+03:00",
   "items": [
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -10,7 +10,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "Google’ın aralık paketinde renk ayarları, önizleme aşamasındaki ses yayını ve ek koruma seçenekleri var.",
-      "image": "/assets/magazine/mobil.svg"
+      "image": "/assets/magazine/android-december.svg"
     },
     {
       "id": "chrome-bellek-kullanimi-performans-rehberi",
@@ -32,7 +32,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "GitHub’ın kasım sürümleri özetinde tarayıcı ve uzak ortam desteği öne çıkıyor; bazı özellikler önizlemede.",
-      "image": "/assets/magazine/yazilim.svg"
+      "image": "/assets/magazine/copilot-november.svg"
     },
     {
       "id": "windows-11-depolama-alani-temizleme-rehberi",
@@ -54,7 +54,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "Xbox’ın aralık listesinde oyunların tarihleri kadar platform ve abonelik katmanları da farklılaşıyor.",
-      "image": "/assets/magazine/oyun.svg"
+      "image": "/assets/magazine/gamepass-december.svg"
     },
     {
       "id": "github-copilot-vs-code-temmuz-2026-guncellemelerini-yayimladi",

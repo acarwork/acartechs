@@ -13,7 +13,11 @@ for p in PUBLIC.rglob('index.html'):
   continue
  title=unescape(re.search(r'<title>(.*?)</title>',s).group(1));desc=re.search(r'<meta name="description" content="([^"]*)"',s).group(1)
  article=parse_article(p) if p.parent!=PUBLIC else None
- image=urljoin(origin,article['image'] if article and article['image'] else '/assets/magazine/teknoloji.svg')
+ image_path=article['image'] if article and article['image'] else '/assets/magazine/brand-cover.png'
+ if image_path.endswith('.svg'):
+  raster=image_path[:-4]+'.png'
+  image_path=raster if (PUBLIC/raster.lstrip('/')).exists() else '/assets/magazine/brand-cover.png'
+ image=urljoin(origin,image_path)
  s=re.sub(r'<meta (?:property="og:[^"]+"|name="twitter:[^"]+")[^>]*>','',s)
  s=re.sub(r'<script type="application/ld\+json" data-magazine-schema>.*?</script>','',s,flags=re.S)
  s=re.sub(r'<meta name="google-adsense-account"[^>]*>','',s)

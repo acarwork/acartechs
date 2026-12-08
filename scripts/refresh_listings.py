@@ -9,7 +9,8 @@ by_id={x['id']:x for x in items}
 def meta(x):return f'<div class="meta"><a class="category" href="/{x["category"]}/">{escape(x["categoryLabel"])}</a>'+ (f'<time datetime="{x["date"]}">{x["date"]}</time>' if x['date'] else '<span>Arşiv</span>')+'</div>'
 def card(x,cls='card',heading='h3',excerpt=True):
  image=x['image'] or '/assets/magazine/'+x['category']+'.svg'
- return f'<article class="{cls}" data-post data-category="{x["category"]}"><a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" loading="lazy"></a><div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
+ loading='loading="eager" fetchpriority="high"' if 'feature-main' in cls else 'loading="eager"' if cls=='feature' else 'loading="lazy"'
+ return f'<article class="{cls}" data-post data-category="{x["category"]}"><a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" {loading}></a><div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
 p=PUBLIC/'index.html';s=p.read_text('utf-8')
 featured=[by_id[x] for x in ['android-17-aralik-2026-guncellemesi','github-copilot-vs-code-kasim-2026-yenilikleri','xbox-game-pass-aralik-2026-takvimi']]
 briefs=[by_id[x] for x in ['windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','openai-bilim-icin-yapay-zeka-hamlesini-buyuttu-2-bin-arastirmaciya-codex-destegi']]
