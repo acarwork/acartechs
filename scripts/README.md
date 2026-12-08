@@ -45,3 +45,10 @@ python scripts/export_live_feed.py --check
 `refresh_tools.py` rebuilds the six tool pages and application directory. Run metadata refresh afterwards. `publish_updates.py` contains the three reviewed December updates; it is not an automatic news scraper. Keep source links, original dates and summaries accurate when adding content.
 
 For browser integration tests (requires Python Playwright and Pillow), serve `public` on localhost port 8789 and run `python scripts/test_tools_browser.py`. This exercises real image conversion, PDF merging and text extraction, OCR, search and responsive layouts. OCR/PDF dependencies require internet access. Cloudflare's Git integration deploys the main branch; verify the new pages after deployment.
+
+
+### PDF document exports and live verification
+
+The PDF tool creates real Office Open XML DOCX and XLSX packages from extracted page text using `office-export.js`. It does not reconstruct the original PDF layout or table columns. Excel cells store literal text, including leading equals signs; long page text is split across rows without exceeding cell limits.
+
+`python scripts/test_office_exports.py` exercises browser downloads and validates them with independent python-docx and openpyxl readers. Install those test-only dependencies alongside Playwright when running the integration suite. `python scripts/verify_live.py` checks all canonical pages, games, deployment asset hashes, the search index, redirects and the 404 page against the checkout. Run it after Cloudflare reports the new main build is ready.

@@ -12,7 +12,7 @@ TOOLS = [
  ('format-donusturucu','Görsel format dönüştürücü','PNG, JPEG ve WebP görsellerini tarayıcınızda dönüştürün.'),
  ('gorsel-sikistirici','Görsel sıkıştırıcı','Kaliteyi ve en büyük kenarı seçerek görsel boyutunu azaltın.'),
  ('pdf-birlestirici','PDF birleştirici','PDF dosyalarını seçin, sıralayın ve tek dosya olarak indirin.'),
- ('pdf-word-excel-donusturucu','PDF’den metin ve tablo çıkar','Metin içeren PDF sayfalarını TXT veya CSV olarak indirin.'),
+ ('pdf-word-excel-donusturucu','PDF’den Word, Excel ve metin çıkar','PDF metnini DOCX, XLSX, TXT veya CSV olarak indirin.'),
  ('gorselden-metne-ocr','Görselden metne OCR','Türkçe ve İngilizce görsellerdeki yazıları düzenlenebilir metne çevirin.'),
 ]
 
@@ -47,7 +47,7 @@ for slug,title,desc in TOOLS:
  elif slug=='pdf-birlestirici':
   body=form(slug,file('application/pdf,.pdf',True)+'<ol data-files class="tool-files"></ol><button type="button" data-clear>Listeyi temizle</button>'+button('PDF’leri birleştir'),privacy+' En az iki PDF, toplam en fazla 100 MB. Şifreli veya bozuk dosyalar desteklenmez. Dosyaların sırasını listedeki düğmelerle değiştirebilirsiniz.')
  elif slug=='pdf-word-excel-donusturucu':
-  body=form(slug,file('application/pdf,.pdf')+'<label>Çıktı<select name="format"><option value="txt">Düz metin (.txt)</option><option value="csv">Sayfa ve metin tablosu (.csv)</option></select></label>'+button('Metni çıkar'),privacy+' En fazla 25 MB ve 300 sayfa. Bu araç Word/Excel düzenini yeniden oluşturmaz; her sayfanın metnini çıkarır. CSV’de her sayfa bir satırdır. Taranmış belgeler için OCR aracını kullanın.')
+  body=form(slug,file('application/pdf,.pdf')+'<label>Çıktı<select name="format"><option value="docx">Word belgesi (.docx)</option><option value="xlsx">Excel çalışma kitabı (.xlsx)</option><option value="txt">Düz metin (.txt)</option><option value="csv">Sayfa ve metin tablosu (.csv)</option></select></label>'+button('Dosyayı hazırla'),privacy+' En fazla 25 MB ve 300 sayfa. Metin aktarılır; PDF’nin özgün sayfa düzeni ve tabloları yeniden kurulmaz. Word’de sayfalar ayrı bölümler olarak, Excel ve CSV’de sayfa numarası ve metin sütunları olarak aktarılır. Taranmış belgeler için OCR aracını kullanın.')
  else:
   body=form(slug,file('image/png,image/jpeg,image/webp')+button('Metni oku')+'<label>Çıkarılan metin<textarea name="text" rows="10"></textarea></label><button type="button" data-copy>Metni kopyala</button><button type="button" data-save>TXT indir</button>',privacy+' İlk kullanımda OCR motoru ve dil dosyaları indirilir; internet bağlantısı gerekir. En fazla 15 MB. Sonucu kontrol edin: küçük, eğik veya bulanık yazılarda tanıma hataları olabilir.')
  page(slug,title,desc,body+'<p><a href="/uygulamalar/">Tüm araçlara dön →</a></p>')
