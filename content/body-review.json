@@ -2102,5 +2102,29 @@
     "sources": [],
     "reviewed": "2026-12-08",
     "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
+  },
+  "samsung-temmuz-2026-galaxy-unpacked-icin-yeni-katlanabilir-donemini-isaret-etti": {
+    "intro": "Samsung, 8 Temmuz 2026 tarihli resmî davetinde Galaxy Unpacked etkinliğini 22 Temmuz’da Londra’da düzenleyeceğini duyurdu. Davette yeni Galaxy cihazları ve katlanabilir ürün ailesi öne çıkarıldı.",
+    "sections": [
+      [
+        "Duyurulan tarih ve yayın kanalları",
+        "Samsung Newsroom’daki davette canlı yayının Birleşik Krallık yaz saatiyle 14.00’te başlayacağı belirtildi. Samsung.com, Samsung Newsroom ve Samsung’un YouTube kanalı yayın adresleri olarak listelendi. Bu yazı, söz konusu etkinlik öncesi davetin arşiv özetidir."
+      ],
+      [
+        "Davet hangi ürün bilgilerini içeriyordu?",
+        "Duyuru, yeni Galaxy cihazlarında akıllı yetenekler ile farklı cihaz biçimlerinin bir araya getirileceğini ifade ediyordu. Katlanabilir kategoriye doğrudan atıf yapılmasına karşın davette model isimleri, ölçüler, işlemci, kamera veya batarya özellikleri açıklanmıyordu. Daha ince gövde ya da belirli bir çoklu görev özelliği bu metinden doğrulanamaz."
+      ],
+      [
+        "Davet ile ürün duyurusu arasındaki fark",
+        "Etkinlik tarihi ve yayın kanalları davetle duyurulan bilgilerdir. Teknik özellik, satış fiyatı ve bölgesel erişim gibi ayrıntılar için ilgili ürünün resmî tanıtım ve destek sayfaları esas alınır. İlk yayın tarihi korunmuştur; metin 8 Aralık 2026’da davetteki bilgilerle sınırlandırılarak gözden geçirilmiştir."
+      ]
+    ],
+    "sources": [
+      [
+        "Samsung Newsroom · 8 Temmuz 2026 etkinlik daveti",
+        "https://news.samsung.com/global/invitation-galaxy-unpacked-july-2026-a-new-shape-unfolds"
+      ]
+    ],
+    "reviewed": "2026-12-08"
   }
 }

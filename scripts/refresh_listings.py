@@ -14,15 +14,20 @@ def card(x,cls='card',heading='h3',excerpt=True):
  return f'<article class="{cls}{" no-cover" if not image else ""}" data-post data-category="{x["category"]}">'+photo+f'<div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
 p=PUBLIC/'index.html';s=p.read_text('utf-8')
 featured=[by_id[x] for x in ['android-17-aralik-2026-guncellemesi','github-copilot-vs-code-kasim-2026-yenilikleri','xbox-game-pass-aralik-2026-takvimi']]
-briefs=[by_id[x] for x in ['windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','openai-bilim-icin-yapay-zeka-hamlesini-buyuttu-2-bin-arastirmaciya-codex-destegi']]
+guide_ids={'windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','ofis-bilgisayari-alirken-nelere-dikkat-edilmeli'}
+briefs=[x for x in items if x['id'] not in guide_ids and x['id'] not in {y['id'] for y in featured}][:3]
 front=card(featured[0],'feature feature-main','h2')+'<div class="front-side">'+''.join(card(x,'feature','h2',False) for x in featured[1:])+'</div><aside class="front-right"><h2>Editörün seçtikleri</h2>'+''.join(f'<article class="brief">{meta(x)}<h3><a href="{x["url"]}">{escape(x["title"])}</a></h3></article>' for x in briefs)+'</aside>'
 s=re.sub(r'(<div class="front-grid">).*?(</section>)',lambda m:m.group(1)+front+'</div>'+m.group(2),s,count=1,flags=re.S)
 s=s.replace('Siteden seçtiklerimiz','Gündem')
-s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in items[:10])+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
+lead_ids={x['id'] for x in featured+briefs}|guide_ids
+feed_items=[x for x in items if x['id'] not in lead_ids][:10]
+s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in feed_items)+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
 labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi'}
 sections=[]
+used_ids=lead_ids|{x['id'] for x in feed_items}
 for cat,label in labels.items():
- group=[x for x in items if x['category']==cat][:2]
+ group=[x for x in items if x['category']==cat and x['id'] not in used_ids][:2]
+ used_ids.update(x['id'] for x in group)
  minis=''
  for x in group:
   thumb=f'<a href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(x["image"],quote=True)}" alt="" width="90" height="67" loading="lazy"></a>' if x['image'] else ''
@@ -32,6 +37,10 @@ s=re.sub(r'<div class="category-grid wrap".*?</main>',lambda m:'<div class="cate
 guides=[by_id[x] for x in ['windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi']]
 guide_cards=''.join(card(x,'guide-card','h3') for x in guides)
 s=re.sub(r'<section class="guide-band".*?</section>',lambda m:'<section class="guide-band"><div class="wrap"><div class="section-label"><h2>Rehberler</h2><a href="/rehberler/">Tüm rehberler →</a></div><div class="guide-grid">'+guide_cards+'</div></div></section>',s,flags=re.S)
+# Practical guides are already present in the sidebar; avoid a second guide band.
+s=re.sub(r'<section class="guide-band".*?</section>','',s,flags=re.S)
+s=re.sub(r'<section class="side-panel"><h2>İlgi alanını seç</h2>.*?</section>','',s,flags=re.S)
+s=s.replace('Bilgisayar · Haber','Bilgisayar · Rehber')
 p.write_text(s,'utf-8')
 head=s[:s.index('<main')];foot=s[s.index('<footer'):]
 head=re.sub(r'<title>.*?</title>','<title>Haber arşivi · Acartechs</title>',head)

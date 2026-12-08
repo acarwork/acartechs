@@ -172,3 +172,12 @@
 
 /* Long source URLs and technical identifiers must wrap on narrow article pages. */
 .article-text{overflow-wrap:anywhere}
+
+/* Search continuation remains distinct from the close action. */
+.site-search-results>.search-more{float:none;display:block;width:100%;margin-top:22px;background:#126bb5;border-color:#126bb5;color:#fff;font-weight:650;min-height:46px}
+.site-search-results>.search-more[hidden]{display:none}
+.search-list p{font-size:16px}
+
+@media(min-width:1025px){.content-layout>.sidebar{position:sticky;top:24px;align-self:start}}
+
+.filter-category-link{display:inline-block;color:#0869b4;font-weight:650;text-decoration:underline;text-underline-offset:3px;padding:8px 0}
