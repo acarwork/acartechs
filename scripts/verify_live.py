@@ -41,7 +41,7 @@ def main():
   for task in as_completed(tasks):
    try:checked.append(task.result())
    except Exception as e:errors.append({'url':tasks[task],'error':str(e)})
- assets=['assets/magazine/site.js','assets/magazine/site.css','assets/magazine/tools.js','assets/magazine/tools.css','assets/magazine/office-export.js','assets/magazine/chrome-ram-guide.webp','assets/magazine/windows-storage-guide.webp']
+ assets=['assets/magazine/edition.css','assets/magazine/site.js','assets/magazine/site.css','assets/magazine/tools.js','assets/magazine/tools.css','assets/magazine/office-export.js','assets/magazine/chrome-ram-guide.webp','assets/magazine/windows-storage-guide.webp']
  for asset in assets:
   try:
    status,data=fetch(BASE+'/'+asset);expected=(PUBLIC/asset).read_bytes()
