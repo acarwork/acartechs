@@ -274,7 +274,7 @@ def export_feed(public: Path, out: Path, limit: int = 500, write: bool = True) -
         if item:
             items.append(item)
 
-    items.sort(key=lambda x: x["_sort"], reverse=True)
+    items.sort(key=lambda x: (-x["_sort"], x["id"]))
     items = items[:limit]
     for it in items:
         it.pop("_sort", None)

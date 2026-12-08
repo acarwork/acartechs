@@ -7,7 +7,7 @@ PUBLIC=Path(__file__).resolve().parents[1]/'public'
 LABELS={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi'}
 home=(PUBLIC/'index.html').read_text('utf-8');head=home[:home.index('<main')];footer=home[home.index('<footer'):]
 items=[x for p in PUBLIC.glob('*/index.html') if (x:=parse_article(p))]
-items.sort(key=lambda x:x['_sort'],reverse=True)
+items.sort(key=lambda x:(-x['_sort'],x['id']))
 def card(x,i):
  image=x['image'] or '/assets/magazine/'+x['category']+'.svg'
  meta=f'<div class="meta"><a class="category" href="/{x["category"]}/">{escape(x["categoryLabel"])}</a><time datetime="{x["date"]}">{x["date"]}</time></div>' if x['date'] else ''

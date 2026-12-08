@@ -4,7 +4,7 @@ from html import escape
 import re
 from export_live_feed import parse_article
 PUBLIC=Path(__file__).resolve().parents[1]/'public'
-items=[x for p in PUBLIC.glob('*/index.html') if (x:=parse_article(p))];items.sort(key=lambda x:x['_sort'],reverse=True)
+items=[x for p in PUBLIC.glob('*/index.html') if (x:=parse_article(p))];items.sort(key=lambda x:(-x['_sort'],x['id']))
 by_id={x['id']:x for x in items}
 def meta(x):return f'<div class="meta"><a class="category" href="/{x["category"]}/">{escape(x["categoryLabel"])}</a>'+ (f'<time datetime="{x["date"]}">{x["date"]}</time>' if x['date'] else '<span>Arşiv</span>')+'</div>'
 def card(x,cls='card',heading='h3',excerpt=True):
@@ -17,6 +17,16 @@ front=card(featured[0],'feature feature-main','h2')+'<div class="front-side">'+'
 s=re.sub(r'(<div class="front-grid">).*?(</section>)',lambda m:m.group(1)+front+'</div>'+m.group(2),s,count=1,flags=re.S)
 s=s.replace('Siteden seçtiklerimiz','Gündem')
 s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in items[:10])+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
+labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi'}
+sections=[]
+for cat,label in labels.items():
+ group=[x for x in items if x['category']==cat][:2]
+ minis=''.join(f'<article class="mini-story"><a href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(x["image"],quote=True)}" alt="" width="90" height="67" loading="lazy"></a><div><h3><a href="{x["url"]}">{escape(x["title"])}</a></h3><time datetime="{x["date"]}">{x["date"]}</time></div></article>' for x in group)
+ sections.append(f'<section class="category-section"><h2><a href="/{cat}/">{label}<span>Tümünü gör</span></a></h2>{minis}</section>')
+s=re.sub(r'<div class="category-grid wrap".*?</main>',lambda m:'<div class="category-grid wrap">'+''.join(sections)+'</div></main>',s,flags=re.S)
+guides=[by_id[x] for x in ['windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi']]
+guide_cards=''.join(card(x,'guide-card','h3') for x in guides)
+s=re.sub(r'<section class="guide-band".*?</section>',lambda m:'<section class="guide-band"><div class="wrap"><div class="section-label"><h2>Rehberler</h2><a href="/rehberler/">Tüm rehberler →</a></div><div class="guide-grid">'+guide_cards+'</div></div></section>',s,flags=re.S)
 p.write_text(s,'utf-8')
 head=s[:s.index('<main')];foot=s[s.index('<footer'):]
 head=re.sub(r'<title>.*?</title>','<title>Haber arşivi · Acartechs</title>',head)
