@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-08T22:41:15+03:00",
+  "updatedAt": "2026-12-08T23:34:45+03:00",
   "items": [
+    {
+      "id": "kasim-2026da-en-cok-ziyaret-edilen-siteler",
+      "title": "Kasım 2026’da en çok ziyaret edilen siteler: Türkiye ve dünya",
+      "url": "/kasim-2026da-en-cok-ziyaret-edilen-siteler/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-08",
+      "iso": "2026-12-08T23:28:00+03:00",
+      "excerpt": "Similarweb’in Kasım 2026 sıralaması: Türkiye ve dünyada en çok ziyaret edilen siteler, sosyal ağ, yapay zekâ ve alışveriş kategorileriyle karşılaştırıldı.",
+      "image": ""
+    },
     {
       "id": "android-17-aralik-2026-guncellemesi",
       "title": "Android 17’nin aralık güncellemesi: renkler, Auracast ve yeni güvenlik seçenekleri",
