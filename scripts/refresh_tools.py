@@ -25,7 +25,7 @@ def page(slug,title,desc,body):
  h = h.replace('</head>','<link rel="stylesheet" href="/assets/magazine/tools.css"><script defer src="/assets/magazine/tools.js"></script></head>')
  # Search must search site content, not the tool's form fields.
  h = h.replace('Listedeki içeriklerde ara','Sitede ara')
- out = h+f'<main id="main" class="wrap tools-page"><nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/uygulamalar/">Uygulamalar ve araçlar</a></nav><h1>{title}</h1><p class="tool-lead">{desc}</p>'+body+'</main>'+footer
+ out = h+f'<main id="main" class="wrap tools-page"><nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/uygulamalar/">Araçlar ve uygulamalar</a></nav><h1>{title}</h1><p class="tool-lead">{desc}</p>'+body+'</main>'+footer
  (PUBLIC/slug).mkdir(exist_ok=True)
  (PUBLIC/slug/'index.html').write_text(out,encoding='utf-8')
 
@@ -60,6 +60,9 @@ LIMITS={
  'pdf-word-excel-donusturucu':'En fazla 25 MB / 300 sayfa. Metin katmanı gerekir; özgün sayfa düzeni ve tablolar yeniden kurulmaz.',
  'gorselden-metne-ocr':'PNG, JPEG, WebP; en fazla 15 MB. Türkçe ve İngilizce. İlk kullanımda motor ve dil dosyaları indirilir.'
 }
-cards=''.join(f'<article class="tool-card"><h3><a href="/{s}/">{t}</a></h3><p>{d}</p><p class="tool-card-limit">{LIMITS[s]}</p></article>' for s,t,d in TOOLS)
-page('uygulamalar','Araçlar ve uygulamalar','Dosya, görsel ve metin işleriniz için araçlar; mini oyunlar ve indirilen uygulamalar.', '<section aria-labelledby="browser-tools"><h2 id="browser-tools">Tarayıcı araçları</h2><p class="tool-note">Dosyalar bu tarayıcıda işlenir; sunucuya yüklenmez. PDF ve OCR araçları ilk kullanımda gerekli kütüphaneleri internetten indirir.</p><div class="tools-grid">'+cards+'</div><p class="tool-note">Taranmış PDF’de metin seçilemiyorsa sayfayı görsel olarak kaydedip <a href="/gorselden-metne-ocr/">görselden metne OCR</a> aracını kullanabilirsiniz.</p></section><section class="tool-box"><h2>Mini oyunlar</h2><p>İndirmeden tarayıcıda oynanan arcade ve bulmaca oyunları.</p><a href="/mini-oyunlar/">Mini oyunları keşfet →</a></section><section class="tool-box"><h2>İndirilen uygulama</h2><h3>Sayfa Kitap Okuyucu</h3><p>Windows’a kurulan PDF ve EPUB kitap okuyucusu.</p><a href="/indir/">Sayfa Kitap özellikleri ve indirme →</a></section>')
+def tool_card(slug,title,description):
+ help_link='<p class="tool-note"><a href="/gorselden-metne-ocr/">Taranmış sayfa görselleri için OCR aracını kullanın →</a></p>' if slug=='pdf-word-excel-donusturucu' else ''
+ return f'<article class="tool-card"><h3><a href="/{slug}/">{title}</a></h3><p>{description}</p><p class="tool-card-limit">{LIMITS[slug]}</p>{help_link}</article>'
+cards=''.join(tool_card(s,t,d) for s,t,d in TOOLS)
+page('uygulamalar','Araçlar ve uygulamalar','Dosya, görsel ve metin işleriniz için araçlar; mini oyunlar ve indirilen uygulamalar.', '<section aria-labelledby="browser-tools"><h2 id="browser-tools">Tarayıcı araçları</h2><p class="tool-note">Dosyalar bu tarayıcıda işlenir; sunucuya yüklenmez. PDF ve OCR araçları ilk kullanımda gerekli kütüphaneleri internetten indirir.</p><div class="tools-grid">'+cards+'</div></section><section class="tool-box"><h2>Mini oyunlar</h2><p>İndirmeden tarayıcıda oynanan arcade ve bulmaca oyunları.</p><a href="/mini-oyunlar/">Mini oyunları keşfet →</a></section><section class="tool-box"><h2>İndirilen uygulama</h2><h3>Sayfa Kitap Okuyucu</h3><p>Windows’a kurulan PDF ve EPUB kitap okuyucusu.</p><a href="/indir/">Sayfa Kitap özellikleri ve indirme →</a></section>')
 print(f'Built {len(TOOLS)} tools and the applications directory')
