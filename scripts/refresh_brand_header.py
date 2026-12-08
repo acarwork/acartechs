@@ -6,12 +6,17 @@ from export_live_feed import parse_article
 
 PUBLIC=Path(__file__).resolve().parents[1]/'public'
 LABELS={'':'Ana Sayfa','yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi','uygulamalar':'Uygulamalar','rehberler':'Rehberler'}
+ICONS=["M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9", "M12 3v18M3 12h18M5 5l14 14M5 19 19 5M8 3h8v18H8z", "M7 2h10v20H7zM10 18h4", "M3 4h18v13H3zM8 21h8M12 17v4", "m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16", "M8 3h8v5h5v8h-5v5H8v-5H3V8h5zM9 9h6v6H9z", "M7 8h10c3 0 5 11 2 11l-4-4H9l-4 4C2 19 4 8 7 8ZM7 10v4m-2-2h4m6-1h.1m3 2h.1", "M3 7h18v14H3zM3 7l3-5h5L8 7m6 0 3-5h4l-3 5", "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z", "M12 5C8 2 4 3 2 4v16c3-2 7-2 10 0 3-2 7-2 10 0V4c-3-1-7-2-10 1Zm0 0v15"]
+ACCENTS=['#087dd1','#7953d4','#008b83','#3472c8','#b45a20','#087d9e','#a442a9','#c24563','#277c54','#906626']
+def nav_icon(slug):
+ i=list(LABELS).index(slug)
+ return f'<svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{ICONS[i]}"/></svg>'
 TOOLS={'pdf-birlestirici','pdf-word-excel-donusturucu','format-donusturucu','gorsel-sikistirici','gorselden-metne-ocr','kelime-karakter-sayici'}
 items=[x for p in PUBLIC.glob('*/index.html') if (x:=parse_article(p))]
 items.sort(key=lambda x:(-x['_sort'],x['id']))
 
 def header(active,category):
- nav=''.join(f'<a href="/{slug+"/" if slug else ""}"'+(' class="active" aria-current="page"' if active==slug else '')+f'>{label}</a>' for slug,label in LABELS.items())
+ nav=''.join(f'<a href="/{slug+"/" if slug else ""}"'+(' class="active" aria-current="page"' if active==slug else '')+f' style="--category-color:{ACCENTS[list(LABELS).index(slug)]}">{nav_icon(slug)}<span>{label}</span></a>' for slug,label in LABELS.items())
  headlines=[x for x in items if not category or x['category']==category][:2]
  pulse=''.join(f'<a href="{x["url"]}">{escape(x["title"])}</a>' for x in headlines)
  return f'''<div class="utility"><div class="wrap"><span>Teknoloji, yazılım ve dijital kültür</span><span><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a></span></div></div>
