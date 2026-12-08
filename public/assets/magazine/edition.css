@@ -107,3 +107,49 @@
 @media(max-width:1120px){.nav{gap:6px}.nav>a{padding-inline:11px}.nav-shell{position:relative}.nav-shell::after{content:'';position:absolute;right:0;top:0;bottom:0;width:24px;background:linear-gradient(90deg,transparent,#fff);pointer-events:none}}
 @media(max-width:760px){.nav{min-height:62px;font-size:12px}.nav>a{gap:6px;padding:11px 10px}.nav-icon{width:17px;height:17px}}
 @media(prefers-reduced-motion:reduce){.nav>a{transition:none}}
+
+/* Comfortable reading sizes throughout the magazine. */
+.utility{font-size:12px}
+.nav{font-size:15px}
+.nav>a{gap:8px;padding:12px 10px}
+.nav-icon{width:19px;height:19px}
+.masthead .header-search input{font-size:16px}
+.header-actions{font-size:15px}
+.pulse-links{font-size:14px;line-height:1.5}
+.pulse-label,.pulse-all{font-size:12px}
+.meta,.card .meta{font-size:13px;line-height:1.5}
+.front-side .meta,.brief .meta{font-size:12px}
+.feature-main p{font-size:16px;line-height:1.7}
+.front-side h2{font-size:20px;line-height:1.4}
+.brief h3{font-size:18px;line-height:1.45}
+.card h3{font-size:22px;line-height:1.4}
+.card p{font-size:16px;line-height:1.7}
+.filters button{font-size:14px}
+.breadcrumb,.source-note,.article-note{font-size:14px}
+.footer-top{font-size:15px}
+@media(max-width:1120px){.nav{gap:7px}.nav>a{padding-inline:12px}}
+@media(max-width:760px){
+ .utility .wrap{font-size:12px}
+ .nav{font-size:14px;min-height:66px}
+ .nav>a{padding:13px 11px}
+ .nav-icon{width:19px;height:19px}
+ .masthead .header-search input{font-size:16px}
+ .header-actions .tools-link{font-size:14px}
+ .pulse-links{font-size:13px}
+ .pulse-label{font-size:11px}
+ .front-side h2{font-size:18px;line-height:1.4}
+ .front-side .meta{font-size:12px}
+ .meta,.card .meta{font-size:12px}
+ .card h3{font-size:20px;line-height:1.4}
+ .feature-main p{font-size:16px;line-height:1.7}
+ .guide-copy h3{font-size:20px}
+ .guide-copy p{font-size:15px}
+}
+@media(max-width:440px){
+ .card h3{font-size:19px}
+ .card .meta{font-size:12px}
+ .front-side{grid-template-columns:1fr}
+ .front-side h2{font-size:21px}
+ .front-side .photo{aspect-ratio:1.9}
+ .guide-copy h3{font-size:19px}
+}
