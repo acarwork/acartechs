@@ -182,6 +182,12 @@
 
 .filter-category-link{display:inline-block;color:#0869b4;font-weight:650;text-decoration:underline;text-underline-offset:3px;padding:8px 0}
 
-/* Preserve the complete editorial image inside every image frame. */
-.photo img,.mini-story img,.article-cover{object-fit:contain;object-position:center}
-.feature:hover>.photo img,.card:hover .photo img{transform:none}
+/* Match these text-heavy covers to their original proportions without padding. */
+.photo:has(img[src$="github-copilot-app-available-to-all.jpg"]),
+.photo:has(img[src$="chatgpt-openai-yapay-zeka-asistani.png"]){aspect-ratio:auto}
+.photo img[src$="github-copilot-app-available-to-all.jpg"],
+.photo img[src$="chatgpt-openai-yapay-zeka-asistani.png"]{height:auto;object-fit:cover;transform:none}
+.feature:hover>.photo img[src$="github-copilot-app-available-to-all.jpg"],
+.card:hover .photo img[src$="github-copilot-app-available-to-all.jpg"],
+.feature:hover>.photo img[src$="chatgpt-openai-yapay-zeka-asistani.png"],
+.card:hover .photo img[src$="chatgpt-openai-yapay-zeka-asistani.png"]{transform:none}
