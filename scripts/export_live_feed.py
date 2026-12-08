@@ -47,6 +47,8 @@ SKIP_DIRS = {
     "indir",
     "uygulamalar",
     "hakkimizda",
+    "kunye",
+    "yayin-ilkeleri",
     "iletisim",
     "gizlilik-politikasi",
     "cerez-politikasi",
@@ -281,15 +283,27 @@ def export_feed(public: Path, out: Path, limit: int = 500, write: bool = True) -
     for it in items:
         it.pop("_sort", None)
 
+    tools = []
+    for slug in ['kelime-karakter-sayici', 'format-donusturucu', 'gorsel-sikistirici', 'pdf-birlestirici', 'pdf-word-excel-donusturucu', 'gorselden-metne-ocr']:
+        tool_path = public / slug / 'index.html'
+        if not tool_path.exists():
+            continue
+        text = tool_path.read_text(encoding='utf-8')
+        title = re.search(r'<h1[^>]*>(.*?)</h1>', text, re.S)
+        description = re.search(r'<meta name="description" content="([^"]+)"', text)
+        if title and description:
+            tools.append({'id': slug, 'title': clean(title.group(1)), 'url': f'/{slug}/', 'category': 'uygulamalar', 'categoryLabel': 'Araç', 'date': '', 'excerpt': clean(description.group(1)), 'image': ''})
+
     payload = {
         "updatedAt": datetime.now(TR).isoformat(timespec="seconds"),
         "items": items,
+        "tools": tools,
     }
 
     if out.exists():
         try:
             previous = json.loads(out.read_text(encoding="utf-8"))
-            if previous.get("items") == items:
+            if previous.get("items") == items and previous.get("tools") == tools:
                 payload["updatedAt"] = previous.get("updatedAt", payload["updatedAt"])
         except (OSError, json.JSONDecodeError):
             pass
@@ -342,10 +356,13 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.check:
         try:
-            old_items = json.loads(old).get("items") if old else None
+            old_data = json.loads(old) if old else {}
+            old_items = old_data.get("items")
         except json.JSONDecodeError:
             old_items = None
-        if old_items != payload["items"]:
+            old_data = {}
+        old_tools = old_data.get("tools")
+        if old_items != payload["items"] or old_tools != payload["tools"]:
             print("live-feed items drifted", file=sys.stderr)
             return 1
     return 0

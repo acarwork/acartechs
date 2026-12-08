@@ -350,6 +350,7 @@ ARTICLES = {
 }
 
 KUNYE_HTML = """
+<p class="article-note">Son güncelleme: <time datetime="2026-12-08">8 Aralık 2026</time></p>
 <p>Acartechs’in yayın ve iletişim bilgileri.</p>
 <table><tbody>
 <tr><td><strong>Yayın adı</strong></td><td>Acartechs</td></tr>
@@ -365,6 +366,7 @@ KUNYE_HTML = """
 """
 
 YAYIN_HTML = """
+<p class="article-note">Son güncelleme: <time datetime="2026-12-08">8 Aralık 2026</time></p>
 <p>Acartechs, teknoloji gelişmelerini Türkçe ve anlaşılır bir dille aktarır. Haber, kullanım rehberi ve yorumun amacı metinde açıkça belirtilir.</p>
 <h2>İçerik ve kaynaklar</h2>
 <ul><li>Haberlerde mümkün olduğunda resmî duyuru, ürün belgesi veya araştırmanın aslına bağlantı verilir.</li><li>Duyurulan bilgi, beklenti ve yorum birbirinden ayrılır. Kaynağın açıklamadığı özellikler kesin bilgi olarak sunulmaz.</li><li>İçeriğin uzunluğu konuya göre belirlenir. Aynı bilgiyi tekrarlayan paragraflar yerine konuya ilişkin somut ayrıntılara yer verilir.</li><li>Rehberlerde kullanılan cihaz, sürüm veya hizmete göre değişebilecek adımlar ve sınırlar belirtilir.</li></ul>

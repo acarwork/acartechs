@@ -58,7 +58,7 @@ def main():
    assert hashlib.sha256(data).digest()==hashlib.sha256(expected).digest(),(asset,'deployed content differs')
   except Exception as e:errors.append({'asset':asset,'error':str(e)})
  try:
-  _,data=fetch(BASE+'/data/live-feed.json');assert json.loads(data)['items']==json.loads((PUBLIC/'data/live-feed.json').read_text('utf-8'))['items'],'live search index drift'
+  _,data=fetch(BASE+'/data/live-feed.json');assert all(json.loads(data).get(key)==json.loads((PUBLIC/'data/live-feed.json').read_text('utf-8')).get(key) for key in ['items','tools']),'live search index drift'
  except Exception as e:errors.append({'index':str(e)})
  redirects=dict(re.findall(r"\['(/[^']+)', '(/[^']+)'\]",(ROOT/'src/worker.js').read_text('utf-8')));opener=build_opener(NoRedirect)
  for source,target in redirects.items():

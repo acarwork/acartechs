@@ -16,9 +16,9 @@ def pdf(name,text):
 async def main():
     a=pdf('first.pdf','ACARTECHS FIRST PAGE');b=pdf('second.pdf','SECOND PAGE')
     img=Image.new('RGB',(1000,350),'white');draw=ImageDraw.Draw(img);font=ImageFont.truetype('C:/Windows/Fonts/arial.ttf',54);draw.text((40,100),'ACARTECHS TEST 123',font=font,fill='black');image=OUT/'sample.png';img.save(image)
-    errors=[];checks=[]
+    errors=[];checks=[];requests=[]
     async with async_playwright() as p:
-        browser=await p.chromium.launch();page=await browser.new_page();page.on('pageerror',lambda e:errors.append(str(e)))
+        browser=await p.chromium.launch();page=await browser.new_page();page.on('pageerror',lambda e:errors.append(str(e)));page.context.on('request',lambda r:requests.append((r.method,r.post_data_buffer)) if r.url.startswith(('http://','https://')) else None)
         async def go(slug):await page.goto('http://127.0.0.1:8789/'+slug+'/');await page.wait_for_load_state('domcontentloaded')
         await go('kelime-karakter-sayici');await page.locator('[name=text]').fill('Merhaba dünya!\n\nİkinci paragraf.');values=await page.locator('[data-counter] strong').all_text_contents();assert values[0]=='4' and values[3]=='2' and values[4]=='2',values;checks.append('Unicode word counter and paragraph count')
         await page.get_by_role('button',name='Temizle',exact=True).click();await page.wait_for_function("document.querySelector('[data-counter] strong').textContent==='0'")
@@ -42,6 +42,8 @@ async def main():
         await page.set_viewport_size({'width':390,'height':844});await go('uygulamalar');await page.screenshot(path=str(OUT/'applications-mobile.png'),full_page=True)
         await browser.close()
     assert not errors,errors
+    assert all(method in ('GET','HEAD') and not body for method,body in requests),'Unexpected outgoing request body during local file processing'
+    checks.append(f'Local file processing: {len(requests)} HTTP requests observed, no upload request bodies')
     (OUT/'results.json').write_text(json.dumps({'checks':checks,'javascriptErrors':errors},ensure_ascii=False,indent=2),'utf-8')
     print(json.dumps({'checks':checks,'javascriptErrors':errors},ensure_ascii=True,indent=2),flush=True)
 

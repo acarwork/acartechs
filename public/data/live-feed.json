@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:54:32+03:00",
+  "updatedAt": "2026-12-08T21:29:40+03:00",
   "items": [
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -1573,6 +1573,68 @@
       "iso": "2026-04-30T12:00:00+03:00",
       "excerpt": "Erdoğan, OECD Beceriler Zirvesi’nde robotik ve yapay zekânın üretim ile beceri talebini değiştirmesine değindi. Konuşmada otomasyonun yönetimi ve iş gücünün dönüşümü ele alındı.",
       "image": "/wp-content/uploads/2026/04/cumhurbaskani-erdogandan-yapay-zeka-aciklamasi.webp"
+    }
+  ],
+  "tools": [
+    {
+      "id": "kelime-karakter-sayici",
+      "title": "Kelime ve karakter sayacı",
+      "url": "/kelime-karakter-sayici/",
+      "category": "uygulamalar",
+      "categoryLabel": "Araç",
+      "date": "",
+      "excerpt": "Metninizin kelime, karakter, cümle ve paragraf sayılarını anında görün.",
+      "image": ""
+    },
+    {
+      "id": "format-donusturucu",
+      "title": "Görsel format dönüştürücü",
+      "url": "/format-donusturucu/",
+      "category": "uygulamalar",
+      "categoryLabel": "Araç",
+      "date": "",
+      "excerpt": "PNG, JPEG ve WebP görsellerini tarayıcınızda dönüştürün.",
+      "image": ""
+    },
+    {
+      "id": "gorsel-sikistirici",
+      "title": "Görsel sıkıştırıcı",
+      "url": "/gorsel-sikistirici/",
+      "category": "uygulamalar",
+      "categoryLabel": "Araç",
+      "date": "",
+      "excerpt": "Kaliteyi ve en büyük kenarı seçerek görsel boyutunu azaltın.",
+      "image": ""
+    },
+    {
+      "id": "pdf-birlestirici",
+      "title": "PDF birleştirici",
+      "url": "/pdf-birlestirici/",
+      "category": "uygulamalar",
+      "categoryLabel": "Araç",
+      "date": "",
+      "excerpt": "PDF dosyalarını seçin, sıralayın ve tek dosya olarak indirin.",
+      "image": ""
+    },
+    {
+      "id": "pdf-word-excel-donusturucu",
+      "title": "PDF’den Word, Excel ve metin çıkar",
+      "url": "/pdf-word-excel-donusturucu/",
+      "category": "uygulamalar",
+      "categoryLabel": "Araç",
+      "date": "",
+      "excerpt": "PDF metnini DOCX, XLSX, TXT veya CSV olarak indirin.",
+      "image": ""
+    },
+    {
+      "id": "gorselden-metne-ocr",
+      "title": "Görselden metne OCR",
+      "url": "/gorselden-metne-ocr/",
+      "category": "uygulamalar",
+      "categoryLabel": "Araç",
+      "date": "",
+      "excerpt": "Türkçe ve İngilizce görsellerdeki yazıları düzenlenebilir metne çevirin.",
+      "image": ""
     }
   ]
 }
