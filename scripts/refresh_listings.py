@@ -13,7 +13,7 @@ def card(x,cls='card',heading='h3',excerpt=True):
  photo=f'<a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" {loading}></a>' if image else ''
  return f'<article class="{cls}{" no-cover" if not image else ""}" data-post data-category="{x["category"]}">'+photo+f'<div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
 p=PUBLIC/'index.html';s=p.read_text('utf-8')
-featured=[by_id[x] for x in ['android-17-aralik-2026-guncellemesi','github-copilot-vs-code-kasim-2026-yenilikleri','xbox-game-pass-aralik-2026-takvimi']]
+featured=[by_id[x] for x in ['google-aralik-2026-spam-guncellemesi-basladi','android-17-aralik-2026-guncellemesi','github-copilot-vs-code-kasim-2026-yenilikleri']]
 guide_ids={'windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','ofis-bilgisayari-alirken-nelere-dikkat-edilmeli'}
 briefs=[x for x in items if x['id'] not in guide_ids and x['id'] not in {y['id'] for y in featured}][:3]
 front=card(featured[0],'feature feature-main','h2')+'<div class="front-side">'+''.join(card(x,'feature','h2',False) for x in featured[1:])+'</div><aside class="front-right"><h2>Editörün seçtikleri</h2>'+''.join(f'<article class="brief">{meta(x)}<h3><a href="{x["url"]}">{escape(x["title"])}</a></h3></article>' for x in briefs)+'</aside>'

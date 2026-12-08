@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T22:08:54+03:00",
+  "updatedAt": "2026-12-08T22:22:04+03:00",
   "items": [
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -33,6 +33,17 @@
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "GitHub’ın kasım sürümleri özetinde tarayıcı ve uzak ortam desteği öne çıkıyor; bazı özellikler önizlemede.",
       "image": "/assets/magazine/copilot-november.svg"
+    },
+    {
+      "id": "google-aralik-2026-spam-guncellemesi-basladi",
+      "title": "Google, Aralık 2026 spam güncellemesini başlattı",
+      "url": "/google-aralik-2026-spam-guncellemesi-basladi/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-08",
+      "iso": "2026-12-08T12:00:00+03:00",
+      "excerpt": "Google’ın 8 Aralık’ta başlattığı güncelleme tüm dilleri ve ülkeleri kapsıyor. Dağıtımın tamamlanması bir haftayı bulabilir.",
+      "image": "/assets/magazine/google-aralik-2026-spam-update.png"
     },
     {
       "id": "windows-11-depolama-alani-temizleme-rehberi",
