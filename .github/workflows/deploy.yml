@@ -1,8 +1,8 @@
 name: Deploy Cloudflare Worker
 
 on:
-  push:
-    branches: [main]
+  # Automatic production deployments use the existing Cloudflare Git integration.
+  # This workflow is an optional fallback when an API token is configured.
   workflow_dispatch:
 
 concurrency:
