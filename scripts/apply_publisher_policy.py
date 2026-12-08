@@ -350,45 +350,33 @@ ARTICLES = {
 }
 
 KUNYE_HTML = """
-<p>Bu sayfa, AcarTechs yayın kimliğini ve iletişim bilgilerini içerir. Google yayıncı hesabındaki bilgilerle uyumlu tutulur.</p>
-<table>
-<tbody>
-<tr><td><strong>Yayın adı</strong></td><td>AcarTechs</td></tr>
-<tr><td><strong>Web adresi</strong></td><td><a href="https://acartechs.com/">https://acartechs.com/</a></td></tr>
-<tr><td><strong>Yayın türü</strong></td><td>Bağımsız Türkçe teknoloji, yazılım, yapay zekâ ve oyun yayıncılığı</td></tr>
+<p>Acartechs’in yayın ve iletişim bilgileri.</p>
+<table><tbody>
+<tr><td><strong>Yayın adı</strong></td><td>Acartechs</td></tr>
+<tr><td><strong>Web adresi</strong></td><td><a href="https://acartechs.com/">acartechs.com</a></td></tr>
+<tr><td><strong>Yayın konusu</strong></td><td>Teknoloji, yazılım, yapay zekâ, mobil, bilgisayar, oyun ve dijital kültür</td></tr>
 <tr><td><strong>Yayın dili</strong></td><td>Türkçe</td></tr>
-<tr><td><strong>Editoryal sorumluluk</strong></td><td>AcarTechs Editör</td></tr>
-<tr><td><strong>E-posta</strong></td><td><a href="mailto:acarr.ffatih@gmail.com">acarr.ffatih@gmail.com</a></td></tr>
-<tr><td><strong>Konum</strong></td><td>Türkiye</td></tr>
-<tr><td><strong>Reklam envanteri</strong></td><td>Google AdSense. Yetkili satıcı kaydı <a href="https://acartechs.com/ads.txt">acartechs.com/ads.txt</a> dosyasında yayımlanır (pub-4367344438750629).</td></tr>
-</tbody>
-</table>
-<h2>Düzeltme</h2>
-<p>Yayımlanan bir içerikte hata görürseniz ilgili bağlantıyla birlikte e-posta gönderin. Haklı düzeltmeler metne işlenir.</p>
+<tr><td><strong>Editoryal yayın adı</strong></td><td>İçerikler Acartechs adıyla yayımlanır. İçerikle ilgili soru ve düzeltmeler aşağıdaki adrese iletilebilir.</td></tr>
+<tr><td><strong>İletişim</strong></td><td><a href="mailto:acarr.ffatih@gmail.com">acarr.ffatih@gmail.com</a></td></tr>
+</tbody></table>
+<h2>Hata bildirimi ve düzeltmeler</h2>
+<p>Bir hatayı bildirirken yazının bağlantısını, ilgili cümleyi ve varsa destekleyici kaynağı iletin. Bildirim kaynaklarla karşılaştırılır; doğrulanan hata metinde düzeltilir. Anlamı veya sonucu değiştiren düzeltmeler, yazıda tarihli bir notla belirtilir. İlk yayın tarihi korunur.</p>
+<p>Kaynak kullanımı ve içerik türleri için <a href="/yayin-ilkeleri/">yayın ilkelerine</a> bakabilirsiniz.</p>
 """
 
 YAYIN_HTML = """
-<p>AcarTechs, resmi duyuruları olduğu gibi yapıştırmayan bir teknoloji yayıncısıdır. Amaç; kaynağı görülebilen, okura pratik fayda üreten özgün metin yayımlamaktır.</p>
-<h2>1. Özgün değer</h2>
-<ul>
-<li>Başka sitelerin veya marka bloglarının metni izinsiz kopyalanmaz.</li>
-<li>Kısa duyuru, yorumsuz derleme veya 100 kelimelik özet yeterli içerik sayılmaz.</li>
-<li>Haberlerde bağlam, kim için önemli olduğu ve takip listesi eklenir. Rehberlerde uygulanabilir adımlar yazılır.</li>
-<li>Aynı konunun ikinci kopyası yayımlanmaz; varsa kanonik adrese yönlendirilir.</li>
-</ul>
-<h2>2. Kaynak</h2>
-<ul>
-<li>Birincil kaynak tercih edilir: resmi blog, ürün sayfası, duyuru.</li>
-<li>Kaynak yazının sonunda görünür. Belirsiz iddia kesin yargı gibi yazılmaz.</li>
-</ul>
-<h2>3. Reklam</h2>
-<ul>
-<li>Reklam, menüyü, giriş pencerelerini ve mini oyun düğmelerini kapatmaz.</li>
-<li>Dolu olmayan reklam alanı sahte “reklam alanı” görseliyle doldurulmaz.</li>
-<li>ads.txt dosyası yayıncı kimliğiyle eşleşir.</li>
-</ul>
-<h2>4. Düzeltme</h2>
-<p>Maddi hata <a href="mailto:acarr.ffatih@gmail.com">acarr.ffatih@gmail.com</a> üzerinden bildirilir ve uygunsa güncellenir.</p>
+<p>Acartechs, teknoloji gelişmelerini Türkçe ve anlaşılır bir dille aktarır. Haber, kullanım rehberi ve yorumun amacı metinde açıkça belirtilir.</p>
+<h2>İçerik ve kaynaklar</h2>
+<ul><li>Haberlerde mümkün olduğunda resmî duyuru, ürün belgesi veya araştırmanın aslına bağlantı verilir.</li><li>Duyurulan bilgi, beklenti ve yorum birbirinden ayrılır. Kaynağın açıklamadığı özellikler kesin bilgi olarak sunulmaz.</li><li>İçeriğin uzunluğu konuya göre belirlenir. Aynı bilgiyi tekrarlayan paragraflar yerine konuya ilişkin somut ayrıntılara yer verilir.</li><li>Rehberlerde kullanılan cihaz, sürüm veya hizmete göre değişebilecek adımlar ve sınırlar belirtilir.</li></ul>
+<h2>Görseller</h2>
+<p>Görsel ilgili konuyu desteklemelidir. Kaynak ve gerekli atıflar korunur; temsili çizimler ve yapay zekâyla üretilen görseller gerçek ürün fotoğrafı veya deneyim kanıtı olarak sunulmaz.</p>
+<h2>Yayın ve güncelleme tarihleri</h2>
+<p>İlk yayın tarihi korunur. İçeriğin kapsamını veya sonucunu değiştiren bir güncelleme yapıldığında, güncelleme tarihi ayrıca belirtilir. Geçmiş bir duyuru güncel gelişme gibi gösterilmez.</p>
+<h2>Hata bildirimi ve düzeltmeler</h2>
+<p>Bir hatayı bildirirken yazının bağlantısını, ilgili cümleyi ve varsa destekleyici kaynağı <a href="mailto:acarr.ffatih@gmail.com">acarr.ffatih@gmail.com</a> adresine iletin. Bildirim kaynaklarla karşılaştırılır; doğrulanan hata metinde düzeltilir. Anlamı veya sonucu değiştiren düzeltmeler, yazıda tarihli bir notla belirtilir. İlk yayın tarihi korunur.</p>
+<h2>Reklam ve işbirlikleri</h2>
+<p>Reklamlar ve ücretli işbirlikleri editoryal içerikten ayırt edilecek şekilde belirtilir. Reklamlar menü ve içerik kontrollerinin kullanımını engellememelidir.</p>
+<p>Yayın ve iletişim bilgileri <a href="/kunye/">künye</a> sayfasındadır.</p>
 """
 
 HAKKIMIZDA_HTML = """
