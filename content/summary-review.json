@@ -1,0 +1,965 @@
+{
+  "reviewedArticles": 143,
+  "changes": [
+    {
+      "id": "openai-chatgpt-agent-ile-gorevleri-tek-akista-topluyor",
+      "originalDate": "2026-07-21",
+      "oldTitle": "OpenAI, ChatGPT agent ile görevleri tek akışta topluyor",
+      "oldSummary": "OpenAI tarafından geliştirilen ChatGPT; metin hazırlama, internet araştırması, kodlama, dosya analizi, görsel üretme ve çok aşamalı görevleri yürütme gibi farklı işlemlerde kullanılabiliyor. Yapay zekâ araçlarının kullanım alanı genişlerken",
+      "title": "ChatGPT agent ile çok adımlı görevler nasıl yürütülür?",
+      "summary": "ChatGPT agent’ın araştırma ve işlem adımlarını bir araya getiren çalışma biçimi; kullanıcı onayı ve sonuç kontrolünün önemi."
+    },
+    {
+      "id": "xbox-wire-20-24-temmuz-haftasinin-yeni-oyunlarini-duyurdu",
+      "originalDate": "2026-07-21",
+      "oldTitle": "Haftalık Xbox çıkış listesi nasıl kullanılır?",
+      "oldSummary": "Haftalık listeler alışveriş fişi değildir; cihaz, depolama ve oynama penceresine göre elenir.",
+      "title": "Xbox’ın haftalık oyun çıkış listesi nasıl takip edilir?",
+      "summary": "Yeni Xbox oyunlarını platform desteği, çıkış tarihi, depolama ihtiyacı ve oynama süresine göre değerlendirme rehberi."
+    },
+    {
+      "id": "xbox-game-pass-temmuz-listesine-yeni-oyunlar-ekleniyor",
+      "originalDate": "2026-07-10",
+      "oldTitle": "Game Pass temmuz listesi: katalogdan nasıl seçilir?",
+      "oldSummary": "Gears of War: Reloaded, Planet Crafter ve Palworld 1.0 aynı ayda gelebilir; hepsi aynı oyuncu için zorunlu değildir.",
+      "title": "Game Pass kataloğundan oyun seçerken nelere bakılmalı?",
+      "summary": "Abonelik katmanı, desteklenen cihazlar ve katalogdan ayrılma tarihleri, Game Pass oyunlarını seçerken dikkate alınması gereken başlıklar arasında."
+    },
+    {
+      "id": "xbox-wire-temmuz-ayi-indie-selects-listesini-yayimladi",
+      "originalDate": "2026-07-04",
+      "oldTitle": "Xbox Indie Selects temmuz seçkisi: bağımsız oyunu nasıl okumalı?",
+      "oldSummary": "Resmi seçki bir keşif listesidir; satın alma kararı için tür, seans süresi ve erişim modeline bakmak gerekir.",
+      "title": "Xbox Indie Selects: bağımsız oyunları keşfetme rehberi",
+      "summary": "Xbox’ın bağımsız oyun seçkisini tür, demo, oyun süresi ve erişim seçenekleri üzerinden değerlendirmek için temel bilgiler."
+    },
+    {
+      "id": "whatsapp-kullanici-adi-rezervasyonunu-baslatti",
+      "originalDate": "2026-06-30",
+      "oldTitle": "WhatsApp kullanıcı adı: rezervasyon, anahtar, numara gizleme",
+      "oldSummary": "Kullanıcı adı herkese açık rehber değildir.",
+      "title": "WhatsApp kullanıcı adları ve numara gizliliği",
+      "summary": "Kullanıcı adıyla iletişim kurma, hesap görünürlüğü ve telefon numarasının paylaşılmasıyla ilgili ayarlara genel bakış."
+    },
+    {
+      "id": "android-developers-sayfasinda-yeni-gelistirici-duyurulari-yayimlandi",
+      "originalDate": "2026-06-29",
+      "oldTitle": "Android geliştirici duyurusu nasıl takip edilir?",
+      "oldSummary": "Haber sayfası her duyuruyu sizin sprint’inize yazmak zorunda değildir.",
+      "title": "Android geliştirici duyuruları nasıl takip edilir?",
+      "summary": "Android’in resmî geliştirici duyurularını sürüm kanalı, cihaz desteği ve projeye etkisi açısından değerlendirme rehberi."
+    },
+    {
+      "id": "github-desktop-3-6-worktree-ve-copilot-entegrasyonunu-genisletti",
+      "originalDate": "2026-06-29",
+      "oldTitle": "GitHub Desktop 3.6: worktree, Copilot, ne zaman CLI?",
+      "oldSummary": "Worktree, diski iki repo sanarak doldurur.",
+      "title": "GitHub Desktop’ta worktree ve Copilot kullanımı",
+      "summary": "Ayrı çalışma dizinleriyle birden fazla dal üzerinde çalışmanın mantığı ve grafik arayüz ile komut satırı arasındaki iş bölümü."
+    },
+    {
+      "id": "google-finance-yeni-uygulama-ve-portfolyo-ozellikleriyle-guncellendi",
+      "originalDate": "2026-06-29",
+      "oldTitle": "Google Finance: portföy, uygulama, yatırım tavsiyesi değil",
+      "oldSummary": "Grafik güzelleşmesi, al-sat emri değildir.",
+      "title": "Google Finance’ta portföy ve piyasa takibi",
+      "summary": "Portföy görünümü, fiyat grafikleri ve veri güncelliği üzerinden Google Finance’ın takip amaçlı kullanımını ele alıyoruz."
+    },
+    {
+      "id": "android-gelistirici-dogrulamasi-uygulama-dagitiminda-yeni-donem-baslatiyor",
+      "originalDate": "2026-06-26",
+      "oldTitle": "Android geliştirici doğrulaması: kimlik, paket, hobi sınırı",
+      "oldSummary": "Geniş dağıtım, hobi hesabının varsayılanı değildir.",
+      "title": "Android geliştirici doğrulaması ne anlama geliyor?",
+      "summary": "Geliştirici kimliği, uygulama paketleri ve dağıtım kapsamıyla ilgili doğrulama adımlarını anlamak için temel noktalar."
+    },
+    {
+      "id": "cloudflare-workflows-icin-saga-rollback-destegi-geldi",
+      "originalDate": "2026-06-26",
+      "oldTitle": "Cloudflare Workflows saga rollback: ödeme, sipariş, telafi",
+      "oldSummary": "Rollback, adımın telafisi yazılmadıysa çalışmaz.",
+      "title": "Cloudflare Workflows’ta saga ve telafi işlemleri",
+      "summary": "Birden fazla adımdan oluşan iş akışlarında hata sonrası telafi mantığı; sipariş ve ödeme süreçlerinde dikkat edilecek noktalar."
+    },
+    {
+      "id": "disney-plus-the-doomies-icin-resmi-fragman-ve-yayin-tarihini-paylasti",
+      "originalDate": "2026-06-26",
+      "oldTitle": "The Doomies: fragman, tarih, çocuk profili",
+      "oldSummary": "Fragman neşesi, filmin korku eşiği olmayabilir.",
+      "title": "The Doomies’i izleme listesine eklemeden önce",
+      "summary": "Yapımın fragmanını, yaş sınıflandırmasını ve bölgesel erişimini kontrol ederek aile için uygunluğunu değerlendirme rehberi."
+    },
+    {
+      "id": "microsoft-windows-10-esu-suresini-kullanicilar-icin-uzatti",
+      "originalDate": "2026-06-26",
+      "oldTitle": "Windows 10 ESU: ek süre, yenileme, ne zaman 11?",
+      "oldSummary": "Ek süre, TPM’siz kutuyu ömür boyu güvenceye almaz.",
+      "title": "Windows 10 ESU ve Windows 11’e geçiş seçenekleri",
+      "summary": "Uzatılmış güvenlik güncellemelerinin kapsamı, cihaz uyumluluğu ve işletim sistemi geçişine hazırlanırken yapılacak kontroller."
+    },
+    {
+      "id": "netflix-haftanin-izlenecek-yapimlarini-yeni-listeyle-paylasti",
+      "originalDate": "2026-06-26",
+      "oldTitle": "Netflix 19–25 Haziran: Color Book, süzgeç, 2 başlık",
+      "oldSummary": "Color Book ve Avatar aynı gece bitmez.",
+      "title": "Netflix’in haftalık yayın listesi nasıl değerlendirilir?",
+      "summary": "Yeni film ve dizileri tür, bölüm süresi, yaş sınıflandırması ve bölgesel erişim bilgileriyle birlikte inceleme rehberi."
+    },
+    {
+      "id": "openai-ajanlarin-is-dunyasindaki-etkisini-yeni-arastirmayla-anlatti",
+      "originalDate": "2026-06-26",
+      "oldTitle": "OpenAI ajan araştırması: yazılım, bilgi işi, onay",
+      "oldSummary": "Hızlanan taslak, hızlanan hukuki onay değildir.",
+      "title": "İş dünyasında yapay zekâ ajanları ve insan onayı",
+      "summary": "Yapay zekâ ajanlarının görev üstlenmesi, kurumsal verilere erişimi ve sonuçların çalışanlar tarafından kontrol edilmesi üzerine bir değerlendirme."
+    },
+    {
+      "id": "xbox-konsol-fiyatlarinda-agustos-itibariyla-yeni-donem-basliyor",
+      "originalDate": "2026-06-26",
+      "oldTitle": "Xbox konsol fiyatı değişince ne yapılmalı?",
+      "oldSummary": "512 GB ve 1 TB modellerde fiyat artışı, 2 TB modelin sonlanması: donanım kararı artık takvim işidir.",
+      "title": "Xbox konsol fiyatlarını karşılaştırırken nelere bakılmalı?",
+      "summary": "Model, depolama kapasitesi, garanti ve toplam kullanım maliyeti üzerinden konsol seçeneklerini karşılaştırma rehberi."
+    },
+    {
+      "id": "android-haziran-drop-guvenlik-ve-kisisellestirme-ozelliklerini-buyuttu",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Android Haziran Drop: sahte arama, Photos, iPhone paylaşımı",
+      "oldSummary": "Fake call uyarısı, kılık planı ve iPhone paylaşımı aynı günde her cihaza inmez.",
+      "title": "Android’in haziran güncellemelerinde güvenlik ve paylaşım",
+      "summary": "Güvenlik, fotoğraf ve dosya paylaşımı özelliklerini değerlendirirken cihaz uyumluluğu ile kademeli dağıtımı kontrol etmek gerekiyor."
+    },
+    {
+      "id": "android-studio-quail-1-yapay-zeka-destekli-hata-analizini-guclendirdi",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Android Studio Quail 1: çöküş analizi, öneri, test şartı",
+      "oldSummary": "Crash açıklaması, merge emri değildir.",
+      "title": "Android Studio’da yapay zekâ destekli hata analizi",
+      "summary": "Hata açıklamalarını yorumlama, önerilen kod değişikliklerini inceleme ve düzeltmeleri test ederek doğrulama adımları."
+    },
+    {
+      "id": "apple-wwdc26da-siri-ai-ve-yeni-apple-intelligence-donemini-tanitti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "WWDC26 Siri AI: ekosistem, gizlilik, ne zaman elde?",
+      "oldSummary": "Sahne demosu, sizin iPhone modelinizin takvimi değildir.",
+      "title": "Siri ve Apple Intelligence özelliklerinde uyumluluk",
+      "summary": "Apple’ın yapay zekâ özelliklerini cihaz modeli, dil, bölge ve kullanılabilirlik bilgileriyle birlikte değerlendirmek için temel noktalar."
+    },
+    {
+      "id": "apple-yeni-app-store-araclariyla-gelistiricilere-daha-fazla-esneklik-sunuyor",
+      "originalDate": "2026-06-24",
+      "oldTitle": "App Store büyüme araçları: fiyat, kampanya, küçük ekip",
+      "oldSummary": "Yeni araç, inceleme kuyruğunu ve bölge kuralını silmez.",
+      "title": "App Store’da fiyatlandırma ve kampanya araçları",
+      "summary": "Geliştiriciler için fiyat, teklif ve kampanya seçeneklerini planlarken bölgesel kurallar ile uygulama inceleme sürecinin önemi."
+    },
+    {
+      "id": "chatgpt-icin-yeni-saglik-zekasi-guncellemesi-duyuruldu",
+      "originalDate": "2026-06-24",
+      "oldTitle": "ChatGPT sağlık zekâsı: hekim değil, triyaj değil",
+      "oldSummary": "Daha yararlı cevap, reçete değildir.",
+      "title": "Yapay zekâ ile sağlık bilgisi ararken dikkat edilecekler",
+      "summary": "Sağlıkla ilgili yapay zekâ yanıtlarının sınırları, hassas verilerin korunması ve bilgilerin güvenilir kaynaklarla kontrol edilmesi."
+    },
+    {
+      "id": "cloudflare-oauth-akisini-tum-gelistiricilere-acti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Cloudflare OAuth: kapsam, ajan, SaaS izni",
+      "oldSummary": "Standart izin akışı, anahtarı koda gömmeyi meşrulaştırmaz.",
+      "title": "Cloudflare OAuth akışında izin ve erişim yönetimi",
+      "summary": "OAuth kapsamları, erişim belirteçleri ve üçüncü taraf uygulama izinlerini yönetirken dikkat edilecek geliştirme noktaları."
+    },
+    {
+      "id": "disney-plus-haziran-listesinde-avatar-fire-and-ash-promiyeri-one-cikiyor",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Disney Plus haziran: Avatar prömiyeri ve 2 başlık kuralı",
+      "oldSummary": "Prömiyer, listenin tamamını bu hafta izleme emri değildir.",
+      "title": "Disney Plus yayın takvimi nasıl takip edilir?",
+      "summary": "Yeni yapımları ve sezonları bölgesel erişim, yaş sınıflandırması ve izleme süresi bilgileriyle değerlendirme rehberi."
+    },
+    {
+      "id": "github-copilot-ucretsiz-ve-ogrenci-planlarinda-otomatik-model-secimine-geciyor",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Copilot ücretsiz/öğrenci: otomatik model, kota, sır",
+      "oldSummary": "Model adı gizlenince hangi verinin nereye gittiği silinmez.",
+      "title": "Copilot’ta otomatik model seçimi ve kullanım sınırları",
+      "summary": "Otomatik model seçiminin çalışma biçimi, plan kotaları ve kod paylaşımında kontrol edilmesi gereken hesap ayarları."
+    },
+    {
+      "id": "google-arama-ai-mode-icin-gemini-3-5-flash-donemine-gecti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Google AI Mode: Gemini 3.5 Flash, kaynak, tarih",
+      "oldSummary": "Flash, dipnotu silmez.",
+      "title": "Google AI Mode yanıtlarında kaynak ve tarih kontrolü",
+      "summary": "Yapay zekâ destekli arama yanıtlarını kaynak bağlantıları, yayın tarihi ve asıl belgenin içeriği üzerinden doğrulama adımları."
+    },
+    {
+      "id": "google-haziran-pixel-drop-ile-gemini-ve-yaratici-araclari-genisletti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Pixel Drop haziran: Gemini, ekran kaydı, çeviri, kademe",
+      "oldSummary": "AI video ve müzik, kılıf içinde ısınır.",
+      "title": "Pixel Drop özelliklerinde Gemini, çeviri ve ekran kaydı",
+      "summary": "Pixel güncellemelerini değerlendirirken desteklenen modelleri, dil seçeneklerini ve özelliklerin dağıtım durumunu kontrol etme rehberi."
+    },
+    {
+      "id": "halo-campaign-evolved-temmuzda-oyuncularla-bulusmaya-hazirlaniyor",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Halo Campaign Evolved: tarih, platform ve kim için mantıklı?",
+      "oldSummary": "28 Temmuz küresel çıkış, 23 Temmuz Premium erken erişim; asıl kırılım PlayStation 5 ve çapraz ilerleme.",
+      "title": "Halo Campaign Evolved için platform ve sürüm kontrolü",
+      "summary": "Oyunun platform, sürüm ve erişim bilgilerini karşılaştırırken resmî çıkış takvimi ile hesap desteğine bakılması gereken noktalar."
+    },
+    {
+      "id": "microsoft-agent-365-ile-kurumsal-yapay-zeka-ajanlarini-yonetmek-istiyor",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Microsoft Agent 365: ajan envanteri, yetki, denetim",
+      "oldSummary": "Sorun ajan üretmek değil, izinsiz ajanın çoğalmasıdır.",
+      "title": "Microsoft Agent 365 ile kurumsal ajan yönetimi",
+      "summary": "Kurumsal yapay zekâ ajanlarının envanteri, erişim yetkileri ve işlem kayıtları üzerinden yönetim ihtiyaçlarını ele alıyoruz."
+    },
+    {
+      "id": "netflix-haftalik-top-10-listesinde-i-will-find-you-zirveye-yerlesti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Netflix Top 10 (15 Haziran): I Will Find You ve süzgeç",
+      "oldSummary": "Zirve, sizin 6 saatinizi o diziye mahkûm etmez.",
+      "title": "Netflix Top 10 listeleri nasıl okunmalı?",
+      "summary": "İzlenme sıralamalarını tür, bölüm süresi ve kişisel tercihlerle birlikte değerlendirerek izleme listesi oluşturma rehberi."
+    },
+    {
+      "id": "netflix-haziran-2026-takviminde-yeni-diziler-ve-filmler-one-cikiyor",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Netflix haziran takvimi: Voicemails, süzgeç, abonelik ayı",
+      "oldSummary": "Aylık takvim, üç aboneliği birden tutma gerekçesi değildir.",
+      "title": "Netflix’in aylık yayın takvimini planlama rehberi",
+      "summary": "Yeni sezon ve filmleri yayın tarihi, bölgesel erişim ve izlemeye ayırabileceğiniz süreye göre takip etmek için öneriler."
+    },
+    {
+      "id": "nintendo-direct-switch-2-icin-yeni-oyunlari-ve-klasik-donusleri-duyurdu",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Nintendo Direct sonrası alışveriş listesi nasıl sadeleştirilir?",
+      "oldSummary": "Direct gecesi her duyuru eşit değildir; cihaz, tarih ve ilk parti destek ayrılmadan bütçe yazılmaz.",
+      "title": "Nintendo Direct duyurularında oyun ve cihaz desteği",
+      "summary": "Yeni oyun duyurularını çıkış tarihi, desteklenen konsol ve sürüm bilgileri üzerinden karşılaştırma rehberi."
+    },
+    {
+      "id": "openai-model-davranislarini-yayin-oncesi-simule-eden-yeni-yontemini-anlatti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "OpenAI Deployment Simulation: ajan riski, kullanıcı vaadi değil",
+      "oldSummary": "Simülasyon, sizin sohbetinizdeki uydurmayı sıfırlamaz.",
+      "title": "OpenAI Deployment Simulation ve ajan davranışı testleri",
+      "summary": "Yapay zekâ ajanlarının yayın öncesi senaryolarla değerlendirilmesi ve simülasyon sonuçlarının sınırları üzerine bir açıklama."
+    },
+    {
+      "id": "openai-partner-network-ile-yapay-zeka-projelerinde-is-ortagi-donemi-basladi",
+      "originalDate": "2026-06-24",
+      "oldTitle": "OpenAI Partner Network: entegrasyon, veri, çıkış kapısı",
+      "oldSummary": "Partner rozeti, verinin nerede durduğunu yazmaz.",
+      "title": "OpenAI Partner Network: entegrasyonda dikkat edilecekler",
+      "summary": "Yapay zekâ entegrasyonu için iş ortağı seçerken veri erişimi, hizmet kapsamı, destek ve sistemden ayrılma koşullarını değerlendirme rehberi."
+    },
+    {
+      "id": "openai-patch-the-planet-ile-acik-kaynak-guvenligine-ai-destegi-veriyor",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Patch the Planet: AI araştırma, insan yaması, lockfile",
+      "oldSummary": "Bulunan açık, yama yayınlanmadan tweet’lenmez.",
+      "title": "Patch the Planet ve açık kaynak güvenliği",
+      "summary": "Yapay zekâ destekli açık araştırmalarında bulgunun doğrulanması, düzeltmenin hazırlanması ve bağımlılıkların güncellenmesi aşamaları."
+    },
+    {
+      "id": "openai-ve-broadcom-yapay-zeka-icin-jalapeno-inference-cipini-tanitti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Jalapeno inference çipi: maliyet, hız, sizin ChatGPT faturanız",
+      "oldSummary": "Özel silikon, bu gece telefonunuza inmez.",
+      "title": "Yapay zekâ çıkarım çiplerinde hız ve maliyet",
+      "summary": "Özel amaçlı yapay zekâ çiplerini değerlendirirken çıkarım iş yükü, enerji tüketimi ve hizmet maliyeti arasındaki ilişki."
+    },
+    {
+      "id": "playstation-plus-haziran-katalogunda-final-fantasy-xvi-one-cikti",
+      "originalDate": "2026-06-24",
+      "oldTitle": "PlayStation Plus haziran kataloğu: Extra/Premium kime yeter?",
+      "oldSummary": "Büyük isim görmek yeterli değil; katman, depolama ve bitirme süresi katalog değerini belirler.",
+      "title": "PlayStation Plus kataloğunda abonelik katmanı seçimi",
+      "summary": "Katalog oyunlarını desteklenen cihazlar, Extra ve Premium kapsamı, depolama ihtiyacı ve erişim süresi üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "prime-video-haziran-2026-takviminde-vox-machina-ve-yeni-orijinaller-var",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Prime Video haziran: Vox Machina 4 ve 2 başlık",
+      "oldSummary": "Season 4, önceki sezonu bitirme borcudur.",
+      "title": "Prime Video’da yeni sezon ve yapımlar nasıl takip edilir?",
+      "summary": "Yeni yapımları önceki sezon bilgisi, bölüm süresi ve bölgesel erişim üzerinden değerlendirerek izleme planı oluşturma rehberi."
+    },
+    {
+      "id": "samsung-galaxy-watch-icin-yapay-zeka-destekli-saglik-ozelliklerini-duyurdu",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Galaxy Watch AI sağlık: eğilim, teşhis değil, pil",
+      "oldSummary": "Proaktif rehber, kırmızı uyarıda hekim cümlesini silmez.",
+      "title": "Galaxy Watch’ta yapay zekâ destekli sağlık takibi",
+      "summary": "Saatin sunduğu ölçüm ve eğilim bilgilerini değerlendirirken kullanım koşulları, pil tüketimi ve sağlık özelliklerinin sınırları."
+    },
+    {
+      "id": "samsung-vivatech-2026da-baglantili-bakim-vizyonunu-sergiledi",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Samsung VivaTech: connected care, izin, cihaz ağı",
+      "oldSummary": "Telefon, saat ve ev cihazı aynı rıza kutusunu varsaymaz.",
+      "title": "Samsung’un bağlantılı bakım yaklaşımında veri paylaşımı",
+      "summary": "Telefon, saat ve ev cihazları arasında veri paylaşımı, kullanıcı izinleri ve farklı cihazların birlikte çalışması üzerine bir değerlendirme."
+    },
+    {
+      "id": "xbox-22-26-haziran-haftasinda-cikacak-yeni-oyunlari-listeledi",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Haziran sonu Xbox takvimi: kısa pencere, seçici indirme",
+      "oldSummary": "Haftanın bütün oyunlarını indirmek yerine cihaz ve süreye göre iki başlık seçmek daha işe yarar.",
+      "title": "Xbox’ın haziran sonu oyun çıkışlarını takip etme rehberi",
+      "summary": "Haftalık çıkış listelerini cihaz desteği, oyun türü ve depolama gereksinimleri üzerinden değerlendirmek için temel kontroller."
+    },
+    {
+      "id": "xbox-games-showcase-2026-oyun-dunyasinda-yeni-duyurularla-tamamlandi",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Xbox Games Showcase 2026: duyurudan sonra ne takip edilmeli?",
+      "oldSummary": "Sahne gösterisi heyecan üretir; satın alma kararı çıkış penceresi, cihaz ve Game Pass notu netleşince verilir.",
+      "title": "Xbox Games Showcase 2026 duyuruları nasıl takip edilir?",
+      "summary": "Oyun sunumlarından sonra çıkış aralığı, platform ve abonelik kapsamına ilişkin resmî bilgileri kontrol etme rehberi."
+    },
+    {
+      "id": "xbox-insiders-icin-gamertag-oyun-merkezi-ve-istek-listesi-guncellemeleri-geldi",
+      "originalDate": "2026-06-24",
+      "oldTitle": "Xbox Insider güncellemesi: test özelliğini ne zaman ciddiye almalı?",
+      "oldSummary": "Insider duyurusu ürün vaadi değildir; halka açık sürüme geçmeden satın alma kararına temel olmaz.",
+      "title": "Xbox Insider özellikleri ve test sürümleri",
+      "summary": "Insider programındaki yenilikleri değerlendirirken test kanalı, hesap uygunluğu ve genel sürüme geçiş durumuna bakılması gereken noktalar."
+    },
+    {
+      "id": "chatgpt-nedir-openaiin-yapay-zeka-asistani-neler-yapabiliyor",
+      "originalDate": "2026-06-23",
+      "oldTitle": "ChatGPT Nedir? OpenAI’ın Yapay Zekâ Asistanı Neler Yapabiliyor?",
+      "oldSummary": "OpenAI tarafından geliştirilen ChatGPT; metin hazırlama, internet araştırması, kodlama, dosya analizi, görsel üretme ve çok aşamalı görevleri yürütme gibi farklı işlemlerde kullanılabiliyor. Yapay zekâ araçlarının kullanım alanı genişlerken",
+      "title": "ChatGPT nedir, hangi işlerde kullanılabilir?",
+      "summary": "ChatGPT’nin metin hazırlama, araştırma, kodlama ve dosya analizi gibi kullanım alanları; özelliklerin erişim koşulları ve yanıtları kontrol etmenin önemi."
+    },
+    {
+      "id": "acik-kaynak-projeler-teknoloji-dunyasinda-etkisini-artiriyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Açık kaynağı işte kullanmak: lisans, bakım, çatal",
+      "oldSummary": "GitHub yıldızı, güvenlik denetimi değildir.",
+      "title": "Açık kaynak projeleri işte kullanma rehberi",
+      "summary": "Bir açık kaynak projesini ekibe almadan önce lisansını, bakım durumunu, bağımlılıklarını ve güvenlik bildirimlerini değerlendirme adımları."
+    },
+    {
+      "id": "akilli-ev-cihazlari-daha-uyumlu-hale-geliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Akıllı evde uyumluluk: Matter, köprü ve gerçek maliyet",
+      "oldSummary": "Yeni standartlar işe yarar; ancak evdeki eski priz ve ampul köprü ister.",
+      "title": "Akıllı evde Matter ve cihaz uyumluluğu",
+      "summary": "Akıllı ev ürünlerini seçerken Matter desteği, köprü gereksinimi, mevcut cihazlarla uyumluluk ve toplam kurulum maliyeti."
+    },
+    {
+      "id": "android-telefonlarda-dosya-paylasimi-daha-kolay-hale-geliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Android’de dosya gönderme: Nearby, USB, bulut",
+      "oldSummary": "Yakındaki cihaz, iki marka ve iki hesapta bazen birbirini görmez.",
+      "title": "Android telefonlarda dosya paylaşma yöntemleri",
+      "summary": "Yakındaki cihazlarla paylaşım, USB bağlantısı ve bulut bağlantılarını dosya boyutu, izinler ve bağlantı koşulları açısından karşılaştırıyoruz."
+    },
+    {
+      "id": "api-kullaniminda-hiz-ve-guvenilirlik-neden-onemli",
+      "originalDate": "2026-06-04",
+      "oldTitle": "API seçimi: gecikme, kota ve hata bütçesi",
+      "oldSummary": "Demo milisaniyesi, fatura günündeki p95 değildir.",
+      "title": "API seçerken gecikme, kota ve güvenilirlik",
+      "summary": "Bir API hizmetini ortalama yanıt süresinin yanında yoğun yük, hata oranı, kullanım kotası ve maliyet üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "bagimsiz-oyunlar-yaratici-fikirleriyle-one-cikiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Bağımsız oyun seçme rehberi: kısa seans, niş tür, düşük pişmanlık",
+      "oldSummary": "Indie vitrinleri ilham verir; iyi seçim, süreyi ve demoyu okumaktan geçer.",
+      "title": "Bağımsız oyun seçerken tür, demo ve oyun süresi",
+      "summary": "Bağımsız oyunları oyun mekaniği, demo, sistem gereksinimleri ve ayırabileceğiniz süreye göre değerlendirmek için öneriler."
+    },
+    {
+      "id": "belgesel-onerileri-teknoloji-ve-doga-meraklilarini-hedefliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Teknoloji ve doğa belgeseli nasıl seçilir?",
+      "oldSummary": "Haftalık ‘öneri’ başlığı, sizin 50 dakikanızı doldurmaz; süzgeç doldurur.",
+      "title": "Teknoloji ve doğa belgeseli seçme rehberi",
+      "summary": "Belgeselleri konu, anlatım biçimi, kaynak kullanımı, bölüm süresi ve erişilebilirlik bilgileri üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "bilgisayar-bakimi-performansi-nasil-etkiler",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Bilgisayar bakımı: toz, termal macun, kablo",
+      "oldSummary": "Tozlu filtre, yeni RAM’den daha çok FPS yer.",
+      "title": "Bilgisayar bakımında temizlik ve sıcaklık kontrolü",
+      "summary": "Toz birikimi, hava akışı ve çalışma sıcaklıklarını kontrol ederek bilgisayar bakımını planlamak için temel adımlar."
+    },
+    {
+      "id": "bilim-kurgu-filmi-ilk-fragmaniyla-dikkat-cekti",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Fragman nasıl okunur: bilim kurgu vaadi ve montaj hilesi",
+      "oldSummary": "90 saniyelik kesit, 130 dakikalık ritmi kanıtlamaz.",
+      "title": "Bilim kurgu fragmanları izlerken nelere bakılmalı?",
+      "summary": "Bir fragmanın hikâye, görsel tasarım ve atmosfer hakkında sunduğu ipuçlarını değerlendirirken kurgu ve tanıtımın sınırları."
+    },
+    {
+      "id": "bulut-depolama-servisleri-kapasite-paketlerini-guncelliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Bulut depolama paketi seçimi: fotoğraf, yedek, paylaşım",
+      "oldSummary": "GB sayısı, aile fotoğrafı ile iş yedeğini aynı kutuya koymaz.",
+      "title": "Bulut depolama paketi seçerken nelere bakılmalı?",
+      "summary": "Fotoğraf arşivi, dosya yedekleme ve ekip paylaşımı için kapasite, erişim izinleri, geri yükleme seçenekleri ve maliyet karşılaştırması."
+    },
+    {
+      "id": "bulut-tabanli-calisma-araclari-ekiplerin-is-akisini-degistiriyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Ekip için bulut ofis: ne zaman geçilir, ne zaman yerelde kalınır?",
+      "oldSummary": "‘Herkes aynı dosyada’ cümlesi, izin dağınıklığını gizler.",
+      "title": "Ekipler için bulut ofis araçlarına geçiş rehberi",
+      "summary": "Ortak dosya düzenleme, kullanıcı izinleri, çevrimdışı erişim ve yedekleme ihtiyaçlarını birlikte değerlendirmek için bir kontrol listesi."
+    },
+    {
+      "id": "dijital-servislerde-yeni-abonelik-paketleri-gundemde",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Dijital abonelik budama rehberi: hangisi durur, hangisi iner?",
+      "oldSummary": "Yeni paket, kullanılmayan eski paketi otomatik iptal etmez.",
+      "title": "Dijital abonelikleri düzenleme ve iptal kontrolü",
+      "summary": "Kullanılmayan abonelikleri belirlemek, yenileme tarihlerini takip etmek ve paketlerin toplam maliyetini karşılaştırmak için pratik adımlar."
+    },
+    {
+      "id": "donanim-pazarinda-fiyat-ve-performans-dengesi-degisiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Donanım alırken fiyat/performans: watt, garanti, ikinci el",
+      "oldSummary": "Vitrindeki FPS, 650W eski PSU’da gelmez.",
+      "title": "Bilgisayar donanımında fiyat ve performans dengesi",
+      "summary": "Donanım seçeneklerini kullanım amacı, güç ihtiyacı, garanti ve yükseltme imkânıyla birlikte değerlendirme rehberi."
+    },
+    {
+      "id": "e-spor-turnuvalarinda-final-haftasi-heyecani-basladi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "E-spor final haftasını izlerken bilinmesi gerekenler",
+      "oldSummary": "Final haftası içerik üretir; izleyici için format, VOD ve resmi yayın adresi yeterlidir.",
+      "title": "E-spor turnuvalarını takip etme rehberi",
+      "summary": "Turnuva formatı, maç takvimi, saat dilimi ve resmî canlı yayın ya da tekrar bağlantılarını kontrol etmek için temel bilgiler."
+    },
+    {
+      "id": "egitimde-yapay-zeka-destekli-calisma-araclari-yayginlasiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Öğrenci için yapay zekâ: açıklama evet, ödev hayır",
+      "oldSummary": "Cevabı yapıştırmak, öğrenmeyi kısaltmaz; yakalanma riskini kısaltır.",
+      "title": "Öğrenciler için yapay zekâ destekli çalışma araçları",
+      "summary": "Konu açıklaması, alıştırma ve dil pratiğinde yapay zekâ kullanımı; kaynak doğrulama ve okulun kullanım kurallarına dikkat edilecek noktalar."
+    },
+    {
+      "id": "ekran-teknolojilerinde-parlaklik-ve-enerji-verimliligi-yarisi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Ekran parlaklığı: nit, HDR ve elektrik faturası",
+      "oldSummary": "2000 nit, perdeli odada göz yorar; güneşli salonda işe yarar.",
+      "title": "Ekran seçiminde parlaklık, HDR ve enerji tüketimi",
+      "summary": "Parlaklık değerlerini izleme ortamı, HDR desteği ve enerji tüketimiyle birlikte değerlendirerek ekran seçeneklerini karşılaştırma rehberi."
+    },
+    {
+      "id": "elektrikli-araclarda-sarj-altyapisi-rekabeti-hizlandi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Elektrikli araç şarjı: ev, iş, yol üçgeni",
+      "oldSummary": "Yoldaki 350 kW pano, sizin binanızdaki 11 kW kadar günlük değildir.",
+      "title": "Elektrikli araçlarda ev ve yol şarjını planlama",
+      "summary": "Şarj seçeneklerini ev, iş yeri ve uzun yol ihtiyacına göre değerlendirirken bağlantı, güç ve kullanım maliyetine bakılması gereken noktalar."
+    },
+    {
+      "id": "ev-internetinde-hiz-ve-gecikme-degerleri-daha-fazla-onem-kazaniyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Ev interneti: Mbps değil, gecikme ve akşam saati",
+      "oldSummary": "1000 Mbps yazısı, 12 ms gecikmeli oyunu garanti etmez.",
+      "title": "Ev internetinde hız, gecikme ve bağlantı kararlılığı",
+      "summary": "Bağlantıyı değerlendirirken indirme hızının yanında gecikme, kablosuz kapsama ve yoğun saatlerdeki performansı ölçmek için temel adımlar."
+    },
+    {
+      "id": "giyilebilir-teknolojiler-saglik-takibinde-daha-iddiali",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Akıllı saat sağlık vaadi: ne ölçülür, ne teşhis değildir?",
+      "oldSummary": "Yeni sensör, doktor yerine geçmez; tutarsız kullanım ise sayıyı çöpe çevirir.",
+      "title": "Akıllı saatlerde sağlık takibi ve ölçüm sınırları",
+      "summary": "Akıllı saat verilerini kullanım koşulları, ölçüm tutarlılığı ve desteklenen özellikler açısından değerlendirirken bilinmesi gerekenler."
+    },
+    {
+      "id": "gorsel-uretme-araclari-tasarim-surecini-degistiriyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Görsel üretici: taslak, kapak, yasak bölge",
+      "oldSummary": "İyi prompt, marka kılavuzunun yerine geçmez.",
+      "title": "Görsel üretme araçları tasarım sürecinde nasıl kullanılır?",
+      "summary": "Fikir taslağı ve kapak hazırlamada yapay zekâ araçlarının kullanımı; görsel tutarlılık, tipografi ve yayın öncesi kontrol adımları."
+    },
+    {
+      "id": "haftanin-kisa-teknoloji-ozeti-yayinda",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Haftanin kısa teknoloji özeti: Yapay zekâ, mobil ve oyun dünyasında one cikanlar",
+      "oldSummary": "Bu hafta teknoloji gundeminde yapay zekâ araclari, mobil cihazlardaki yenilikler, oyun indirimleri ve dijital servislerdeki degisimler one cikti.",
+      "title": "Haftanın teknoloji özeti: yapay zekâ, mobil ve oyun",
+      "summary": "Yapay zekâ araçları, mobil cihazlar, oyunlar ve dijital servislerle ilgili arşivde yer alan başlıkları bir araya getiren teknoloji özeti."
+    },
+    {
+      "id": "ios-ve-android-arasindaki-farklar-kullanici-deneyiminde-belirginlesiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "iOS mu Android mi? 2026’da gerçek farklar",
+      "oldSummary": "İkisi de ‘daha akıcı’ iddiasındadır; sizin kırılım yedek ve uygulama mağazasıdır.",
+      "title": "iOS ve Android karşılaştırması: hangi özellikler önemli?",
+      "summary": "Telefon seçerken güncelleme desteği, uygulamalar, yedekleme, cihazlar arası uyum ve servis seçeneklerini karşılaştırma rehberi."
+    },
+    {
+      "id": "kablosuz-kulakliklarda-gurultu-engelleme-ozellikleri-gelisiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "ANC kulaklık: ofis, uçak, sokak için ayrı seçim",
+      "oldSummary": "ANC, her gürültüyü silmez; motor ve klima ile konuşma farklıdır.",
+      "title": "Gürültü engellemeli kulaklık seçme rehberi",
+      "summary": "Kulaklıkları ofis, yolculuk ve dış mekân kullanımı için gürültü engelleme, mikrofon, konfor ve pil süresi üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "kamera-odakli-akilli-telefonlar-sosyal-medya-kullanicilarini-hedefliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Sosyal medya için telefon kamerası: ışık, renk, dosya",
+      "oldSummary": "200 MP, 1080p Reels’te görünmez; gürültü görünür.",
+      "title": "Sosyal medya için telefon kamerası nasıl seçilir?",
+      "summary": "Fotoğraf ve video kalitesini çözünürlüğün yanında ışık koşulları, sabitleme, ses kaydı ve paylaşım sonrası görüntü üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "katlanabilir-telefonlarda-2026-rekabeti-hizlandi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Katlanabilir telefon: menteşe, yazılım, tamir faturası",
+      "oldSummary": "Açık ekran büyüktür; kapalı dış ekran küçük ve yazılım yarım kalabilir.",
+      "title": "Katlanabilir telefon alırken ekran, menteşe ve servis",
+      "summary": "Katlanabilir modelleri ekran kullanımı, uygulama uyumu, dayanıklılık bilgileri ve onarım seçenekleri üzerinden karşılaştırmak için temel noktalar."
+    },
+    {
+      "id": "kucuk-isletmeler-yapay-zeka-ile-otomasyon-firsatlarini-arastiriyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Küçük işletmede yapay zekâ: hangi iş otomatikleşir?",
+      "oldSummary": "İlk bot, muhasebeyi değil, tekrarlayan mesajı hedeflemelidir.",
+      "title": "Küçük işletmelerde yapay zekâ ile otomasyon",
+      "summary": "Sık sorulan sorular, randevu ve sipariş süreçlerinde otomasyon fırsatlarını maliyet, veri gizliliği ve çalışan onayıyla birlikte değerlendirme rehberi."
+    },
+    {
+      "id": "kult-serinin-devam-filmi-icin-hazirliklar-basladi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Devam filmi haberi: ne zaman heyecan, ne zaman bekleyiş?",
+      "oldSummary": "Geliştirme, çekim değildir; çekim, vizyon tarihi değildir.",
+      "title": "Devam filmi duyurularında hangi bilgiler kesinleşmiş olur?",
+      "summary": "Proje geliştirme, çekim ve gösterim aşamalarını ayırarak devam filmi haberlerinde resmî olarak açıklanan bilgileri değerlendirme rehberi."
+    },
+    {
+      "id": "laptoplarda-yapay-zeka-islemcileri-daha-fazla-kullanilacak",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yapay zekâ işlemcili dizüstü: NPU kime lazım?",
+      "oldSummary": "NPU rozeti, 16 GB RAM tavanını kaldırmaz.",
+      "title": "NPU’lu dizüstü bilgisayar kimler için uygun?",
+      "summary": "Yapay zekâ işlem birimini desteklenen uygulamalar, bellek, pil süresi ve günlük kullanım ihtiyacıyla birlikte değerlendirmek için temel bilgiler."
+    },
+    {
+      "id": "mini-pc-modelleri-ev-ve-ofis-kullanimi-icin-yayginlasiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Mini PC: ev ofisi, medya, sessizlik",
+      "oldSummary": "Cep boyu kasa, oyun kulesinin watt’ını ve soğutmasını taşımaz.",
+      "title": "Ev ve ofis için mini PC seçme rehberi",
+      "summary": "Mini bilgisayarları işlemci, bağlantılar, yükseltme seçenekleri, soğutma ve kullanım amacı üzerinden karşılaştırma rehberi."
+    },
+    {
+      "id": "mobil-uygulama-gelistirmede-performans-odakli-yeni-yaklasimlar",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Mobil uygulamada performans: ilk açılış, ısınma, ağ",
+      "oldSummary": "Yeni framework, soğuk açılışı tek başına düzeltmez.",
+      "title": "Mobil uygulamalarda açılış ve çalışma performansı",
+      "summary": "İlk açılış, ağ istekleri, bellek tüketimi ve arayüz akıcılığını ölçerek mobil uygulamadaki performans sorunlarını belirleme adımları."
+    },
+    {
+      "id": "mobil-uygulamalarda-yapay-zeka-destekli-yeni-donem-basladi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Telefondaki yapay zekâ: hangi özellik yerelde kalır?",
+      "oldSummary": "‘Cihazda çalışır’ yazısı, her fotoğrafın buluta gitmediği anlamına gelmeyebilir.",
+      "title": "Mobil uygulamalarda cihaz içi ve bulut tabanlı yapay zekâ",
+      "summary": "Yapay zekâ özelliklerinin nerede çalıştığını; veri paylaşımı, internet bağlantısı ve cihaz kaynaklarına etkisi üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "ofis-bilgisayari-alirken-nelere-dikkat-edilmeli",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Ofis bilgisayarı: sessizlik, port, yönetim, gürültü",
+      "oldSummary": "RGB kasa, muhasebe masasında gürültü ve toz üretir.",
+      "title": "Ofis bilgisayarı seçerken performans ve bağlantılar",
+      "summary": "Ofis yazılımları, çoklu ekran, bağlantı noktaları, çalışma sesi ve servis ihtiyaçlarına göre bilgisayar seçmek için kontrol listesi."
+    },
+    {
+      "id": "orta-segment-telefonlarda-fiyat-performans-yarisi-buyuyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Orta segment telefon: nerede para, nerede ödün?",
+      "oldSummary": "Flagship kamerasının slaytı, orta segmentin gece fotoğrafı değildir.",
+      "title": "Orta segment telefonlarda fiyat ve özellik karşılaştırması",
+      "summary": "Orta segment modelleri ekran, kamera, pil, güncelleme desteği ve servis seçenekleriyle birlikte değerlendirerek bütçeye uygun seçim yapma rehberi."
+    },
+    {
+      "id": "oyuncu-bilgisayarlarinda-ekran-karti-secimi-yeniden-gundemde",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Oyuncu PC’sinde ekran kartı seçimi: 1080p, 1440p, 4K gerçeği",
+      "oldSummary": "Kartın vitrin modeli değil, monitörünüzün hertz’i ve kasanın güç bütçesi karar verir.",
+      "title": "Oyun bilgisayarında ekran kartı nasıl seçilir?",
+      "summary": "Ekran kartını monitör çözünürlüğü, yenileme hızı, oynanan oyunlar, güç kaynağı ve kasa uyumluluğuna göre değerlendirme rehberi."
+    },
+    {
+      "id": "robot-supurge-modellerinde-haritalama-teknolojisi-gelisiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Robot süpürge: harita, eşik, bakım maliyeti",
+      "oldSummary": "Güzel harita, 2 cm eşiği çıkamayan tekerleği kurtarmaz.",
+      "title": "Robot süpürgede haritalama, eşikler ve bakım",
+      "summary": "Robot süpürge seçerken evin yerleşimi, zemin yapısı, engeller, haritalama özellikleri ve sarf malzemesi maliyetlerine bakılması gereken noktalar."
+    },
+    {
+      "id": "siber-guvenlik-yamalarini-geciktirmek-buyuk-risk-olusturuyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yama disiplini: ev ve küçük ofis için 48 saat kuralı",
+      "oldSummary": "‘Sonra bakarım’ , botnet’in en sevdiği cümledir.",
+      "title": "Ev ve küçük ofiste güvenlik güncellemelerini yönetme",
+      "summary": "Güvenlik yamalarını önceliklendirme, yedek alma, cihazları güncelleme ve işlem sonrası kontrolleri planlama rehberi."
+    },
+    {
+      "id": "sirketler-musteri-hizmetlerinde-yapay-zeka-asistanlarini-deniyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Müşteri hizmeti botu: ne zaman insan, ne zaman taslak?",
+      "oldSummary": "Bot, iade ve öfke hattında espri yapmamalıdır.",
+      "title": "Müşteri hizmetlerinde yapay zekâ asistanları",
+      "summary": "Müşteri sorularına yanıt hazırlama, güncel bilgilere erişim ve gerektiğinde insan temsilciye geçiş için dikkat edilmesi gereken noktalar."
+    },
+    {
+      "id": "sosyal-medya-uygulamalarinda-guvenlik-ozellikleri-artiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Sosyal medya güvenliği: varsayılanı kapatmak bir özelliktir",
+      "oldSummary": "Uygulama ‘güvenlik güncellendi’ der; varsayılan hâlâ herkese açıktır.",
+      "title": "Sosyal medya hesaplarında gizlilik ve güvenlik ayarları",
+      "summary": "Hesap görünürlüğü, uygulama izinleri, oturumlar ve ek doğrulama seçeneklerini gözden geçirmek için pratik bir kontrol listesi."
+    },
+    {
+      "id": "ssd-fiyatlarindaki-degisim-bilgisayar-toplamayi-etkiliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "SSD alırken: TBW, DRAM, yedek, fiyat dalgası",
+      "oldSummary": "7000 MB/s yazısı, kopyalanan 200 GB’lık arşivde ısınır ve düşer.",
+      "title": "SSD seçerken kapasite, dayanıklılık ve hız",
+      "summary": "SSD modellerini kapasite, bağlantı standardı, dayanıklılık bilgisi, uzun aktarım performansı ve yedekleme ihtiyacı üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "teknoloji-alisverisinde-garanti-ve-servis-destegi-neden-onemli",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Teknoloji alışverişinde garanti: kutu fiyatından önce",
+      "oldSummary": "İki yıl garanti yazısı, kapıdaki yetkili servis yoksa kâğıttır.",
+      "title": "Teknoloji alışverişinde garanti ve servis kontrolü",
+      "summary": "Satıcı, garanti kapsamı, servis ağı ve iade koşullarını kontrol ederek ürünün satış sonrası desteğini değerlendirmek için temel adımlar."
+    },
+    {
+      "id": "teknoloji-alisverisinde-kampanya-donemi-basladi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Kampanya dönemi: sepet, fiyat geçmişi, stok tuzağı",
+      "oldSummary": "Kırmızı etiket, dünün şişirme listesinden inmiş olabilir.",
+      "title": "Teknoloji kampanyalarında fiyat ve satıcı kontrolü",
+      "summary": "İndirimleri fiyat geçmişi, satıcı bilgisi, ürün modeli ve toplam ödeme tutarı üzerinden karşılaştırmak için alışveriş kontrol listesi."
+    },
+    {
+      "id": "teknoloji-gundeminde-bugun-one-cikan-basliklar",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Teknoloji gündemini süzme: üç başlık kuralı",
+      "oldSummary": "20 maddelik özet, hiçbiri okunmayan özetdir.",
+      "title": "Teknoloji gündemini düzenli takip etme rehberi",
+      "summary": "Haberleri konu, kaynak ve yayın tarihine göre ayırarak önemli gelişmeleri takip etmek ve tekrarları elemek için bir okuma yöntemi."
+    },
+    {
+      "id": "telefon-alirken-dikkat-edilmesi-gereken-en-onemli-ozellikler",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Telefon alırken: ekran, batarya, güncelleme, servis",
+      "oldSummary": "Vitrin karesi, 24. aydaki yazılımı göstermez.",
+      "title": "Telefon alırken ekran, pil ve güncelleme desteği",
+      "summary": "Telefon seçeneklerini günlük kullanım, ekran, kamera, pil, yazılım desteği ve servis ihtiyacına göre karşılaştırmak için temel kriterler."
+    },
+    {
+      "id": "verimlilik-uygulamalari-gunluk-planlamayi-kolaylastiriyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Görev uygulaması: bir tane seçin, gerisini kapatın",
+      "oldSummary": "Beş uygulama, hiçbiri güncellenmeyen listedir.",
+      "title": "Görev ve planlama uygulaması seçme rehberi",
+      "summary": "Yapılacak işleri düzenlemek için hatırlatıcı, takvim, senkronizasyon ve kullanım kolaylığı özelliklerini karşılaştırma rehberi."
+    },
+    {
+      "id": "video-uretme-yapay-zekalari-icerik-ureticilerin-radarinda",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yapay zekâ video: ne zaman işe yarar, ne zaman izleyiciyi kaybeder?",
+      "oldSummary": "5 saniyelik vitrin karesi, 40 saniyelik yayın ritmini kanıtlamaz.",
+      "title": "Yapay zekâ ile video üretiminde taslak ve yayın kontrolü",
+      "summary": "Video üretme araçlarını sahne taslağı ve kısa içeriklerde kullanırken görüntü tutarlılığı, metin, ses ve son kurgu kontrolleri."
+    },
+    {
+      "id": "windows-pc-kullanicilari-icin-performans-ipuclari",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Windows’ta yavaşlık: başlangıç, disk, ısınma",
+      "oldSummary": "Tema ve ‘oyun modu’, dolu diski ve tozlu fanı düzeltmez.",
+      "title": "Windows bilgisayarda yavaşlama nedenleri nasıl bulunur?",
+      "summary": "Başlangıç uygulamaları, depolama kullanımı ve çalışma sıcaklıklarını kontrol ederek Windows performans sorunlarını araştırma rehberi."
+    },
+    {
+      "id": "yapay-zeka-araclari-is-dunyasinda-yeni-verimlilik-donemi-baslatti",
+      "originalDate": "2026-06-04",
+      "oldTitle": "İşyerinde yapay zekâ: taslak hızı, onay yavaşlığı",
+      "oldSummary": "İlk taslak 10 dakikaya iner; hukuki onay hâlâ 10 gündür.",
+      "title": "İş yerinde yapay zekâ kullanımı ve onay süreçleri",
+      "summary": "E-posta taslağı, toplantı özeti ve benzeri görevlerde yapay zekâyı değerlendirirken veri erişimi, sonuç kontrolü ve çalışan onayının önemi."
+    },
+    {
+      "id": "yapay-zeka-destekli-arama-motorlari-klasik-aramayi-zorluyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yapay zekâ arama: ne zaman kaynak, ne zaman özet?",
+      "oldSummary": "Akıcı cevap, doğrulanmış cevap değildir.",
+      "title": "Yapay zekâ destekli aramada yanıtlar nasıl doğrulanır?",
+      "summary": "Arama özetindeki iddiaları kaynak sayfaları, yayın tarihleri ve bağımsız belgelerle karşılaştırarak kontrol etmek için temel adımlar."
+    },
+    {
+      "id": "yapay-zeka-iceriklerinde-guven-ve-dogrulama-daha-onemli-hale-geldi",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yapay zekâ metnini doğrulama: üç kaynak kuralı",
+      "oldSummary": "Akıcı Türkçe, doğru Türkçe değildir.",
+      "title": "Yapay zekâ metinlerinde bilgi ve kaynak doğrulama",
+      "summary": "Üretilen metinlerdeki sayı, tarih ve alıntıları birincil kaynaklara dönerek kontrol etme ve doğrulanamayan bilgileri ayırma rehberi."
+    },
+    {
+      "id": "yayin-platformlari-yaz-kataloglarini-guncelliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yaz katalogları: hangi abonelik bu ay açılır?",
+      "oldSummary": "Aynı yaz, üç platformun ‘en iyi yazı’ olamaz.",
+      "title": "Dijital yayın aboneliklerinde katalog karşılaştırması",
+      "summary": "Platform kataloglarını izlemek istediğiniz yapımlar, bölgesel erişim, yayın tarihleri ve abonelik maliyeti üzerinden karşılaştırma rehberi."
+    },
+    {
+      "id": "yazilim-gelistiriciler-icin-yapay-zeka-destekli-araclar-yayginlasiyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Geliştirici yapay zekâsı: otomatik tamamlama, PR, sır",
+      "oldSummary": "Asistan, derlenen kod üretir; anlaşılan kod üretmeyebilir.",
+      "title": "Yazılım geliştirmede yapay zekâ araçlarını değerlendirme",
+      "summary": "Kod tamamlama ve değişiklik önerilerini kullanırken veri gizliliği, kod incelemesi, test ve ekip kurallarına dikkat edilmesi gereken noktalar."
+    },
+    {
+      "id": "yeni-film-ve-dizi-takvimi-izleyiciler-icin-hareketli-geciyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yayın takvimini sadeleştirme: bu ay ne izlenir?",
+      "oldSummary": "Aynı hafta 12 prömiyer, sizin 6 saatinizi 12’ye bölmez.",
+      "title": "Film ve dizi yayın takvimini planlama rehberi",
+      "summary": "Yeni film ve sezonları yayın tarihi, platform, bölüm süresi ve izleme tercihlerinize göre düzenlemek için pratik öneriler."
+    },
+    {
+      "id": "yeni-nesil-dizustu-bilgisayarlar-daha-hafif-ve-guclu-geliyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Dizüstü seçimi: watt, ekran, tamir, ağırlık",
+      "oldSummary": "1.1 kg gövde, 400 gram tuğla adaptörle çantada 1.5 kg’dır.",
+      "title": "Dizüstü bilgisayar seçerken ekran, ağırlık ve pil",
+      "summary": "Taşınabilir bilgisayarları kullanım amacı, ekran, pil, bağlantılar, yükseltme imkânı ve adaptör dâhil taşıma yükü üzerinden değerlendirme rehberi."
+    },
+    {
+      "id": "yerli-girisimler-yapay-zeka-destekli-cozumler-gelistiriyor",
+      "originalDate": "2026-06-04",
+      "oldTitle": "Yerli yapay zekâ girişimi: müşteri hangi soruyu sormalı?",
+      "oldSummary": "Yerli olmak, verinin Türkiye’de kaldığı anlamına gelmez.",
+      "title": "Yapay zekâ hizmeti sunan girişimlere hangi sorular sorulmalı?",
+      "summary": "Bir yapay zekâ hizmetini veri işleme yeri, erişim izinleri, destek, maliyet ve hizmetten ayrılma koşulları açısından değerlendirme rehberi."
+    },
+    {
+      "id": "airdrop-destegine-sahip-tum-android-telefonlar",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Android’de AirDrop benzeri paylaşım: hangi telefon, hangi ayar?",
+      "oldSummary": "‘Destekli telefonlar’ tablosu, ayar kapalıysa boştur.",
+      "title": "Android’de yakındaki cihazlarla dosya paylaşımı",
+      "summary": "Telefonlar arasında dosya gönderirken uyumluluk, görünürlük izinleri ve bağlantı ayarlarını kontrol etmek için temel adımlar."
+    },
+    {
+      "id": "animasyon-dunyasinda-yeni-proje-duyuruldu",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Animasyon projesi haberi: stüdyo, hedef yaş, platform",
+      "oldSummary": "Duyuru posteri, bölüm sayısı ve tarih değildir.",
+      "title": "Animasyon duyurularında stüdyo, yaş ve yayın bilgisi",
+      "summary": "Yeni animasyon projelerini değerlendirirken yapımcı stüdyo, hedef yaş grubu, yayın platformu ve açıklanmış tarih bilgilerine bakma rehberi."
+    },
+    {
+      "id": "gelisim-ekipleri-icin-yeni-kodlama-araclari-tanitildi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Yeni kod aracı: ekibe alma kontrol listesi",
+      "oldSummary": "Haftalık yeni araç, tamamlanan işi artırmaz; bağlam değiştirmeyi artırır.",
+      "title": "Geliştirme ekibine yeni kodlama aracı seçme rehberi",
+      "summary": "Yeni bir aracı mevcut iş akışına almadan önce uyumluluk, lisans, veri erişimi, bakım ve ekip eğitimi ihtiyaçlarını değerlendirme adımları."
+    },
+    {
+      "id": "haftanin-oyun-firsatlari-ve-ucretsiz-yapimlari-aciklandi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Ücretsiz ve indirimli oyunları güvenli takip etme rehberi",
+      "oldSummary": "Ücretsiz yazısı, her zaman bedava ve güvenli demek değildir; mağaza ve süre notu şarttır.",
+      "title": "Ücretsiz ve indirimli oyunları takip etme rehberi",
+      "summary": "Oyun fırsatlarını mağaza, kampanya süresi, hesap koşulları ve edinilen erişimin kapsamı üzerinden kontrol etmek için temel bilgiler."
+    },
+    {
+      "id": "haftanin-teknoloji-firsatlari-listelendi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Teknoloji fırsatı: sahte kupon, gri kutu, iade",
+      "oldSummary": "Yüzde 70 indirim, dün şişirilmiş etiketten iner.",
+      "title": "Teknoloji fırsatlarında kupon, satıcı ve iade kontrolü",
+      "summary": "Kampanyalı ürünlerde kupon koşulları, satıcı güvenilirliği, garanti ve iade seçeneklerini birlikte incelemek için alışveriş kontrol listesi."
+    },
+    {
+      "id": "hayatta-kalma-oyunlarinda-yeni-sezon-icerikleri",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Hayatta kalma oyunlarında sezon geçişi: neyi sıfırlar, neyi tutar?",
+      "oldSummary": "Yeni sezon, her şeyi silmez; hangisinin sıfırlandığını okumak, yayından daha önemlidir.",
+      "title": "Hayatta kalma oyunlarında sezon değişiklikleri",
+      "summary": "Sezon geçişinde karakter ilerlemesi, sunucu sıfırlaması ve eşya durumunu anlamak için resmî yama notlarında kontrol edilecek başlıklar."
+    },
+    {
+      "id": "konsol-oyunculari-icin-sistem-guncellemesi-yayinlandi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Konsol güncellemesi gelince kontrol listesi",
+      "oldSummary": "Güncelleme sonrası siyah ekran paniği çoğu zaman depolama, hesap ve ağ sırasıyla çözülür.",
+      "title": "Konsol güncellemelerinde hazırlık ve son kontrol",
+      "summary": "Güncelleme öncesi depolama ve bağlantı kontrolü, işlem sonrası hesap ve oyun erişimini gözden geçirmek için temel adımlar."
+    },
+    {
+      "id": "mobil-oyunlarda-grafik-kalitesi-hizla-artiyor",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Mobil oyunda grafik ve pil: ayarları nasıl dengelemeli?",
+      "oldSummary": "Daha parlak vitrin karesi, daha iyi oynanış demek değildir; ısınma ve kare süresi asıl ölçü.",
+      "title": "Mobil oyunlarda grafik, performans ve pil dengesi",
+      "summary": "Grafik ayarlarını kare hızı, çalışma sıcaklığı ve pil tüketimiyle birlikte değerlendirerek mobil oyun deneyimini düzenleme rehberi."
+    },
+    {
+      "id": "oyun-abonelik-servislerine-yeni-yapimlar-eklendi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Game Pass mi PlayStation Plus mı? 2026 abonelik rehberi",
+      "oldSummary": "Abonelik seçimi marka sadakati değil; cihaz, seans süresi ve katalog katmanı meselesidir.",
+      "title": "Game Pass ve PlayStation Plus nasıl karşılaştırılır?",
+      "summary": "Oyun aboneliklerini kullanılan cihaz, katalog kapsamı, abonelik katmanı ve oynama alışkanlıklarına göre değerlendirmek için temel kriterler."
+    },
+    {
+      "id": "oyuncu-ekipmanlarinda-fiyat-performans-secimleri",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Oyuncu ekipmanında fiyat/performans: mouse, kulaklık, klavye",
+      "oldSummary": "İyi ekipman, vitrin ışığı değil; tutuş, rahatlık ve değiştirilebilir parça meselesidir.",
+      "title": "Oyuncu ekipmanı seçerken konfor ve kullanım ihtiyacı",
+      "summary": "Fare, klavye ve kulaklıkları tutuş, ergonomi, bağlantı türü, dayanıklılık ve bütçe üzerinden karşılaştırma rehberi."
+    },
+    {
+      "id": "oyuncu-kadrosu-guclenen-yeni-dram-dizisi-tanitildi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Yeni dram dizisi: kadro, showrunner, bölüm süresi",
+      "oldSummary": "Üç ünlü isim, 8×60’ın ritmini garantilemez.",
+      "title": "Dram dizisi seçerken kadro ve anlatım biçimi",
+      "summary": "Yeni bir diziyi oyuncu kadrosunun yanında yaratıcı ekip, hikâye, bölüm süresi ve yayın biçimiyle değerlendirme rehberi."
+    },
+    {
+      "id": "populer-dizinin-yeni-sezon-tarihi-aciklandi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Dizi sezon tarihi: pencere, bölge, spoiler",
+      "oldSummary": "‘2026 sonu’ bir tarih değil, bir penceredir.",
+      "title": "Dizilerde yeni sezon tarihini doğru takip etme",
+      "summary": "Kesin yayın tarihi ile tahmini yayın aralığını ayırmak; platform, bölge ve resmî duyuruları kontrol etmek için temel noktalar."
+    },
+    {
+      "id": "populer-uygulamada-arayuz-yenilemesi-basladi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Uygulama arayüzü yenilenince ne yapılır?",
+      "oldSummary": "Düğme yer değiştirdi diye özellik gitmiş sanılır; çoğu zaman menü taşınmıştır.",
+      "title": "Uygulama arayüzü değiştiğinde ayarlar nasıl bulunur?",
+      "summary": "Bir uygulama yenilendiğinde taşınan menüleri, değişen izinleri ve hesap ayarlarını kontrol etmek için pratik adımlar."
+    },
+    {
+      "id": "robotik-sistemlerde-yapay-zeka-kullanimi-genisliyor",
+      "originalDate": "2026-06-03",
+      "oldTitle": "İşyerinde robot + yapay zekâ: güvenlik çemberi",
+      "oldSummary": "Yumuşak demo, 400 kg’lık kolun yanındaki stajyer değildir.",
+      "title": "İş yerinde yapay zekâ destekli robotları değerlendirme",
+      "summary": "Robotik sistemlerde görev uygunluğu, entegrasyon, bakım ve güvenlik doğrulaması hakkında değerlendirilmesi gereken temel başlıklar."
+    },
+    {
+      "id": "sarj-teknolojileri-daha-guvenli-ve-hizli-hale-geliyor",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Telefon şarjı: watt, kablo, ısınma, sahte kafa",
+      "oldSummary": "120W, yastık altında ve sahte kabloda yangın senaryosudur.",
+      "title": "Telefon şarjında adaptör, kablo ve uyumluluk",
+      "summary": "Şarj donanımını seçerken cihazın desteklediği standartları, adaptör ve kablo uyumunu ve kullanım koşullarını kontrol etme rehberi."
+    },
+    {
+      "id": "ses-klonlama-teknolojileri-icin-guvenlik-tartismasi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Ses klonu: rıza, dolandırıcılık, ne yapılmaz?",
+      "oldSummary": "30 saniyelik örnek, annenizin sesiyle borç isteyebilir.",
+      "title": "Ses klonlama teknolojilerinde izin ve güvenlik",
+      "summary": "Sentetik seslerin kullanımında izin, kişisel kayıtların paylaşımı ve ses taklidine dayalı dolandırıcılık girişimlerine karşı doğrulama yöntemleri."
+    },
+    {
+      "id": "yapay-zeka-etiketi-uygulamalarda-daha-gorunur-olacak",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Uygulamalarda yapay zekâ etiketi: ne işe yarar?",
+      "oldSummary": "‘AI ile üretildi’ yazısı, içeriğin doğru olduğunu söylemez.",
+      "title": "Uygulamalarda yapay zekâ etiketi ne anlama gelir?",
+      "summary": "Yapay zekâ ile üretilen içeriği belirten etiketlerin amacı, kullanıcıya sunduğu bilgi ve içerik doğrulamasındaki sınırları."
+    },
+    {
+      "id": "yazilim-testlerinde-otomasyon-kullanimi-artiyor",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Test otomasyonu: neyi otomatikleştirin, neyi elle bırakın?",
+      "oldSummary": "Her tıklamayı kaydetmek, bakımı testten pahalı hale getirir.",
+      "title": "Yazılım testlerinde otomasyon kapsamı nasıl seçilir?",
+      "summary": "Tekrarlanan kontrolleri otomatikleştirirken bakım maliyeti, test güvenilirliği ve elle inceleme gerektiren senaryoları değerlendirme rehberi."
+    },
+    {
+      "id": "yeni-cikacak-aksiyon-oyunu-icin-ilk-oynanis-videosu-geldi",
+      "originalDate": "2026-06-03",
+      "oldTitle": "Oynanış videosu nasıl okunur? Kameradan gerçeğe",
+      "oldSummary": "Oynanış kesiği kanıt değil, ipucudur; HUD, kamera ve kesilmeyen 3 dakika arayın.",
+      "title": "Oynanış videoları izlerken nelere bakılmalı?",
+      "summary": "Oyun görüntülerini arayüz, kamera, kesintisiz oynanış ve gösterilen sürüm bilgisi üzerinden değerlendirerek tanıtımı yorumlama rehberi."
+    },
+    {
+      "id": "cumhurbaskani-erdogandan-yapay-zeka-aciklamasi-dunya-keskin-bir-donusumden-geciyor",
+      "originalDate": "2026-04-30",
+      "oldTitle": "Cumhurbaşkanı Erdoğan’dan ‘yapay zekâ’ açıklaması: Dünya keskin bir dönüşümden geçiyor",
+      "oldSummary": "Değerli misafirler, uluslararası araştırmalar OECD ülkelerinin büyük bölümünde çalışma çağındaki nüfusun daraldığını gösteriyor. Nüfusumuz giderek yaşlanırken, iş gücü piyasalarımız yeni baskılara, yeni meydan okumalara maruz kalıyor. Dijit",
+      "title": "Cumhurbaşkanı Erdoğan’ın yapay zekâ ve dönüşüm açıklaması",
+      "summary": "Cumhurbaşkanı Erdoğan’ın konuşmasında yapay zekâ, teknolojik dönüşüm ve iş gücü piyasasına ilişkin değerlendirmeler yer alıyor."
+    },
+    {
+      "id": "chrome-bellek-kullanimi-performans-rehberi",
+      "originalDate": "2026-12-08",
+      "oldTitle": "Chrome çok bellek kullanıyorsa neyi kontrol etmelisin?",
+      "oldSummary": "Açık sekme sayısı tek başına açıklama değildir. Etkin işini, arka plan sekmelerini ve uzantıları ayrı değerlendir.",
+      "title": "Chrome’un bellek kullanımını kontrol etme rehberi",
+      "summary": "Chrome Görev Yöneticisi, arka plan sekmeleri ve uzantılar üzerinden bellek tüketiminin nedenini araştırmak için adım adım kontroller."
+    },
+    {
+      "id": "windows-11-depolama-alani-temizleme-rehberi",
+      "originalDate": "2026-12-08",
+      "oldTitle": "Windows 11’de yer aç: önce neyin alan kapladığını bul",
+      "oldSummary": "Disk temizleyici kurmadan önce depolama dağılımını, indirmelerini ve bulut dosyalarını ayır. Kontrol ederek ilerleyen bir temizlik planı.",
+      "title": "Windows 11’de depolama alanı açma rehberi",
+      "summary": "Depolama dağılımı, geçici dosyalar, indirilenler ve bulut dosyalarını kontrol ederek hangi verilerin yer kapladığını belirleme rehberi."
+    },
+    {
+      "id": "abden-yapay-zeka-kaynakli-siber-tehditlere-karsi-yeni-adim-sirketleri-neler-bekliyor",
+      "originalDate": "2026-07-29",
+      "oldTitle": "AB’den Yapay Zekâ Kaynaklı Siber Tehditlere Karşı Dev Hamle: Şirketler Yeni Güvenlik Dönemine Hazırlanıyor",
+      "oldSummary": "Avrupa Komisyonu, gelişmiş yapay zekânın siber güvenlik risklerine karşı yeni eylem planını duyurdu; şirketler için denetim ve dayanıklılık dönemi başlıyor.",
+      "title": "Avrupa Komisyonundan yapay zekâ kaynaklı siber risklere ilişkin plan",
+      "summary": "Avrupa Komisyonunun yapay zekâ ve siber güvenlik konulu planında ele alınan riskler ile şirketlerin hazırlık sürecine ilişkin başlıklar."
+    },
+    {
+      "id": "microsoft-copilot-cowork-genel-kullanima-acildi-kurumsal-yapay-zeka-ajanlarinda-yeni-donem",
+      "originalDate": "2026-07-13",
+      "oldTitle": "Microsoft Copilot Cowork genel kullanıma açıldı: Kurumsal yapay zeka ajanlarında yeni dönem",
+      "oldSummary": "Microsoft, Copilot Cowork aracını dünya genelinde kullanıma açtı. Kurumsal yapay zeka ajanları artık uzun görevleri uçtan uca yürütebiliyor.",
+      "title": "Microsoft Copilot Cowork ve kurumsal görevler",
+      "summary": "Copilot Cowork’ün kurumsal görevlerdeki kullanımını, veri erişimi ve çalışanların süreçleri kontrol etmesi açısından ele alıyoruz."
+    },
+    {
+      "id": "yurt-disi-telefon-kayitlarinda-e-devlet-donemi-ve-2026-harci",
+      "originalDate": "2026-07-02",
+      "oldTitle": "Yurt dışı telefon kayıtlarında e-Devlet dönemi ve 2026 harcı",
+      "oldSummary": "Yurt dışından getirilen telefonlarda IMEI kaydı e-Devlet üzerinden yürütülüyor; 2026 harcı ise 54 bin TL bandına çıkmış durumda.",
+      "title": "Yurt dışından getirilen telefonlarda IMEI kaydı",
+      "summary": "IMEI kayıt işlemlerini değerlendirirken cihaz bilgisi, başvuru koşulları ve güncel resmî ücretin kontrol edilmesi gereken noktalar."
+    }
+  ]
+}
