@@ -345,8 +345,8 @@
     ],
     "sources": [
       [
-        "www.disneyplus.com",
-        "https://www.disneyplus.com"
+        "Disney · Annecy 2026 ve The Doomies",
+        "https://thewaltdisneycompany.com/news/animation-annecy-2026-announcements/"
       ]
     ],
     "reviewed": "2026-12-08"
@@ -1574,8 +1574,8 @@
     ],
     "sources": [
       [
-        "github.blog",
-        "https://github.blog"
+        "GitHub · Copilot öğrenci planı ve otomatik model seçimi",
+        "https://github.com/orgs/community/discussions/189268"
       ]
     ],
     "reviewed": "2026-12-08"
@@ -1869,8 +1869,8 @@
     ],
     "sources": [
       [
-        "news.xbox.com",
-        "https://news.xbox.com/"
+        "Xbox Wire · 22–26 Haziran 2026 çıkışları",
+        "https://news.xbox.com/en-us/2026/06/19/next-week-on-xbox-new-games-for-june-22-to-26/"
       ]
     ],
     "reviewed": "2026-12-08"
@@ -1889,8 +1889,8 @@
     ],
     "sources": [
       [
-        "news.xbox.com",
-        "https://news.xbox.com/"
+        "Xbox Wire · Games Showcase 2026 özeti",
+        "https://news.xbox.com/en-us/2026/06/07/xbox-games-showcase-2026-recap-everything-announced/"
       ]
     ],
     "reviewed": "2026-12-08"
@@ -1909,8 +1909,8 @@
     ],
     "sources": [
       [
-        "news.xbox.com",
-        "https://news.xbox.com/"
+        "Xbox Wire · Gamertag, Game Hubs ve istek listesi denemeleri",
+        "https://news.xbox.com/en-us/2026/06/24/xbox-insiders-august-2026-console-features/"
       ]
     ],
     "reviewed": "2026-12-08"
@@ -1929,8 +1929,8 @@
     ],
     "sources": [
       [
-        "news.xbox.com",
-        "https://news.xbox.com/"
+        "Xbox Wire · 20–24 Temmuz 2026 çıkışları",
+        "https://news.xbox.com/en-us/2026/07/17/next-week-on-xbox-new-games-for-july-20-to-24/"
       ]
     ],
     "reviewed": "2026-12-08"
@@ -2060,5 +2060,47 @@
       ]
     ],
     "reviewed": "2026-12-08"
+  },
+  "android-gelistirici-araclarinda-verimlilik-odakli-uc-yeni-guncelleme-duyuruldu": {
+    "html": "\n\t\t\t\t<p>Android Developers Blog’da yayımlanan duyuru, Android uygulaması geliştiren ekipler için verimlilik odaklı üç güncellemeyi öne çıkarıyor. Resmi blog yazısında Android Studio, komut satırı araçları ve performans ölçümü tarafındaki yenilikler geliştirici deneyimi başlığı altında toplanıyor.</p>\n<p>Android ekosisteminde uygulama geliştirme süreci yalnızca kod yazmaktan ibaret değil. Test, derleme, performans ölçümü, hata ayıklama ve mağaza gerekliliklerine uyum gibi çok sayıda aşama aynı proje içinde yürütülüyor. Bu nedenle geliştirici araçlarında yapılan küçük iyileştirmeler bile ekiplerin günlük çalışma temposunu doğrudan etkileyebiliyor.</p>\n<h2 id=\"bolum-1\">Android Studio ve araç zinciri neden önemli?</h2>\n<p>Android Studio, Android uygulamalarının geliştirilmesinde kullanılan temel araçlardan biri. Yeni sürümlerde editör içi yardımlar, performans izleme, test araçları ve yapay zeka destekli iş akışları daha fazla öne çıkıyor. Bu araçlar, uygulama sahiplerinin daha kararlı, hızlı ve güvenli uygulamalar yayımlamasına katkı sağlayabiliyor.</p>\n<p>Komut satırı tarafındaki geliştirmeler ise özellikle otomasyon kuran ekipler için önemli. Sürekli entegrasyon, derleme ve test sistemlerinde komut satırı araçları kullanıldığı için bu alandaki güncellemeler doğrudan üretim sürecine yansıyor.</p>\n<h2 id=\"bolum-2\">Son kullanıcıya etkisi dolaylı</h2>\n<p>Bu duyurular ilk bakışta geliştiricilere yönelik teknik başlıklar gibi görünse de sonuçları kullanıcı deneyimine de yansıyabilir. Daha iyi test edilen ve daha hızlı optimize edilen uygulamalar, son kullanıcı tarafında daha stabil çalışma, daha az hata ve daha iyi performans anlamına gelebilir.</p>\n<p>Kaynak: <a href=\"https://android-developers.googleblog.com/2026/06/android-developer-productivity-updates.html\" target=\"_blank\" rel=\"noopener\">android-developers.googleblog.com</a></p>\t\t<p>Görsel kaynağı: <a href=\"https://android-developers.googleblog.com/2026/06/android-developer-productivity-updates.html\" target=\"_blank\" rel=\"noopener\">android-developers.googleblog.com</a></p>\n\n",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
+  },
+  "github-copilot-icin-tarayici-araclari-vs-codeda-genel-kullanima-acildi": {
+    "html": "\n\t\t\t\t<p>GitHub, Copilot için VS Code içinde kullanılan tarayıcı araçlarının genel kullanıma açıldığını duyurdu. GitHub Changelog üzerinden yayımlanan açıklama, Copilot’un kod yazma desteğinin yanında web uygulamalarını inceleme ve tarayıcı tabanlı iş akışlarında daha etkin rol almasını hedefliyor.</p>\n<p>Tarayıcı araçları, özellikle web arayüzü geliştiren ekipler için önem taşıyor. Geliştirici bir sayfanın davranışını, arayüzdeki hataları veya test edilmesi gereken noktaları kod editöründen çıkmadan takip edebiliyor. Bu yapı, Copilot’un yalnızca kod öneren bir yardımcı olmaktan çıkıp geliştirme sürecinin daha geniş bölümüne katılmasını sağlıyor.</p>\n<h2 id=\"bolum-1\">VS Code tarafındaki etkisi</h2>\n<p>VS Code, çok sayıda yazılımcı tarafından ana geliştirme ortamı olarak kullanılıyor. Copilot’un tarayıcı araçlarının bu editör içinde genel kullanıma açılması, web uygulaması geliştirme, hata inceleme ve sayfa davranışı kontrolü gibi işlemleri daha erişilebilir hale getiriyor.</p>\n<p>Bu tür entegrasyonlar, geliştiricilerin terminal, editör ve tarayıcı arasında sürekli geçiş yapmasını azaltabilir. Özellikle küçük ekiplerde ve hızlı prototip çalışmalarında, kodun yazıldığı yer ile test edildiği yer arasındaki mesafenin kısalması üretim sürecini hızlandırabilir.</p>\n<h2 id=\"bolum-2\">Yazılım ekipleri için takip edilmesi gereken nokta</h2>\n<p>Copilot’un tarayıcı araçları genel kullanıma açılmış olsa da ekiplerin bu tür yapay zeka destekli araçları kod inceleme ve güvenlik kontrolünün yerine koymaması gerekiyor. Üretilen veya önerilen değişiklikler, özellikle kullanıcı verisi, ödeme akışı ve kimlik doğrulama gibi alanlarda insan kontrolünden geçirilmelidir.</p>\n<p>Kaynak: <a href=\"https://github.blog/changelog/2026-07-01-browser-tools-for-github-copilot-in-vs-code-are-generally-available/\" target=\"_blank\" rel=\"noopener\">github.blog</a></p>\t\t<p>Görsel kaynağı: <a href=\"https://github.blog/changelog/2026-07-01-browser-tools-for-github-copilot-in-vs-code-are-generally-available/\" target=\"_blank\" rel=\"noopener\">github.blog</a></p>\n\n",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
+  },
+  "google-gemini-cli-adini-antigravity-cli-olarak-degistirme-surecini-duyurdu": {
+    "html": "\n\t\t\t\t<p>Google Developers Blog’da yayımlanan duyuruya göre Gemini CLI için yürütülen geçiş süreci Antigravity CLI adıyla devam edecek. Duyuru, yapay zeka destekli geliştirici araçlarının komut satırı, IDE ve bulut akışları içinde daha merkezi bir konuma taşındığını gösteriyor.</p>\n<p>Komut satırı araçları, yazılımcıların proje oluşturma, dosya inceleme, kod düzenleme ve test süreçlerinde doğrudan terminal üzerinden çalışmasını sağlıyor. Yapay zeka özellikleri bu yapıya eklendiğinde, geliştiriciler doğal dil ile komut verebiliyor ve rutin işlemleri daha kısa adımlarla tamamlayabiliyor.</p>\n<h2 id=\"bolum-1\">Geliştiriciler için ne değişiyor?</h2>\n<p>Gemini CLI’den Antigravity CLI’ye geçiş, yalnızca isim değişikliği olarak görülmemeli. Google’ın resmi duyurusu, geliştirici deneyimini daha bütünlüklü hale getiren yeni bir araç yönelimine işaret ediyor. Bu yaklaşımda amaç, yapay zeka destekli görevlerin tek bir sohbet ekranına sıkışmadan geliştirme ortamının doğal parçası haline gelmesi.</p>\n<p>Araçların komut satırında çalışması, özellikle büyük projelerde hızlı gezinme, dosya üretme, hata ayıklama ve kod akışlarını düzenleme açısından önem taşıyor. Geliştirici, kod tabanı içinde daha az bağlam değiştirerek işlem yapabiliyor.</p>\n<h2 id=\"bolum-2\">Yapay zeka araçlarında yeni çizgi</h2>\n<p>Google’ın bu duyurusu, yapay zeka destekli yazılım araçlarının yalnızca metin üretmekten çıkıp, geliştiricinin günlük iş akışını yöneten ajan benzeri yapılara dönüştüğünü gösteriyor. Bu nedenle komut satırı ve IDE entegrasyonları, 2026’da yazılım kategorisindeki en önemli başlıklardan biri olmaya devam ediyor.</p>\n<p>Kaynak: <a href=\"https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/\" target=\"_blank\" rel=\"noopener\">developers.googleblog.com</a></p>\t\t<p>Görsel kaynağı: <a href=\"https://developers.googleblog.com/en/an-important-update-transitioning-gemini-cli-to-antigravity-cli/\" target=\"_blank\" rel=\"noopener\">developers.googleblog.com</a></p>\n\n",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
+  },
+  "google-i-o-2026-gelistirici-oturumlarinda-yapay-zeka-araclari-one-cikti": {
+    "html": "\n\t\t\t\t<p>Google Developers Blog, Google I/O 2026 geliştirici ana oturumunda paylaşılan duyuruları resmi blog yazısında topladı. Duyurular, yapay zeka araçları, Android geliştirme, web teknolojileri ve Google Cloud ekosistemi gibi farklı başlıkları kapsıyor.</p>\n<p>Google I/O, şirketin geliştirici ekosistemine yönelik en önemli etkinliklerinden biri. Bu etkinlikte paylaşılan araçlar, yalnızca yazılımcıları değil; uygulama sahiplerini, işletmeleri ve teknoloji ürünlerini kullanan son kullanıcıları da dolaylı olarak etkiliyor.</p>\n<h2 id=\"bolum-1\">Yapay zeka geliştirici araçlarının merkezi haline geliyor</h2>\n<p>2026 duyurularında yapay zeka, farklı ürün gruplarının ortak zemini olarak öne çıkıyor. Geliştiriciler için hazırlanan araçlar; kod üretimi, test, uygulama içi özellikler, veri işleme ve kullanıcı deneyimi tarafında daha fazla yapay zeka desteği sunmayı hedefliyor.</p>\n<p>Bu yaklaşım, teknoloji şirketlerinin yapay zekayı ayrı bir ürün olarak değil, mevcut yazılım geliştirme süreçlerinin içine yerleştirdiğini gösteriyor. Android, web ve bulut araçlarının aynı ana oturumda birlikte ele alınması da bu bütünleşik yapıyı destekliyor.</p>\n<h2 id=\"bolum-2\">Teknoloji pazarına etkisi</h2>\n<p>Geliştiricilere sunulan yeni araçlar, zamanla kullanıcıların kullandığı uygulamalara ve servis deneyimlerine yansıyor. Daha hızlı geliştirme, daha kapsamlı test süreçleri ve yapay zeka destekli özellikler; mobil uygulamalar, web servisleri ve kurumsal yazılımlarda yeni standartların oluşmasına katkı sağlayabilir.</p>\n<p>Kaynak: <a href=\"https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/\" target=\"_blank\" rel=\"noopener\">developers.googleblog.com</a></p>\t\t<p>Görsel kaynağı: <a href=\"https://developers.googleblog.com/all-the-news-from-the-google-io-2026-developer-keynote/\" target=\"_blank\" rel=\"noopener\">developers.googleblog.com</a></p>\n\n\n",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
+  },
+  "yapay-zeka-cihazlari-iddialari-hizlanirken-openai-donanim-ekibini-buyutuyor": {
+    "html": "\n\t\t\t\t<p>Yapay zeka odaklı yeni cihazlar teknoloji gündeminin en çok izlenen başlıklarından biri haline geldi. OpenAI, resmi açıklamasında Jony Ive’ın kurduğu io Products ekibinin OpenAI ile birleştiğini duyurdu. Açıklamada, ekibin OpenAI’nin araştırma, mühendislik ve ürün ekipleriyle daha yakın çalışacağı belirtildi.</p>\n<p>OpenAI’nin resmi metni doğrudan bir akıllı telefon duyurusu yapmıyor. Ancak şirketin donanım ve tasarım tarafındaki kadrosunu güçlendirmesi, yapay zeka ile geleneksel ekran/uygulama arayüzleri arasındaki ilişkiyi yeniden kurmayı hedefleyen ürünlerin gündemde olduğunu gösteriyor.</p>\n<h2 id=\"bolum-1\">Resmi bilgi ile iddia arasındaki fark</h2>\n<p>OpenAI tarafında doğrulanmış bilgi, io ekibinin şirkete katılması ve Jony Ive ile LoveFrom’un tasarım sorumluluğu üstlenmesiyle sınırlı. MediaTek veya başka bir çip üreticisiyle yapay zeka odaklı telefon geliştirildiğine dair haberler ise resmi duyuru niteliği taşımıyor; bu nedenle teknoloji gündemindeki iddia olarak takip edilmesi gerekiyor.</p>\n<p>Benzer şekilde SpaceX veya Elon Musk ile ilişkilendirilen yapay zeka cihazı iddialarında da resmi açıklama bulunmadan kesin ifade kullanmak doğru değil. Bu tür sızıntılar, doğrulanmış ürün duyurusuna dönüşmediği sürece haber dilinde iddia olarak aktarılmalı.</p>\n<h2 id=\"bolum-2\">Yeni cihaz arayışı neden önemli?</h2>\n<p>Telefon ve bilgisayarlar uzun süredir uygulama merkezli bir kullanım düzenine sahip. Yapay zeka ajanlarının yaygınlaşmasıyla birlikte teknoloji şirketleri, kullanıcının uygulama aramak yerine görev tanımladığı yeni arayüzler üzerinde çalışıyor. Bu nedenle OpenAI’nin donanım ve tasarım ekibini büyütmesi, yalnızca yeni bir cihaz ihtimali değil, yapay zekanın günlük cihaz deneyimini nasıl değiştireceği açısından da izleniyor.</p>\n<p>Resmi kaynak: <a href=\"https://openai.com/sam-and-jony/\" target=\"_blank\" rel=\"noopener\">openai.com</a></p>\n\n",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
+  },
+  "yapay-zeka-sunuculari-bellek-pazarinda-fiyat-baskisini-artiriyor": {
+    "html": "\n\t\t\t\t<p>Yapay zeka veri merkezleri için yapılan büyük ölçekli yatırımlar, bellek pazarındaki arz dengesini değiştirmeye devam ediyor. TrendForce’un 31 Mart 2026 tarihli analizine göre DRAM tedarikçileri kapasiteyi HBM ve sunucu uygulamalarına kaydırırken, NAND tarafında da kurumsal SSD talebi öne çıkıyor.</p>\n<p>Raporda geleneksel DRAM kontrat fiyatlarının 2026’nın ikinci çeyreğinde çeyreklik bazda yüzde 58-63 aralığında artmasının beklendiği, NAND Flash kontrat fiyatlarında ise yüzde 70-75 bandında yükseliş öngörüldüğü belirtiliyor. Bu tablo, yalnızca veri merkezi tarafını değil, tüketici elektroniği pazarını da etkiliyor.</p>\n<h2 id=\"bolum-1\">PC ve telefon maliyetleri neden etkileniyor?</h2>\n<p>AI sunucularında kullanılan yüksek kapasiteli bellek ve depolama ürünleri, üreticiler için daha yüksek kârlı alanlar oluşturuyor. Tedarikçilerin kapasiteyi sunucu ve veri merkezi ürünlerine yönlendirmesi, PC üreticileri, telefon markaları ve modül üreticileri için ayrılan kapasiteyi sınırlayabiliyor.</p>\n<p>TrendForce, akıllı telefon üreticilerinin yükselen mobil DRAM maliyetleri nedeniyle üretim planlarını gözden geçirebileceğini, grafik DRAM tarafında da dizüstü bilgisayar ve oyun cihazları üzerindeki maliyet baskısının arttığını aktarıyor.</p>\n<h2 id=\"bolum-2\">Tüketici tarafında beklenen sonuç</h2>\n<p>Bellek ve depolama maliyetlerindeki artış, yeni bilgisayar, telefon, ekran kartı ve oyun konsolu fiyatlarına doğrudan veya dolaylı şekilde yansıyabilir. Üreticiler kısa vadede kapasite, model çeşitliliği ve stok yönetimiyle fiyat baskısını azaltmaya çalışsa da AI sunucu talebinin güçlü kalması, 2026 boyunca bellek pazarında sıkı bir görünüm oluşturuyor.</p>\n<p>Kaynak: <a href=\"https://www.trendforce.com/presscenter/news/20260331-12995.html\" target=\"_blank\" rel=\"noopener\">www.trendforce.com</a></p>\n\n",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
+  },
+  "yenilenmis-elektronik-cihazlarda-dijital-sicil-donemi-basliyor": {
+    "html": "\n\t\t\t\t<p>Ticaret Bakanlığı, yenilenmiş ürün pazarında yeni bir düzenleme yayımladı. 1 Ağustos 2026’da yürürlüğe girecek yönetmelik; cep telefonu, bilgisayar, akıllı saat, oyun konsolu ve benzeri ürünlerin yenilenme, sertifikalandırma ve satış süreçlerini daha şeffaf hale getirmeyi amaçlıyor.</p>\n<p>Düzenlemenin en önemli başlıklarından biri Yenilenmiş Ürün Bilgi Sistemi, yani YÜBİS. Bakanlığın açıklamasına göre sistem üzerinden her cihaz için dijital sicil kaydı oluşturulacak. Bu kayıt içinde hangi parçaların değiştirildiği, cihaz üzerinde hangi işlemlerin yapıldığı ve ürün sertifikası gibi bilgiler yer alacak.</p>\n<h2 id=\"bolum-1\">Dijital sicil tüketiciye ne sağlayacak?</h2>\n<p>İkinci el elektronik ürünlerde en büyük sorunlardan biri cihaz geçmişinin net görülememesi. Dijital sicil sistemiyle tüketici, satın aldığı yenilenmiş ürünün işlem geçmişini ve sertifika bilgisini daha kolay kontrol edebilecek. Bu yapı, kayıt dışı satışları azaltmayı ve yenileme merkezlerinin sorumluluğunu artırmayı hedefliyor.</p>\n<p>Yeni yönetmelik yalnızca çevrim içi satışları değil, mağazadan alınan yenilenmiş ürünleri de kapsayan cayma hakkı düzenlemesi getiriyor. Böylece fiziksel mağazadan alınan yenilenmiş ürünlerde de tüketiciye 14 gün içinde cayma hakkı tanınıyor.</p>\n<h2 id=\"bolum-2\">Sektör için yeni standartlar</h2>\n<p>Yönetmelik, yenileme merkezleri için finansal ve operasyonel şartları da güçlendiriyor. Ticaret Bakanlığı, yenilenmiş ürünlerin döngüsel ekonomiye katkı sağladığını ve elektronik atıkların azaltılmasına yardımcı olduğunu belirtiyor. Ancak yeni dönemde sertifika, kayıt ve denetim süreçlerinin daha görünür hale gelmesi bekleniyor.</p>\n<p>Resmi kaynak: <a href=\"https://ticaret.gov.tr/haberler/ticaret-bakanligi-yenilenmis-urunlerde-yeni-donemi-baslatiyor\" target=\"_blank\" rel=\"noopener\">ticaret.gov.tr</a></p>\n\n",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Made original source and image-attribution URLs clickable; retained article text."
   }
 }

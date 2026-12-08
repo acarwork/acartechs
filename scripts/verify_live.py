@@ -9,10 +9,11 @@ import json,re,hashlib,xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1];PUBLIC=ROOT/'public';BASE='https://acartechs.com'
 class Page(HTMLParser):
- def __init__(self,s):super().__init__();self.h1=[];self.title=[];self.images=[];self.descriptions=[];self.body_text=[];self.body_depth=0;self.in_h1=False;self.in_title=False;self.noindex=False;self.feed(s)
+ def __init__(self,s):super().__init__();self.h1=[];self.title=[];self.images=[];self.descriptions=[];self.body_text=[];self.body_links=[];self.body_depth=0;self.in_h1=False;self.in_title=False;self.noindex=False;self.feed(s)
  def handle_starttag(self,t,a):
   d=dict(a)
   if t=='div' and (self.body_depth or d.get('class')=='article-text'):self.body_depth+=1
+  if self.body_depth and t=='a':self.body_links.append(d.get('href',''))
   if t=='h1':self.in_h1=True
   if t=='title':self.in_title=True
   if t=='img':self.images.append(d.get('src',''))
@@ -34,6 +35,7 @@ def check(url):
  path=PUBLIC/urlsplit(url).path.lstrip('/')/'index.html';local=Page(path.read_text('utf-8'));live=Page(data.decode('utf-8'))
  assert live.h1==local.h1,(url,'heading drift');assert live.title==local.title,(url,'title drift');assert live.descriptions==local.descriptions,(url,'summary drift');assert live.images==local.images,(url,'image drift');assert not live.noindex,(url,'noindex')
  assert ' '.join(' '.join(live.body_text).split())==' '.join(' '.join(local.body_text).split()),(url,'article body drift')
+ assert live.body_links==local.body_links,(url,'article source or section link drift')
  return url
 class NoRedirect(HTTPRedirectHandler):
  def redirect_request(self,*args,**kwargs):return None
