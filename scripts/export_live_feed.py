@@ -41,6 +41,8 @@ SKIP_DIRS = {
     "bilgisayar",
     "sinema-dizi",
     "haberler",
+    "rehberler",
+    "indir",
     "uygulamalar",
     "hakkimizda",
     "iletisim",
@@ -129,6 +131,12 @@ def parse_tr_date(text: str) -> datetime | None:
 
 
 def guess_category(slug: str, html: str) -> tuple[str, str]:
+    own = re.search(r'<header class="article-intro">(.*?)</header>', html, re.S)
+    if own:
+        match = re.search(r'class="category" href="/([^/]+)/"[^>]*>(.*?)</a>', own.group(1), re.S)
+        if match:
+            return match.group(1), clean(match.group(2))
+    html = re.sub(r'<nav\b.*?</nav>', '', html, flags=re.S)
     for label, cat in LABEL_HINTS:
         if re.search(rf">\s*{re.escape(label)}\s*<", html[:12000]):
             return cat, label.replace("Yazilim", "Yazılım")
@@ -149,7 +157,7 @@ def parse_article(path: Path) -> dict | None:
         return None
 
     # Real single-article pages use this meta block (category pages don't).
-    is_single = "acartechs-single-meta" in html or "acartechs-single" in html
+    is_single = "acartechs-single-meta" in html or "acartechs-single" in html or 'class="article-text"' in html
     if not is_single:
         # Still allow classic WP time tags
         if not re.search(r"<time[^>]*datetime=", html, re.I):
@@ -211,10 +219,10 @@ def parse_article(path: Path) -> dict | None:
             m = TR_DATE_RE.search(hay)
             date_label = m.group(0) if m else dt.date().isoformat()
 
-    if dt is None:
+    # Undated archive articles remain searchable without inventing publication dates.
+    if dt is None and 'class="article-text"' not in html:
         return None
-
-    date = dt.astimezone(TR).date().isoformat()
+    date = dt.astimezone(TR).date().isoformat() if dt else ""
 
     title_m = re.search(r"<h1[^>]*>(.*?)</h1>", html, re.I | re.S)
     if title_m:
@@ -236,6 +244,8 @@ def parse_article(path: Path) -> dict | None:
 
     img_m = re.search(r'property="og:image"\s+content="([^"]+)"', html, re.I)
     if not img_m:
+        img_m = re.search(r'<img class="article-cover" src="([^"]+)"', html, re.I)
+    if not img_m:
         img_m = re.search(r'<img[^>]+src="(/wp-content/uploads/[^"]+)"', html, re.I)
     image = img_m.group(1) if img_m else ""
     if image.startswith("http"):
@@ -250,14 +260,14 @@ def parse_article(path: Path) -> dict | None:
         "category": cat,
         "categoryLabel": cat_label,
         "date": date,
-        "iso": dt.astimezone(TR).isoformat(timespec="seconds"),
+        "iso": dt.astimezone(TR).isoformat(timespec="seconds") if dt else "",
         "excerpt": excerpt,
         "image": image,
-        "_sort": dt.timestamp(),
+        "_sort": dt.timestamp() if dt else 0,
     }
 
 
-def export_feed(public: Path, out: Path, limit: int = 20) -> dict:
+def export_feed(public: Path, out: Path, limit: int = 500, write: bool = True) -> dict:
     items: list[dict] = []
     for index in public.glob("*/index.html"):
         item = parse_article(index)
@@ -274,9 +284,18 @@ def export_feed(public: Path, out: Path, limit: int = 20) -> dict:
         "items": items,
     }
 
+    if out.exists():
+        try:
+            previous = json.loads(out.read_text(encoding="utf-8"))
+            if previous.get("items") == items:
+                payload["updatedAt"] = previous.get("updatedAt", payload["updatedAt"])
+        except (OSError, json.JSONDecodeError):
+            pass
+
     out.parent.mkdir(parents=True, exist_ok=True)
     text = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
-    out.write_text(text, encoding="utf-8")
+    if write:
+        out.write_text(text, encoding="utf-8")
     return payload
 
 
@@ -294,7 +313,7 @@ def main(argv: list[str] | None = None) -> int:
         default=None,
         help="Output JSON path (default: public/data/live-feed.json)",
     )
-    parser.add_argument("--limit", type=int, default=20)
+    parser.add_argument("--limit", type=int, default=500)
     parser.add_argument(
         "--check",
         action="store_true",
@@ -314,14 +333,14 @@ def main(argv: list[str] | None = None) -> int:
     else:
         old = None
 
-    payload = export_feed(public, out, limit=args.limit)
-    print(f"Wrote {out} ({len(payload['items'])} items)")
+    payload = export_feed(public, out, limit=args.limit, write=not args.check)
+    print(f"{'Checked' if args.check else 'Wrote'} {out} ({len(payload['items'])} items)")
     if payload["items"]:
         print("latest:", payload["items"][0]["title"][:80])
 
-    if args.check and old is not None:
+    if args.check:
         try:
-            old_items = json.loads(old).get("items")
+            old_items = json.loads(old).get("items") if old else None
         except json.JSONDecodeError:
             old_items = None
         if old_items != payload["items"]:
