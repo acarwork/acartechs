@@ -25,6 +25,7 @@ for p in PUBLIC.rglob('index.html'):
  tags=f'<meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Acartechs"><meta property="og:type" content="{"article" if article else "website"}"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{origin+route}"><meta property="og:image" content="{escape(image,quote=True)}"><meta name="twitter:card" content="summary_large_image">'
  if article:
   schema={'@context':'https://schema.org','@type':'Article','headline':article['title'],'description':article['excerpt'],'mainEntityOfPage':origin+route,'image':image,'inLanguage':'tr-TR','author':{'@type':'Organization','name':'Acartechs Editör','url':origin+'/kunye/'},'publisher':{'@type':'Organization','name':'Acartechs','url':origin}}
+  if not article['image']:schema.pop('image',None)
   if article['date']:schema['datePublished']=article['date']
   tags+='<script type="application/ld+json" data-magazine-schema>'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script>'
  s=s.replace('</head>',tags+'</head>');p.write_text(s,'utf-8');urls.append(origin+route)

@@ -1,0 +1,16 @@
+{
+  "generationMethod": "built-in image_gen",
+  "disclosure": "Temsilî görsel · Yapay zekâ ile hazırlanmıştır.",
+  "assets": [
+    {
+      "article": "chrome-bellek-kullanimi-performans-rehberi",
+      "path": "public/assets/magazine/chrome-ram-guide.webp",
+      "prompt": "Create one professional editorial cover photo for a Turkish technology tutorial about Google Chrome using too much RAM and how to check memory usage. Wide landscape composition 16:10, crisp realistic photography, sophisticated natural daylight in a tidy home office. Main subjects: an open modern laptop showing a recognizable Google Chrome browser window with several tabs and the recognizable colorful Chrome logo; two realistic desktop RAM memory modules lying beside the laptop on the desk in the foreground, clearly visible. Screen contents should be understated and believable, no invented benchmark charts, no readable performance numbers, no paragraphs or title text. The connection between Chrome tabs and physical RAM should be visually immediate. Balanced composition usable as article thumbnail and large cover, no watermarks, no generic code icon, no line-art placeholder, no phone, no promotional banner, no text overlay. This is an illustrative editorial image, not a screenshot or a measured performance test."
+    },
+    {
+      "article": "windows-11-depolama-alani-temizleme-rehberi",
+      "path": "public/assets/magazine/windows-storage-guide.webp",
+      "prompt": "Create a professional realistic editorial photograph for a practical Windows 11 tutorial about checking storage usage and freeing disk space. Wide landscape 16:10 composition in natural studio daylight. A modern laptop on a tidy desk with an immediately recognizable Windows 11 blue folded ribbon wallpaper and a small tasteful Windows four-square logo on the screen. Beside the laptop a clearly recognizable silver external SSD connected by USB-C, with a few neatly stacked document folders nearby. The visual must communicate computer storage and organizing files, not coding, gaming, RAM or a generic category icon. Screen should show a simple plausible storage management window but WITHOUT readable text, fabricated numbers or benchmark claims. Refined blue and neutral gray palette, realistic materials, clean professional technology magazine photography, no title text overlay, no watermark, no drawn icon or placeholder. This is an illustrative editorial image, not an authentic software screenshot."
+    }
+  ]
+}

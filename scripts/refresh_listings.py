@@ -8,9 +8,10 @@ items=[x for p in PUBLIC.glob('*/index.html') if (x:=parse_article(p))];items.so
 by_id={x['id']:x for x in items}
 def meta(x):return f'<div class="meta"><a class="category" href="/{x["category"]}/">{escape(x["categoryLabel"])}</a>'+ (f'<time datetime="{x["date"]}">{x["date"]}</time>' if x['date'] else '<span>Arşiv</span>')+'</div>'
 def card(x,cls='card',heading='h3',excerpt=True):
- image=x['image'] or '/assets/magazine/'+x['category']+'.svg'
+ image=x['image']
  loading='loading="eager" fetchpriority="high"' if 'feature-main' in cls else 'loading="eager"' if cls=='feature' else 'loading="lazy"'
- return f'<article class="{cls}" data-post data-category="{x["category"]}"><a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" {loading}></a><div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
+ photo=f'<a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" {loading}></a>' if image else ''
+ return f'<article class="{cls}{" no-cover" if not image else ""}" data-post data-category="{x["category"]}">'+photo+f'<div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
 p=PUBLIC/'index.html';s=p.read_text('utf-8')
 featured=[by_id[x] for x in ['android-17-aralik-2026-guncellemesi','github-copilot-vs-code-kasim-2026-yenilikleri','xbox-game-pass-aralik-2026-takvimi']]
 briefs=[by_id[x] for x in ['windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','openai-bilim-icin-yapay-zeka-hamlesini-buyuttu-2-bin-arastirmaciya-codex-destegi']]
@@ -22,7 +23,10 @@ labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','ya
 sections=[]
 for cat,label in labels.items():
  group=[x for x in items if x['category']==cat][:2]
- minis=''.join(f'<article class="mini-story"><a href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(x["image"],quote=True)}" alt="" width="90" height="67" loading="lazy"></a><div><h3><a href="{x["url"]}">{escape(x["title"])}</a></h3><time datetime="{x["date"]}">{x["date"]}</time></div></article>' for x in group)
+ minis=''
+ for x in group:
+  thumb=f'<a href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(x["image"],quote=True)}" alt="" width="90" height="67" loading="lazy"></a>' if x['image'] else ''
+  minis+=f'<article class="mini-story">{thumb}<div><h3><a href="{x["url"]}">{escape(x["title"])}</a></h3><time datetime="{x["date"]}">{x["date"]}</time></div></article>'
  sections.append(f'<section class="category-section"><h2><a href="/{cat}/">{label}<span>Tümünü gör</span></a></h2>{minis}</section>')
 s=re.sub(r'<div class="category-grid wrap".*?</main>',lambda m:'<div class="category-grid wrap">'+''.join(sections)+'</div></main>',s,flags=re.S)
 guides=[by_id[x] for x in ['windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi']]
@@ -34,4 +38,9 @@ head=re.sub(r'<title>.*?</title>','<title>Haber arşivi · Acartechs</title>',he
 head=re.sub(r'<link rel="canonical"[^>]+>','<link rel="canonical" href="https://acartechs.com/haberler/">',head)
 body='<main id="main"><section class="wrap category-results"><div class="section-label"><h1>Haber arşivi</h1></div><div class="feed">'+''.join(card(x) for x in items)+'</div></section></main>'
 (PUBLIC/'haberler/index.html').write_text(head+body+foot,'utf-8')
+head=re.sub(r'<title>.*?</title>','<title>Rehberler · Acartechs</title>',head)
+head=head.replace('https://acartechs.com/haberler/','https://acartechs.com/rehberler/')
+head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Windows ve Chrome için adım adım kullanım rehberleri.">',head)
+body='<main id="main"><section class="wrap category-results"><div class="section-label"><h1>Rehberler</h1></div><div class="feed">'+''.join(card(x) for x in guides)+'</div></section></main>'
+(PUBLIC/'rehberler/index.html').write_text(head+body+foot,'utf-8')
 print('Refreshed homepage and archive:',len(items),'articles')

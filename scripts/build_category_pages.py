@@ -9,11 +9,12 @@ home=(PUBLIC/'index.html').read_text('utf-8');head=home[:home.index('<main')];fo
 items=[x for p in PUBLIC.glob('*/index.html') if (x:=parse_article(p))]
 items.sort(key=lambda x:(-x['_sort'],x['id']))
 def card(x,i):
- image=x['image'] or '/assets/magazine/'+x['category']+'.svg'
+ image=x['image']
  meta=f'<div class="meta"><a class="category" href="/{x["category"]}/">{escape(x["categoryLabel"])}</a><time datetime="{x["date"]}">{x["date"]}</time></div>' if x['date'] else ''
  cls='feature feature-main' if i==0 else 'feature' if i<3 else 'card'
  loading='loading="eager" fetchpriority="high"' if i==0 else 'loading="eager"' if i<3 else 'loading="lazy"'
- return f'<article class="{cls}" data-post data-category="{x["category"]}"><a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" {loading}></a><div>{meta}<h3><a href="{x["url"]}">{escape(x["title"])}</a></h3><p>{escape(x["excerpt"])}</p></div></article>'
+ photo=f'<a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" {loading}></a>' if image else ''
+ return f'<article class="{cls}{" no-cover" if not image else ""}" data-post data-category="{x["category"]}">'+photo+f'<div>{meta}<h3><a href="{x["url"]}">{escape(x["title"])}</a></h3><p>{escape(x["excerpt"])}</p></div></article>'
 for category,label in LABELS.items():
  group=[x for x in items if x['category']==category]
  h=re.sub(r'<title>.*?</title>',f'<title>{escape(label)} · Acartechs</title>',head)

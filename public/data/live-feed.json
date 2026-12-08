@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:41:56+03:00",
+  "updatedAt": "2026-12-08T17:16:00+03:00",
   "items": [
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -21,7 +21,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "Açık sekme sayısı tek başına açıklama değildir. Etkin işini, arka plan sekmelerini ve uzantıları ayrı değerlendir.",
-      "image": "/assets/magazine/yazilim.svg"
+      "image": "/assets/magazine/chrome-ram-guide.webp"
     },
     {
       "id": "github-copilot-vs-code-kasim-2026-yenilikleri",
@@ -43,7 +43,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "Disk temizleyici kurmadan önce depolama dağılımını, indirmelerini ve bulut dosyalarını ayır. Kontrol ederek ilerleyen bir temizlik planı.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": "/assets/magazine/windows-storage-guide.webp"
     },
     {
       "id": "xbox-game-pass-aralik-2026-takvimi",
@@ -769,7 +769,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "GitHub yıldızı, güvenlik denetimi değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "akilli-ev-cihazlari-daha-uyumlu-hale-geliyor",
@@ -780,7 +780,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Yeni standartlar işe yarar; ancak evdeki eski priz ve ampul köprü ister.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "android-telefonlarda-dosya-paylasimi-daha-kolay-hale-geliyor",
@@ -791,7 +791,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Yakındaki cihaz, iki marka ve iki hesapta bazen birbirini görmez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "api-kullaniminda-hiz-ve-guvenilirlik-neden-onemli",
@@ -802,7 +802,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Demo milisaniyesi, fatura günündeki p95 değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "bagimsiz-oyunlar-yaratici-fikirleriyle-one-cikiyor",
@@ -813,7 +813,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Indie vitrinleri ilham verir; iyi seçim, süreyi ve demoyu okumaktan geçer.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "belgesel-onerileri-teknoloji-ve-doga-meraklilarini-hedefliyor",
@@ -824,7 +824,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Haftalık ‘öneri’ başlığı, sizin 50 dakikanızı doldurmaz; süzgeç doldurur.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "bilgisayar-bakimi-performansi-nasil-etkiler",
@@ -835,7 +835,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Tozlu filtre, yeni RAM’den daha çok FPS yer.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": ""
     },
     {
       "id": "bilim-kurgu-filmi-ilk-fragmaniyla-dikkat-cekti",
@@ -846,7 +846,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "90 saniyelik kesit, 130 dakikalık ritmi kanıtlamaz.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "bulut-depolama-servisleri-kapasite-paketlerini-guncelliyor",
@@ -857,7 +857,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "GB sayısı, aile fotoğrafı ile iş yedeğini aynı kutuya koymaz.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "bulut-tabanli-calisma-araclari-ekiplerin-is-akisini-degistiriyor",
@@ -868,7 +868,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "‘Herkes aynı dosyada’ cümlesi, izin dağınıklığını gizler.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "dijital-servislerde-yeni-abonelik-paketleri-gundemde",
@@ -879,7 +879,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Yeni paket, kullanılmayan eski paketi otomatik iptal etmez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "donanim-pazarinda-fiyat-ve-performans-dengesi-degisiyor",
@@ -890,7 +890,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Vitrindeki FPS, 650W eski PSU’da gelmez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "e-spor-turnuvalarinda-final-haftasi-heyecani-basladi",
@@ -901,7 +901,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Final haftası içerik üretir; izleyici için format, VOD ve resmi yayın adresi yeterlidir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "egitimde-yapay-zeka-destekli-calisma-araclari-yayginlasiyor",
@@ -912,7 +912,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Cevabı yapıştırmak, öğrenmeyi kısaltmaz; yakalanma riskini kısaltır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "ekran-teknolojilerinde-parlaklik-ve-enerji-verimliligi-yarisi",
@@ -923,7 +923,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "2000 nit, perdeli odada göz yorar; güneşli salonda işe yarar.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "elektrikli-araclarda-sarj-altyapisi-rekabeti-hizlandi",
@@ -934,7 +934,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Yoldaki 350 kW pano, sizin binanızdaki 11 kW kadar günlük değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "ev-internetinde-hiz-ve-gecikme-degerleri-daha-fazla-onem-kazaniyor",
@@ -945,7 +945,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "1000 Mbps yazısı, 12 ms gecikmeli oyunu garanti etmez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "giyilebilir-teknolojiler-saglik-takibinde-daha-iddiali",
@@ -956,7 +956,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Yeni sensör, doktor yerine geçmez; tutarsız kullanım ise sayıyı çöpe çevirir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "gorsel-uretme-araclari-tasarim-surecini-degistiriyor",
@@ -967,7 +967,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "İyi prompt, marka kılavuzunun yerine geçmez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "haftanin-kisa-teknoloji-ozeti-yayinda",
@@ -978,7 +978,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Bu hafta teknoloji gundeminde yapay zekâ araclari, mobil cihazlardaki yenilikler, oyun indirimleri ve dijital servislerdeki degisimler one cikti.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "ios-ve-android-arasindaki-farklar-kullanici-deneyiminde-belirginlesiyor",
@@ -989,7 +989,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "İkisi de ‘daha akıcı’ iddiasındadır; sizin kırılım yedek ve uygulama mağazasıdır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "kablosuz-kulakliklarda-gurultu-engelleme-ozellikleri-gelisiyor",
@@ -1000,7 +1000,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "ANC, her gürültüyü silmez; motor ve klima ile konuşma farklıdır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "kamera-odakli-akilli-telefonlar-sosyal-medya-kullanicilarini-hedefliyor",
@@ -1011,7 +1011,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "200 MP, 1080p Reels’te görünmez; gürültü görünür.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "katlanabilir-telefonlarda-2026-rekabeti-hizlandi",
@@ -1022,7 +1022,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Açık ekran büyüktür; kapalı dış ekran küçük ve yazılım yarım kalabilir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "kucuk-isletmeler-yapay-zeka-ile-otomasyon-firsatlarini-arastiriyor",
@@ -1033,7 +1033,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "İlk bot, muhasebeyi değil, tekrarlayan mesajı hedeflemelidir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "kult-serinin-devam-filmi-icin-hazirliklar-basladi",
@@ -1044,7 +1044,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Geliştirme, çekim değildir; çekim, vizyon tarihi değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "laptoplarda-yapay-zeka-islemcileri-daha-fazla-kullanilacak",
@@ -1055,7 +1055,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "NPU rozeti, 16 GB RAM tavanını kaldırmaz.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "mini-pc-modelleri-ev-ve-ofis-kullanimi-icin-yayginlasiyor",
@@ -1066,7 +1066,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Cep boyu kasa, oyun kulesinin watt’ını ve soğutmasını taşımaz.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": ""
     },
     {
       "id": "mobil-uygulama-gelistirmede-performans-odakli-yeni-yaklasimlar",
@@ -1077,7 +1077,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Yeni framework, soğuk açılışı tek başına düzeltmez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "mobil-uygulamalarda-yapay-zeka-destekli-yeni-donem-basladi",
@@ -1088,7 +1088,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "‘Cihazda çalışır’ yazısı, her fotoğrafın buluta gitmediği anlamına gelmeyebilir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "ofis-bilgisayari-alirken-nelere-dikkat-edilmeli",
@@ -1099,7 +1099,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "RGB kasa, muhasebe masasında gürültü ve toz üretir.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": ""
     },
     {
       "id": "orta-segment-telefonlarda-fiyat-performans-yarisi-buyuyor",
@@ -1110,7 +1110,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Flagship kamerasının slaytı, orta segmentin gece fotoğrafı değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "oyuncu-bilgisayarlarinda-ekran-karti-secimi-yeniden-gundemde",
@@ -1121,7 +1121,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Kartın vitrin modeli değil, monitörünüzün hertz’i ve kasanın güç bütçesi karar verir.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": ""
     },
     {
       "id": "robot-supurge-modellerinde-haritalama-teknolojisi-gelisiyor",
@@ -1132,7 +1132,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Güzel harita, 2 cm eşiği çıkamayan tekerleği kurtarmaz.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "siber-guvenlik-yamalarini-geciktirmek-buyuk-risk-olusturuyor",
@@ -1143,7 +1143,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "‘Sonra bakarım’ , botnet’in en sevdiği cümledir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "sirketler-musteri-hizmetlerinde-yapay-zeka-asistanlarini-deniyor",
@@ -1154,7 +1154,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Bot, iade ve öfke hattında espri yapmamalıdır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "sosyal-medya-uygulamalarinda-guvenlik-ozellikleri-artiyor",
@@ -1165,7 +1165,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Uygulama ‘güvenlik güncellendi’ der; varsayılan hâlâ herkese açıktır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "ssd-fiyatlarindaki-degisim-bilgisayar-toplamayi-etkiliyor",
@@ -1176,7 +1176,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "7000 MB/s yazısı, kopyalanan 200 GB’lık arşivde ısınır ve düşer.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": ""
     },
     {
       "id": "teknoloji-alisverisinde-garanti-ve-servis-destegi-neden-onemli",
@@ -1187,7 +1187,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "İki yıl garanti yazısı, kapıdaki yetkili servis yoksa kâğıttır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "teknoloji-alisverisinde-kampanya-donemi-basladi",
@@ -1198,7 +1198,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Kırmızı etiket, dünün şişirme listesinden inmiş olabilir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "teknoloji-gundeminde-bugun-one-cikan-basliklar",
@@ -1209,7 +1209,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "20 maddelik özet, hiçbiri okunmayan özetdir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "telefon-alirken-dikkat-edilmesi-gereken-en-onemli-ozellikler",
@@ -1220,7 +1220,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Vitrin karesi, 24. aydaki yazılımı göstermez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "verimlilik-uygulamalari-gunluk-planlamayi-kolaylastiriyor",
@@ -1231,7 +1231,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Beş uygulama, hiçbiri güncellenmeyen listedir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "video-uretme-yapay-zekalari-icerik-ureticilerin-radarinda",
@@ -1242,7 +1242,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "5 saniyelik vitrin karesi, 40 saniyelik yayın ritmini kanıtlamaz.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "windows-pc-kullanicilari-icin-performans-ipuclari",
@@ -1253,7 +1253,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Tema ve ‘oyun modu’, dolu diski ve tozlu fanı düzeltmez.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": ""
     },
     {
       "id": "yapay-zeka-araclari-is-dunyasinda-yeni-verimlilik-donemi-baslatti",
@@ -1264,7 +1264,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "İlk taslak 10 dakikaya iner; hukuki onay hâlâ 10 gündür.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yapay-zeka-destekli-arama-motorlari-klasik-aramayi-zorluyor",
@@ -1275,7 +1275,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Akıcı cevap, doğrulanmış cevap değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yapay-zeka-iceriklerinde-guven-ve-dogrulama-daha-onemli-hale-geldi",
@@ -1286,7 +1286,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Akıcı Türkçe, doğru Türkçe değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yayin-platformlari-yaz-kataloglarini-guncelliyor",
@@ -1297,7 +1297,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Aynı yaz, üç platformun ‘en iyi yazı’ olamaz.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yazilim-gelistiriciler-icin-yapay-zeka-destekli-araclar-yayginlasiyor",
@@ -1308,7 +1308,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Asistan, derlenen kod üretir; anlaşılan kod üretmeyebilir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yeni-film-ve-dizi-takvimi-izleyiciler-icin-hareketli-geciyor",
@@ -1319,7 +1319,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Aynı hafta 12 prömiyer, sizin 6 saatinizi 12’ye bölmez.",
-      "image": "/assets/magazine/sinema-dizi.svg"
+      "image": ""
     },
     {
       "id": "yeni-nesil-dizustu-bilgisayarlar-daha-hafif-ve-guclu-geliyor",
@@ -1330,7 +1330,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "1.1 kg gövde, 400 gram tuğla adaptörle çantada 1.5 kg’dır.",
-      "image": "/assets/magazine/bilgisayar.svg"
+      "image": ""
     },
     {
       "id": "yeni-nesil-telefon-bataryalari-daha-uzun-omur-hedefliyor",
@@ -1341,7 +1341,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "mAh değerini tek başına ölçü almayın; sıcaklık, şarj ayarları ve uygulama tüketimini birlikte değerlendirin.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yerli-girisimler-yapay-zeka-destekli-cozumler-gelistiriyor",
@@ -1352,7 +1352,7 @@
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
       "excerpt": "Yerli olmak, verinin Türkiye’de kaldığı anlamına gelmez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "airdrop-destegine-sahip-tum-android-telefonlar",
@@ -1374,7 +1374,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Duyuru posteri, bölüm sayısı ve tarih değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "gelisim-ekipleri-icin-yeni-kodlama-araclari-tanitildi",
@@ -1385,7 +1385,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Haftalık yeni araç, tamamlanan işi artırmaz; bağlam değiştirmeyi artırır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "haftanin-oyun-firsatlari-ve-ucretsiz-yapimlari-aciklandi",
@@ -1396,7 +1396,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Ücretsiz yazısı, her zaman bedava ve güvenli demek değildir; mağaza ve süre notu şarttır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "haftanin-teknoloji-firsatlari-listelendi",
@@ -1407,7 +1407,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Yüzde 70 indirim, dün şişirilmiş etiketten iner.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "hayatta-kalma-oyunlarinda-yeni-sezon-icerikleri",
@@ -1418,7 +1418,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Yeni sezon, her şeyi silmez; hangisinin sıfırlandığını okumak, yayından daha önemlidir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "konsol-oyunculari-icin-sistem-guncellemesi-yayinlandi",
@@ -1429,7 +1429,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Güncelleme sonrası siyah ekran paniği çoğu zaman depolama, hesap ve ağ sırasıyla çözülür.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "mobil-oyunlarda-grafik-kalitesi-hizla-artiyor",
@@ -1440,7 +1440,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Daha parlak vitrin karesi, daha iyi oynanış demek değildir; ısınma ve kare süresi asıl ölçü.",
-      "image": "/assets/magazine/oyun.svg"
+      "image": ""
     },
     {
       "id": "oyun-abonelik-servislerine-yeni-yapimlar-eklendi",
@@ -1451,7 +1451,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Abonelik seçimi marka sadakati değil; cihaz, seans süresi ve katalog katmanı meselesidir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "oyuncu-ekipmanlarinda-fiyat-performans-secimleri",
@@ -1462,7 +1462,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "İyi ekipman, vitrin ışığı değil; tutuş, rahatlık ve değiştirilebilir parça meselesidir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "oyuncu-kadrosu-guclenen-yeni-dram-dizisi-tanitildi",
@@ -1473,7 +1473,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Üç ünlü isim, 8×60’ın ritmini garantilemez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "populer-dizinin-yeni-sezon-tarihi-aciklandi",
@@ -1484,7 +1484,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "‘2026 sonu’ bir tarih değil, bir penceredir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "populer-uygulamada-arayuz-yenilemesi-basladi",
@@ -1495,7 +1495,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Düğme yer değiştirdi diye özellik gitmiş sanılır; çoğu zaman menü taşınmıştır.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "robotik-sistemlerde-yapay-zeka-kullanimi-genisliyor",
@@ -1506,7 +1506,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Yumuşak demo, 400 kg’lık kolun yanındaki stajyer değildir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "sarj-teknolojileri-daha-guvenli-ve-hizli-hale-geliyor",
@@ -1517,7 +1517,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "120W, yastık altında ve sahte kabloda yangın senaryosudur.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "ses-klonlama-teknolojileri-icin-guvenlik-tartismasi",
@@ -1528,7 +1528,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "30 saniyelik örnek, annenizin sesiyle borç isteyebilir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yapay-zeka-etiketi-uygulamalarda-daha-gorunur-olacak",
@@ -1539,7 +1539,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "‘AI ile üretildi’ yazısı, içeriğin doğru olduğunu söylemez.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yazilim-testlerinde-otomasyon-kullanimi-artiyor",
@@ -1550,7 +1550,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Her tıklamayı kaydetmek, bakımı testten pahalı hale getirir.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "yeni-cikacak-aksiyon-oyunu-icin-ilk-oynanis-videosu-geldi",
@@ -1561,7 +1561,7 @@
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
       "excerpt": "Oynanış kesiği kanıt değil, ipucudur; HUD, kamera ve kesilmeyen 3 dakika arayın.",
-      "image": "/assets/magazine/teknoloji.svg"
+      "image": ""
     },
     {
       "id": "cumhurbaskani-erdogandan-yapay-zeka-aciklamasi-dunya-keskin-bir-donusumden-geciyor",

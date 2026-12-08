@@ -245,9 +245,9 @@ def parse_article(path: Path) -> dict | None:
     excerpt = clean(desc_m.group(1))[:240] if desc_m else ""
 
     img_m = re.search(r'<img class="article-cover" src="([^"]+)"', html, re.I)
-    if not img_m:
+    if not img_m and 'class="article-text"' not in html:
         img_m = re.search(r'property="og:image"\s+content="([^"]+)"', html, re.I)
-    if not img_m:
+    if not img_m and 'class="article-text"' not in html:
         img_m = re.search(r'<img[^>]+src="(/wp-content/uploads/[^"]+)"', html, re.I)
     image = img_m.group(1) if img_m else ""
     if image.startswith("http"):

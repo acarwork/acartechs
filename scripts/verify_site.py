@@ -23,6 +23,8 @@ for p in PUBLIC.rglob('index.html'):
  count+=1;x=Page(s);assert x.h1==1,(p,'h1',x.h1);assert len(x.canonical)==1,(p,'canonical');assert len(x.ids)==len(set(x.ids)),(p,'duplicate ids');assert '\ufffd' not in s,p
  assert not re.search(r'<meta name="robots" content="[^"]*noindex',s),p
  assert 'Tasarım önizlemesi' not in s,p
+ assert not re.search(r'<img[^>]+src=""',s),(p,'empty image source')
+ assert not re.search(r'<img[^>]+src="/assets/magazine/(?:teknoloji|bilgisayar|yazilim|yapay-zeka|mobil|oyun|sinema-dizi|uygulamalar)\.svg"',s),(p,'generic category image')
  for u in x.refs:
   if not u.path:
    assert not u.fragment or u.fragment in x.ids,(p,'anchor',u.fragment)
