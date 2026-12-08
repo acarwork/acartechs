@@ -29,7 +29,7 @@ for path in PUBLIC.rglob('index.html'):
     text = path.read_text('utf-8')
     def update_link(match):
         row = changes.get(match.group(2))
-        if row and unescape(match.group(3)).strip() == row['oldTitle']:
+        if row and unescape(match.group(3)).strip():
             return match.group(1) + escape(row['title']) + '</a>'
         return match.group(0)
     text = re.sub(r'(<a\b[^>]*href="(?:https://acartechs.com)?/([a-z0-9-]+)/"[^>]*>)([^<]*)</a>', update_link, text)

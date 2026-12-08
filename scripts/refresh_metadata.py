@@ -27,6 +27,8 @@ for p in PUBLIC.rglob('index.html'):
   schema={'@context':'https://schema.org','@type':'Article','headline':article['title'],'description':article['excerpt'],'mainEntityOfPage':origin+route,'image':image,'inLanguage':'tr-TR','author':{'@type':'Organization','name':'Acartechs Editör','url':origin+'/kunye/'},'publisher':{'@type':'Organization','name':'Acartechs','url':origin}}
   if not article['image']:schema.pop('image',None)
   if article['date']:schema['datePublished']=article['date']
+  reviewed=re.search(r'data-reviewed="(\d{4}-\d{2}-\d{2})"',s)
+  if reviewed:schema['dateModified']=reviewed[1]
   tags+='<script type="application/ld+json" data-magazine-schema>'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script>'
  s=s.replace('</head>',tags+'</head>');p.write_text(s,'utf-8');urls.append(origin+route)
 xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+escape(u)+'</loc></url>\n' for u in sorted(set(urls)))+'</urlset>\n'

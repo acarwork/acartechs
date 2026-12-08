@@ -49,7 +49,7 @@
       "title": "WhatsApp kullanıcı adları ve numara gizliliği",
       "summary": "WhatsApp kullanıcı adı rezervasyonu, ilk iletişimde telefon numarası paylaşımını azaltmayı hedefliyor. Tam kullanıcı adı ve isteğe bağlı anahtar kullanımı, hesap görünürlüğüyle birlikte anlatılıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "cd4390ffd6a03678565a29958283868fa4707a26960bce03fedffca57c78419a"
+      "reviewedBodySha256": "8f69fa5f2f84a1d26d54a86aff80e8534b632e87294f7f491ca73424f3471e0c"
     },
     {
       "id": "android-developers-sayfasinda-yeni-gelistirici-duyurulari-yayimlandi",
@@ -59,7 +59,7 @@
       "title": "Android geliştirici duyuruları nasıl takip edilir?",
       "summary": "Android Developers duyuruları Studio ve SDK, Play politikaları ve cihaz güvenliği olarak ayrılıyor. Yazı, önizleme sürümleriyle kararlı sürümlerin farklı takvimlerde ilerlediğini açıklıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "536ed57a8a605166c7d1e37af121f9f712052e731256b72b727ab1680386664a"
+      "reviewedBodySha256": "d28279c9669798d2f3c98cd9567b79355c9b4be8ed8b17c82edeb47e8d71f24c"
     },
     {
       "id": "github-desktop-3-6-worktree-ve-copilot-entegrasyonunu-genisletti",
@@ -69,7 +69,7 @@
       "title": "GitHub Desktop’ta worktree ve Copilot kullanımı",
       "summary": "GitHub Desktop 3.6’daki worktree desteği aynı deponun farklı dallarını ayrı dizinlerde açıyor. Copilot entegrasyonu, commit taslakları ve paralel çalışmanın disk ihtiyacı da yazıda yer alıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "8d6237732fe5c1eb7257970ef0f9ea25f5b0cd01f9cd63a1854eaa99b644cbd2"
+      "reviewedBodySha256": "88827d72e9c123636ca9547c8da51f0d94f502d84c7f12201395d115b1410908"
     },
     {
       "id": "google-finance-yeni-uygulama-ve-portfolyo-ozellikleriyle-guncellendi",
@@ -79,7 +79,7 @@
       "title": "Google Finance’ta portföy ve piyasa takibi",
       "summary": "Google Finance güncellemesi izleme listesi, haber ve portföy verilerini bir araya getiriyor. Yazı, fiyat takibiyle işlem yapmanın farkını ve hesap güvenliğinde dikkat edilecek ayarları açıklıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "7568145b6a45ad77bac83bf185a371c882eecb6fbb1167a0aa37966d3e7e7efa"
+      "reviewedBodySha256": "c4d23a2949302076dec987fbe6ed627d4ae7fa337ea52a4442d39a78370a5ecd"
     },
     {
       "id": "android-gelistirici-dogrulamasi-uygulama-dagitiminda-yeni-donem-baslatiyor",
@@ -89,7 +89,7 @@
       "title": "Android geliştirici doğrulaması ne anlama geliyor?",
       "summary": "Android geliştirici doğrulamasında kimlik ve paket sahipliği kontrolü öne çıkıyor. Makale, sınırlı dağıtımla geniş uygulama dağıtımının farklı doğrulama ihtiyaçlarını ele alıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "4661a483ab765788896e6c4a80789b8dcbbe7901425c11e2edca66ee4a9b721f"
+      "reviewedBodySha256": "e16c8e65309860f7e1b05bba0050171e6062fc0b20be069c6a7c31c76ae2e972"
     },
     {
       "id": "cloudflare-workflows-icin-saga-rollback-destegi-geldi",
@@ -99,7 +99,7 @@
       "title": "Cloudflare Workflows’ta saga ve telafi işlemleri",
       "summary": "Cloudflare Workflows’ta saga desteği, başarısız bir adımın ardından önceki işlemleri telafi etmeye dayanıyor. Stok, ödeme ve kargo örneğinde iade, yeniden deneme ve işlem kayıtları açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "1f6c62cf5cd9fc301e7a11fb78ecca998fc3f7999fde3ba7a9035dae6460eda4"
+      "reviewedBodySha256": "8ef3a306eb9b6d6841444f071f2ca5fac1b655b9eacef9b8af42be02086571ac"
     },
     {
       "id": "disney-plus-the-doomies-icin-resmi-fragman-ve-yayin-tarihini-paylasti",
@@ -109,7 +109,7 @@
       "title": "The Doomies’i izleme listesine eklemeden önce",
       "summary": "Disney Plus’ın The Doomies fragmanı ve yayın duyurusu ele alınıyor. Yazı, yapımın dil seçenekleri ve yaş sınıflandırmasıyla fragmanın verdiği izlenimi ayrı değerlendirmek gerektiğini belirtiyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "ccad02d3de94a9bb31a5fbac5037d5e0c0788b6f2a4689c51f9398fb0edf75fa"
+      "reviewedBodySha256": "dec4ad8123f4a81b541235412ac48f54b92d9635a83f535c4ac19a21cac313cb"
     },
     {
       "id": "microsoft-windows-10-esu-suresini-kullanicilar-icin-uzatti",
@@ -119,7 +119,7 @@
       "title": "Windows 10 ESU ve Windows 11’e geçiş seçenekleri",
       "summary": "Windows 10 ESU, yeni özelliklerden çok güvenlik güncellemelerine odaklanıyor. Makale, mevcut cihazların Windows 11 uyumluluğunu ve geçiş öncesi yazılım, yedekleme kontrollerini anlatıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "5bfe2c24fc2fb850c23c1cc57651238ec4daecf7a794b911afb5b88c695df2f1"
+      "reviewedBodySha256": "a68ced423e13dce2eb526593e5da3f1649b7908668fd95c7621904408ebaf86d"
     },
     {
       "id": "netflix-haftanin-izlenecek-yapimlarini-yeni-listeyle-paylasti",
@@ -129,7 +129,7 @@
       "title": "Netflix’in haftalık yayın listesi nasıl değerlendirilir?",
       "summary": "Netflix’in 19–25 Haziran seçkisinde Color Book, The American Experiment, Voicemails for Isabelle ve Avatar: The Last Airbender yer alıyor. Haftalık yayın önerilerinin Top 10 sıralamasından farkı açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "6829057bf7c62210accf640a2157285f5808fc973b1a31aafc049dedad3000d2"
+      "reviewedBodySha256": "153767b2fd9be51aac8689b977b7da7f710cbd0dc2abff2baa948ea8e2e5e17c"
     },
     {
       "id": "openai-ajanlarin-is-dunyasindaki-etkisini-yeni-arastirmayla-anlatti",
@@ -139,7 +139,7 @@
       "title": "İş dünyasında yapay zekâ ajanları ve insan onayı",
       "summary": "OpenAI’nin iş dünyasında ajan kullanımına ilişkin araştırması, yazılım ve bilgi işlerinde tekrarlanan görevlere odaklanıyor. Yazı, taslak süresi ile revizyon ihtiyacının birlikte ölçülmesini öneriyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "0b24c0fdff382740aecb1a7689f310344d385f3867d3c79d339de8e9da9b683a"
+      "reviewedBodySha256": "b1d9aa39903c5d7fc027e683c3c3f2f3340fea0777098d19e6ecbcb0bee487d1"
     },
     {
       "id": "xbox-konsol-fiyatlarinda-agustos-itibariyla-yeni-donem-basliyor",
@@ -147,9 +147,9 @@
       "oldTitle": "Xbox konsol fiyatı değişince ne yapılmalı?",
       "oldSummary": "512 GB ve 1 TB modellerde fiyat artışı, 2 TB modelin sonlanması: donanım kararı artık takvim işidir.",
       "title": "Xbox konsol fiyatlarını karşılaştırırken nelere bakılmalı?",
-      "summary": "Xbox’ın fiyat düzenlemesi yazısında 512 GB ve 1 TB modeller ile 2 TB seçeneğinin durumu ele alınıyor. Depolama kapasitesinin genişletme maliyetine ve satın alma kararına etkisi açıklanıyor.",
+      "summary": "Xbox konsollarında fiyat ve depolama birlikte değerlendiriliyor. Sistem alanı, genişletme seçenekleri, bölgesel mağaza ve garanti koşullarının toplam maliyete etkisi açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "c581620786b3d6307d130775d88d2f8234b46a9a78897ba8f700ef7242523209"
+      "reviewedBodySha256": "d603292aca239a09fd0a02deda98622fc7d0565b618b62e7b1af1d44f6fbb25b"
     },
     {
       "id": "android-haziran-drop-guvenlik-ve-kisisellestirme-ozelliklerini-buyuttu",
@@ -159,7 +159,7 @@
       "title": "Android’in haziran güncellemelerinde güvenlik ve paylaşım",
       "summary": "Haziran Android Drop duyurusunda sahte arama uyarıları, Google Photos’ta kıyafet planlama ve iPhone ile fotoğraf paylaşımı öne çıkıyor. Özelliklerin dağıtımı cihaz ve bölgeye göre değişiyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "184c1eeda9879ea1c51143caae86db5c5e61c6d0f36092671c796c1be7064856"
+      "reviewedBodySha256": "ca0b3d033adda58823f36e96ed2e2aaf22cff5c3b9701e0732bda1aa3ae6ae33"
     },
     {
       "id": "android-studio-quail-1-yapay-zeka-destekli-hata-analizini-guclendirdi",
@@ -169,7 +169,7 @@
       "title": "Android Studio’da yapay zekâ destekli hata analizi",
       "summary": "Android Studio Quail 1, App Quality Insights üzerinden çökme verilerini kodla birlikte inceleyen yapay zekâ desteği sunuyor. Önerilen düzeltmelerin kod incelemesi ve testten geçirilmesi vurgulanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "65219309ca825cd4d32f5467d5087ce5e6ee6b07ba376654e89b794100554b7d"
+      "reviewedBodySha256": "fe5f6d9a21b6a4b62fd1769f81196bfb34dcfcec3c9f09eb87ef10a943f18cd7"
     },
     {
       "id": "apple-wwdc26da-siri-ai-ve-yeni-apple-intelligence-donemini-tanitti",
@@ -179,7 +179,7 @@
       "title": "Siri ve Apple Intelligence özelliklerinde uyumluluk",
       "summary": "WWDC26 yazısında Siri ve Apple Intelligence’ın uygulamalarla ilişkisi, model ve dil desteği ele alınıyor. Cihazda işlenen verilerle Private Cloud Compute’a aktarılan işlemler arasındaki ayrım açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "851bbfe5346555055d96ca4dc4d6926a2fef3a49d46e98dc411bbaea72336504"
+      "reviewedBodySha256": "a24fbb93b938d52b6aba10de36e98f26f686af44350a97afe408f4db1a45aa4f"
     },
     {
       "id": "apple-yeni-app-store-araclariyla-gelistiricilere-daha-fazla-esneklik-sunuyor",
@@ -189,7 +189,7 @@
       "title": "App Store’da fiyatlandırma ve kampanya araçları",
       "summary": "Apple’ın App Store araçları fiyatlandırma, abonelik denemeleri ve kullanıcı edinme çalışmalarına odaklanıyor. Yazıda kampanyaların bölgesel erişimi ve uygulama inceleme koşulları da ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "2ca2f6a211629cf1a31ababef7944f87388435e1b779aec97caba0a1f150e4b9"
+      "reviewedBodySha256": "639ca48f18f5472ee71a87a1ce07f622d40fa44c196ef87ddbdaa8321260e26b"
     },
     {
       "id": "chatgpt-icin-yeni-saglik-zekasi-guncellemesi-duyuruldu",
@@ -199,7 +199,7 @@
       "title": "Yapay zekâ ile sağlık bilgisi ararken dikkat edilecekler",
       "summary": "ChatGPT’nin sağlık yanıtlarında hekim destekli değerlendirme ve model iyileştirmeleri anlatılıyor. Sağlık bilgisini anlamaya yardımcı kullanım ile tanı ve tedavi kararı arasındaki sınır vurgulanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "e2f2697e742e8d1151a8fc9dab6ebe32bfe1f812bf0ff0eb9b64861d4312bac8"
+      "reviewedBodySha256": "c98836648f547e106926e979c8fbd8eb3edc57cb16f705909ca753986574b913"
     },
     {
       "id": "cloudflare-oauth-akisini-tum-gelistiricilere-acti",
@@ -209,7 +209,7 @@
       "title": "Cloudflare OAuth akışında izin ve erişim yönetimi",
       "summary": "Cloudflare’ın self-managed OAuth desteği, uygulamaların kullanıcıdan sınırlı izin almasını sağlıyor. Yetki kapsamı, erişimi iptal etme ve istemci sırlarının korunması yazının ana başlıkları.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "87cbe97ca7060559571655d0e28c7982ce7f43ad0d9f40b958584f4033fd4e1e"
+      "reviewedBodySha256": "2c29e899244f9d78c47f2fbfa2e1f90d97be95c69c48a7db60fc22cf370a5e39"
     },
     {
       "id": "disney-plus-haziran-listesinde-avatar-fire-and-ash-promiyeri-one-cikiyor",
@@ -369,7 +369,7 @@
       "title": "Galaxy Watch’ta yapay zekâ destekli sağlık takibi",
       "summary": "Galaxy Watch’ın yapay zekâ özellikleri uyku, stres ve sağlık eğilimlerine odaklanıyor. Ölçüm koşulları, düzenli kullanım ve sağlık verisinin gizliliği; tanı koyma sınırından ayrı anlatılıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "9a3c2c92d25ad44e37ca54fe48bf80eb6880adc8604f5466ee52fc1ba769629c"
+      "reviewedBodySha256": "6bb5aa649df7bad785ed74755de7a2622f88303e087f0aac28c089a634c0c511"
     },
     {
       "id": "samsung-vivatech-2026da-baglantili-bakim-vizyonunu-sergiledi",
@@ -429,7 +429,7 @@
       "title": "Açık kaynak projeleri işte kullanma rehberi",
       "summary": "Açık kaynak paketi seçerken LICENSE dosyası, son güncellemeler ve bakım ekibi inceleniyor. Makale, kilit dosyası ve bağımlılık envanterinin ekip içindeki rolünü de açıklıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "1f5fcba66305b5465d367550a4b9710131f0f974f2c2cd1e00605294f41befba"
+      "reviewedBodySha256": "05ad714f2d21a6468554e7167ee55fdcb634a10af5ba92a759afe1724cf90461"
     },
     {
       "id": "akilli-ev-cihazlari-daha-uyumlu-hale-geliyor",
@@ -439,7 +439,7 @@
       "title": "Akıllı evde Matter ve cihaz uyumluluğu",
       "summary": "Matter ve Thread desteği tek başına bütün akıllı ev cihazlarını uyumlu hâle getirmiyor. Makale; köprü ihtiyacı, mevcut Wi-Fi ağı ve internet kesildiğinde cihazların çalışmasını ele alıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "2cb6f013c7dfc57821d34c4323dae1c7e1252d58c5d74dccab9f6eacfec1e5e3"
+      "reviewedBodySha256": "fea4855baa2fa5e0d8120a3a830cba025b54a112ba23354266b00f4ab783592a"
     },
     {
       "id": "android-telefonlarda-dosya-paylasimi-daha-kolay-hale-geliyor",
@@ -449,7 +449,7 @@
       "title": "Android telefonlarda dosya paylaşma yöntemleri",
       "summary": "Quick Share’da Wi-Fi, Bluetooth ve görünürlük ayarları dosya aktarımını etkiliyor. Makale, kısa dosyaların yakındaki paylaşımını büyük dosyalarda kablo kullanımıyla karşılaştırıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "5b7360e0a7375f59241ca92fde6eea3daeeaadcae5224b69fb55c074275aa393"
+      "reviewedBodySha256": "f2ed17dbf44a9a802324454505b5c967048e75ae452485cd1234146d96c522f6"
     },
     {
       "id": "api-kullaniminda-hiz-ve-guvenilirlik-neden-onemli",
@@ -459,7 +459,7 @@
       "title": "API seçerken gecikme, kota ve güvenilirlik",
       "summary": "API hizmetlerinde p95 gecikmesi, kota ve hata oranı birlikte değerlendiriliyor. 429/5xx hataları, yeniden deneme, webhook imzaları ve aynı işlemin iki kez yürütülmesini önleme yazının başlıkları.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "07dff45f5959da5dfdf0716dac4e9145ddeb803a12c66fa9649a634d1e4cb86d"
+      "reviewedBodySha256": "b0484c3e6561a8092537334e04759f70033d5c3e8da4f5fb1df1578a848cd946"
     },
     {
       "id": "bagimsiz-oyunlar-yaratici-fikirleriyle-one-cikiyor",
@@ -469,7 +469,7 @@
       "title": "Bağımsız oyun seçerken tür, demo ve oyun süresi",
       "summary": "Bağımsız oyunlarda demo, erken erişim ve oyun süresi seçimde belirleyici olabiliyor. Yazı, kısa anlatı ve bulmaca oyunlarını uzun simülasyonlarla karşılaştırıp güncelleme takibine değiniyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "22865b4a7cbb78d2207e6601b8f0017dfd08e013cdfbdf011407911601fbb184"
+      "reviewedBodySha256": "a0b92e836ffc5827ec7872d736fcf77af092869b858a81b5a2fae248ae1db5c8"
     },
     {
       "id": "belgesel-onerileri-teknoloji-ve-doga-meraklilarini-hedefliyor",
@@ -479,7 +479,7 @@
       "title": "Teknoloji ve doğa belgeseli seçme rehberi",
       "summary": "Belgesel seçiminde bölüm süresi, anlatıcı dili ve bölümlerin bağımsız izlenebilmesi ele alınıyor. Teknoloji yapımlarındaki şirket etkisiyle doğa belgesellerindeki yaş sınıflandırması da açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "192a4603d58f41bfc82ae49858350c95d7ec69609facb79bf01d04fa12c21df1"
+      "reviewedBodySha256": "7512d335237268674f6f716b1eb059a7a1d9df8c991f53956fb281a88fb6c322"
     },
     {
       "id": "bilgisayar-bakimi-performansi-nasil-etkiler",
@@ -489,7 +489,7 @@
       "title": "Bilgisayar bakımında temizlik ve sıcaklık kontrolü",
       "summary": "Bilgisayarda filtre, fan ve hava girişlerinde biriken toz soğutmayı etkileyebiliyor. Makale, dizüstünün kullanıldığı zemin ile temizlik ve servis öncesi hazırlığı ele alıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "fa1390f431009436b0c15c2ad6244a1733cab2fc8d7008353e36bf28cbcd016d"
+      "reviewedBodySha256": "825ef5f6646387a1e445ebfa9d70278d597b18bb72c9c9921b2fc090e628ccbc"
     },
     {
       "id": "bilim-kurgu-filmi-ilk-fragmaniyla-dikkat-cekti",
@@ -499,7 +499,7 @@
       "title": "Bilim kurgu fragmanları izlerken nelere bakılmalı?",
       "summary": "Bilim kurgu fragmanları ton, görsel anlatım ve açıklanan tarih üzerinden inceleniyor. İlk görüntülerdeki renk, ses ve kurgunun son filmden farklı olabileceği açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "c77e8ebea0dc68e2c23af38a814a532078718fa9506cf635651f0e1deec2c98e"
+      "reviewedBodySha256": "d27f421537e6013ddbd2fa1176c958a8b2dfe854bebbd0f3480e8dcc70a473e2"
     },
     {
       "id": "bulut-depolama-servisleri-kapasite-paketlerini-guncelliyor",
@@ -509,7 +509,7 @@
       "title": "Bulut depolama paketi seçerken nelere bakılmalı?",
       "summary": "Bulut depolamada fotoğraf yükleme, bilgisayar yedeği ve klasör paylaşımı farklı ihtiyaçlar oluşturuyor. Otomatik yüklenen klasörler, aile üyelerinin silme yetkisi ve dosyaları geri indirme ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "8c3970fb763c4321bf254575445e3362eff66be59e2d01dfc7548f33e7b09a78"
+      "reviewedBodySha256": "1f4ba7728f824bb0f0a1dca8d5e4e6a4302f6182a738a2298c7626cc8f459454"
     },
     {
       "id": "bulut-tabanli-calisma-araclari-ekiplerin-is-akisini-degistiriyor",
@@ -519,7 +519,7 @@
       "title": "Ekipler için bulut ofis araçlarına geçiş rehberi",
       "summary": "Bulut ofise geçişte ortak dosyanın konumu, misafir bağlantıları ve sürüm takibi önem kazanıyor. Çevrimdışı açma, paylaşım süresi ve silinen dosyaları geri getirme kontrolleri açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "ace1d6052c603bcd14b2517f9ce350499923e9c7789890507380fbc94f3c5893"
+      "reviewedBodySha256": "845e79693e5a3dbfafcf28feb8342af2b56ea5a0164e3e01db1772e71b3ce64d"
     },
     {
       "id": "dijital-servislerde-yeni-abonelik-paketleri-gundemde",
@@ -529,7 +529,7 @@
       "title": "Dijital abonelikleri düzenleme ve iptal kontrolü",
       "summary": "Dijital abonelikleri düzenlemek için banka ekstresindeki tekrarlayan ödemeler ile gerçek kullanım karşılaştırılıyor. Deneme bitişleri, yıllık ödeme ve aile planlarının toplam maliyeti ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "ab1325fbf9693f8fdfbc3f8bfe583e897d1686228d4b5248bb6f5303b36db297"
+      "reviewedBodySha256": "7dff7a5bf65dcecf3f336e060375e3ccf3cab436ddc5fd12423ed9b062d9e65b"
     },
     {
       "id": "donanim-pazarinda-fiyat-ve-performans-dengesi-degisiyor",
@@ -539,7 +539,7 @@
       "title": "Bilgisayar donanımında fiyat ve performans dengesi",
       "summary": "Donanım bütçesi monitör çözünürlüğü, hedef kare hızı, güç kaynağı ve kasa hava akışıyla birlikte ele alınıyor. İkinci el ürünlerde fatura ve garanti kontrolünün önemi de açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "d9d65e3a80f60aed6093601123428b292275ed44101f48221bc6bb42fba1766a"
+      "reviewedBodySha256": "1c5d0eaaa88b7048b7e5d012f808872068c66f92f67690296b757ccfd791e441"
     },
     {
       "id": "e-spor-turnuvalarinda-final-haftasi-heyecani-basladi",
@@ -549,7 +549,7 @@
       "title": "E-spor turnuvalarını takip etme rehberi",
       "summary": "E-spor finallerinde bo3/bo5 formatı, üst-alt tablo ve resmî yayın bağlantıları açıklanıyor. Maç tekrarlarına erişim ve sahte yayın adreslerinden kaçınma yazının diğer başlıkları.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "47c07e812e880f15dead40b7da08405bc933b88173db8812ed43bbffefb02c2b"
+      "reviewedBodySha256": "156d450cd6ff1d7bf8d86d06f0498100facdc4f2b7c738f87c40bf519b352744"
     },
     {
       "id": "egitimde-yapay-zeka-destekli-calisma-araclari-yayginlasiyor",
@@ -559,7 +559,7 @@
       "title": "Öğrenciler için yapay zekâ destekli çalışma araçları",
       "summary": "Yapay zekâyla kavram açıklaması, alıştırma sorusu ve dil pratiği yapılabiliyor. Yazı, ödevi doğrudan yazdırmak yerine öğrenmeyi destekleyen kullanım ile kaynak kontrolünü örneklerle anlatıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "7264082c713a54ff766d1fcde62593f01d365679492353e635874901b40028aa"
+      "reviewedBodySha256": "e86cd9b3a59c039d7c11e57a05f886d8484b772c817b0a2f3632a63e3dd5df45"
     },
     {
       "id": "ekran-teknolojilerinde-parlaklik-ve-enerji-verimliligi-yarisi",
@@ -569,7 +569,7 @@
       "title": "Ekran seçiminde parlaklık, HDR ve enerji tüketimi",
       "summary": "Ekran parlaklığı oda ışığı, yansıma ve HDR içerikle birlikte değerlendiriliyor. OLED ve Mini-LED’in farklı kullanım koşulları ile film ve oyun görüntü profilleri karşılaştırılıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "0b305283da2dc9febd6eea04ddde22042dc9c0a4ad406f82f8ee9d2cccbe1e50"
+      "reviewedBodySha256": "14bdfc5df92c4f6dea0c566754c8763e7df139a0182ea50d753da0cc41890080"
     },
     {
       "id": "elektrikli-araclarda-sarj-altyapisi-rekabeti-hizlandi",
@@ -579,7 +579,7 @@
       "title": "Elektrikli araçlarda ev ve yol şarjını planlama",
       "summary": "Elektrikli araçta şarj ihtiyacı ev, iş yeri ve uzun yol olarak ayrılıyor. Apartman erişimi, istasyon yoğunluğu, ödeme uygulamaları ve batarya durumunun günlük kullanıma etkisi ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "d21c97816b280ffb5cc576abb56e60e7113f4e9285cd1063ddf47a846ea4fe48"
+      "reviewedBodySha256": "12f408cea79dc09101c1d86af97a5196c58999b39353f0896067294ec7d18e73"
     },
     {
       "id": "ev-internetinde-hiz-ve-gecikme-degerleri-daha-fazla-onem-kazaniyor",
@@ -589,7 +589,7 @@
       "title": "Ev internetinde hız, gecikme ve bağlantı kararlılığı",
       "summary": "Yavaş internetin nedeni hat, modem veya Wi-Fi olabilir. Makale, akşam saatinde kablolu ölçüm yaparak bu katmanları ayırmayı; yükleme hızı, kanal ve modem konumunu kontrol etmeyi anlatıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "66046295298b5e6e7d5a8b4d9b09450bbf96194bfc2df818117b942b892bdb7b"
+      "reviewedBodySha256": "3ee5effce0479ce93039abc468a74300a146c0e7b5fef9f21edb7f3f2baaa385"
     },
     {
       "id": "giyilebilir-teknolojiler-saglik-takibinde-daha-iddiali",
@@ -599,7 +599,7 @@
       "title": "Akıllı saatlerde sağlık takibi ve ölçüm sınırları",
       "summary": "Akıllı saatlerde uyku, nabız ve stres verileri kullanım koşullarından etkilenebiliyor. Makale, tek ölçüm yerine zaman içindeki eğilimlere, pil düzenine ve sağlık verisinin gizliliğine odaklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "980696452d525acd8cfa7165b71710c85ed7e0e3c1a173f245d666c9bcce0e16"
+      "reviewedBodySha256": "60b8a291e93905c5f8dee9c6f5c8fec335b5d109fba76351debc94b4de6b790d"
     },
     {
       "id": "gorsel-uretme-araclari-tasarim-surecini-degistiriyor",
@@ -609,17 +609,17 @@
       "title": "Görsel üretme araçları tasarım sürecinde nasıl kullanılır?",
       "summary": "Görsel üretme araçları fikir panosu ve kapak taslağı hazırlamada kullanılıyor. Makale; yüz tutarlılığı, tipografi, ürün fotoğrafı ve yayın öncesi insan onayını tasarım akışı içinde açıklıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "030580925efdcb40ac38493415fefe9cbac4734edd41c350a30dae68466a2bdf"
+      "reviewedBodySha256": "2d30e8f947f6bd2251a82135af0fe8b7f710495733224aaba549787894025eca"
     },
     {
       "id": "haftanin-kisa-teknoloji-ozeti-yayinda",
       "originalDate": "2026-06-04",
       "oldTitle": "Haftanin kısa teknoloji özeti: Yapay zekâ, mobil ve oyun dünyasında one cikanlar",
       "oldSummary": "Bu hafta teknoloji gundeminde yapay zekâ araclari, mobil cihazlardaki yenilikler, oyun indirimleri ve dijital servislerdeki degisimler one cikti.",
-      "title": "Haftanın teknoloji özeti: yapay zekâ, mobil ve oyun",
-      "summary": "Haftalık özet; yapay zekâ ile içerik üretimi, telefonlarda pil ve kamera, oyun indirimleri ve dijital abonelikleri bir araya getiriyor. Kaynak kontrolü, servis desteği ve kullanım maliyeti öne çıkıyor.",
+      "title": "Yapay zekâ, mobil ve oyunlarda kullanıcıyı etkileyen başlıklar",
+      "summary": "Yapay zekâ çıktılarının doğrulanması, telefonlarda güncelleme ve servis, oyunlarda erişim hakkı ve dijital aboneliklerde toplam maliyet birlikte ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "9e9bb54261410759dbe02d92676c190ef9c388189591f0c4ad1fbf4cb32c1a86"
+      "reviewedBodySha256": "18c0074bd62036202bb88cf990aa917520b7ced37b4204845a9d2db0a42e31e3"
     },
     {
       "id": "ios-ve-android-arasindaki-farklar-kullanici-deneyiminde-belirginlesiyor",
@@ -629,7 +629,7 @@
       "title": "iOS ve Android karşılaştırması: hangi özellikler önemli?",
       "summary": "iOS ve Android; uygulama yükleme, yedekleme ve diğer cihazlarla birlikte kullanım açısından karşılaştırılıyor. Family Link, Ekran Süresi, USB ile dosya aktarımı ve servis seçenekleri de ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "d2b3c80c909830f03ada2e4ad928145582cc60d4a7444e652f62accc97236cd3"
+      "reviewedBodySha256": "a2f2c7cc45f2ca654c8b3b6a3ea529f922d5713bd8a01f1ff130b5fb43857732"
     },
     {
       "id": "kablosuz-kulakliklarda-gurultu-engelleme-ozellikleri-gelisiyor",
@@ -639,7 +639,7 @@
       "title": "Gürültü engellemeli kulaklık seçme rehberi",
       "summary": "ANC kulaklıklar uçak motoru, konuşma ve rüzgârda aynı sonucu vermeyebiliyor. Yazı; doğru kulak ucu, şeffaf mod, uzun kullanım konforu ve iki cihaz arasında geçişi açıklıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "3e9dc394dd897646a6b653b712db0cc506ffbea3f07d7603b1a2d9b3bd7759cd"
+      "reviewedBodySha256": "ad359e33e1fb72854655264b4525526d2f4fffcc6295f4242a8a407ba96a997e"
     },
     {
       "id": "kamera-odakli-akilli-telefonlar-sosyal-medya-kullanicilarini-hedefliyor",
@@ -649,7 +649,7 @@
       "title": "Sosyal medya için telefon kamerası nasıl seçilir?",
       "summary": "Telefon kamerasında megapikselin yanında ön kamera, düşük ışık, optik yakınlaştırma ve video ayarları inceleniyor. Sosyal medya filtreleri, dosya boyutu ve depolama ihtiyacı da ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "1a68e9ba1f2b45e4567f15fae429faea8b970d5852e8a5b1f30b4152729c76f9"
+      "reviewedBodySha256": "d3950d5b5962addaf2a63b122424a50eb9623432d506e79c18b28d2d5cecbaee"
     },
     {
       "id": "katlanabilir-telefonlarda-2026-rekabeti-hizlandi",
@@ -659,7 +659,7 @@
       "title": "Katlanabilir telefon alırken ekran, menteşe ve servis",
       "summary": "Katlanabilir telefonlarda iç ekran, menteşe ve açık-kapalı uygulama düzeni kullanım deneyimini etkiliyor. İç ekran onarımı, garanti kapsamı ve PDF okuma gibi kullanım örnekleri açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "c7c0202a688f875ce9fe474cbfe79d8a5f9eaa4448aa90a4c5adba976701580d"
+      "reviewedBodySha256": "10b5c6177a065d01ad99817efda00eadbb15496cfcb6622ebeb314e2be1c56c0"
     },
     {
       "id": "kucuk-isletmeler-yapay-zeka-ile-otomasyon-firsatlarini-arastiriyor",
@@ -669,7 +669,7 @@
       "title": "Küçük işletmelerde yapay zekâ ile otomasyon",
       "summary": "Küçük işletmelerde sık sorulan fiyat, randevu ve kargo soruları otomasyona örnek gösteriliyor. Makale, yanıt taslağından form toplamaya geçişi; maliyet ve müşteri verisiyle birlikte anlatıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "417babd13f17bbba2aca0b82f4e005d78303fbfa303c695e5c7b95b0bc1725fd"
+      "reviewedBodySha256": "29f0ba4e183057c9e1470ed5af5ef31d108c089b18e75310f18b80c2613b4e5e"
     },
     {
       "id": "kult-serinin-devam-filmi-icin-hazirliklar-basladi",
@@ -679,7 +679,7 @@
       "title": "Devam filmi duyurularında hangi bilgiler kesinleşmiş olur?",
       "summary": "Devam filmi haberlerinde geliştirme, çekim ve vizyon aşamaları ayrı bilgiler sunuyor. Kadro söylentilerinin anlaşma sayılmadığı ve ön satış için kesin tarihin önemi açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "a9c42d2048dabb1c3049cde3e566dff76ff74295b05b000379865bb4c92ec2e7"
+      "reviewedBodySha256": "62366344fc32670b5a741642b8e6c39af9043c0fed40a9e0feecb25a1e4563a5"
     },
     {
       "id": "laptoplarda-yapay-zeka-islemcileri-daha-fazla-kullanilacak",
@@ -689,7 +689,7 @@
       "title": "NPU’lu dizüstü bilgisayar kimler için uygun?",
       "summary": "NPU’lu dizüstülerde arka plan bulanıklaştırma ve canlı altyazı gibi işler ile büyük yerel modellerin ihtiyaçları ayrılıyor. Bellek, GPU, soğutma ve veri ayarlarının rolü açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "730387b7f80bf910547fb6c36b111d85edd426085665e45f32b2cd9e701df880"
+      "reviewedBodySha256": "18b8d5c2adcedd72767e03c3b64f4ed57a36c07bb78cdaefb06e18cdc3fd66b1"
     },
     {
       "id": "mini-pc-modelleri-ev-ve-ofis-kullanimi-icin-yayginlasiyor",
@@ -699,7 +699,7 @@
       "title": "Ev ve ofis için mini PC seçme rehberi",
       "summary": "Mini PC’ler ofis, medya ve hafif işler üzerinden değerlendiriliyor. RAM’in değiştirilebilmesi, NVMe yuvası, monitör çıkışları, fan sesi ve boşta güç tüketimi yazının somut kontrol noktaları.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "26ec3c71a16736f7c32b7fd29d51b2e7f6568d4bf9d23120154c55437cbf6af9"
+      "reviewedBodySha256": "48f661351f63c522ae8e8650080e9ecbc3e8592029657129c31fbdb146049320"
     },
     {
       "id": "mobil-uygulama-gelistirmede-performans-odakli-yeni-yaklasimlar",
@@ -709,7 +709,7 @@
       "title": "Mobil uygulamalarda açılış ve çalışma performansı",
       "summary": "Mobil uygulamada soğuk açılış, kare süresi ve ağ istekleri performansı etkiliyor. SDK’ları erteleme, doğru boyutlu görseller ve gerçek orta segment cihazla ölçüm örnekleri anlatılıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "8d36263952c21f736eb034c09b73327ed8b50784a33f4031b4c3e0a3487b49de"
+      "reviewedBodySha256": "3cbb8959d2a5d3031d034bb384be61ec7be007b9e36fe207603e7f71be32cb67"
     },
     {
       "id": "mobil-uygulamalarda-yapay-zeka-destekli-yeni-donem-basladi",
@@ -719,7 +719,7 @@
       "title": "Mobil uygulamalarda cihaz içi ve bulut tabanlı yapay zekâ",
       "summary": "Telefondaki fotoğraf düzenleme, özetleme ve çeviri özelliklerinde verinin cihazdan çıkıp çıkmadığı inceleniyor. Çevrimdışı dil paketleri, bulut ayarları ve arka planda albüm taraması ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "f4a6cb23c1424380a81dd39f8b2261eb9557a3e5ab4ddb25a3d30506e3acb877"
+      "reviewedBodySha256": "ffa5c8f4a0cda228fb58e6fe8581f58be7ccdd0a4dae29214263d5629141fd3c"
     },
     {
       "id": "ofis-bilgisayari-alirken-nelere-dikkat-edilmeli",
@@ -729,7 +729,7 @@
       "title": "Ofis bilgisayarı seçerken performans ve bağlantılar",
       "summary": "Ofis bilgisayarında çift ekran bağlantısı, sessizlik, güvenlik özellikleri ve servis desteği öne çıkıyor. Toplu alımda aynı model ve sistem imajı kullanmanın bakım üzerindeki etkisi açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "c22cefdf86f46638b6e8ad23bdae1cb558eb4694ba43c0011fb6745b5a923485"
+      "reviewedBodySha256": "035197b06d5031c162b912b453bccc9562592edff20af70bf88d4cbe7af2ca9d"
     },
     {
       "id": "orta-segment-telefonlarda-fiyat-performans-yarisi-buyuyor",
@@ -739,7 +739,7 @@
       "title": "Orta segment telefonlarda fiyat ve özellik karşılaştırması",
       "summary": "Orta segment telefonlar güncelleme süresi, depolama, telefoto kamera ve servis ağı üzerinden karşılaştırılıyor. Ekran titreşimi hassasiyeti ile mağazada kullanım denemesine de değiniliyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "7961289c36411fabcfbb135bc8c50fa4dcee0af64f7c6f8265284cbbe3cf6acf"
+      "reviewedBodySha256": "d9ce4dcfa4f9e64c4c9e959723f785e9e6566998356ebb4f791d26063e4b3dbd"
     },
     {
       "id": "oyuncu-bilgisayarlarinda-ekran-karti-secimi-yeniden-gundemde",
@@ -749,7 +749,7 @@
       "title": "Oyun bilgisayarında ekran kartı nasıl seçilir?",
       "summary": "Ekran kartı seçimi 1080p, 1440p ve 4K hedeflerine göre ele alınıyor. VRAM, güç kaynağı, kasa boyutu ve kare üretiminin gecikmeyle ilişkisi açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "06986a7ad5a8314a126ccddd7eed9a957e659d2f92865887ceae820e42397832"
+      "reviewedBodySha256": "571c652db3115369bbc1cc4e2cdf3d820109d3a039923f3730fc2c8306c7a3b2"
     },
     {
       "id": "robot-supurge-modellerinde-haritalama-teknolojisi-gelisiyor",
@@ -759,7 +759,7 @@
       "title": "Robot süpürgede haritalama, eşikler ve bakım",
       "summary": "Robot süpürgede eşik geçişi, saç dolanması ve haftalık bakım günlük sonucu belirliyor. LIDAR haritalama, filtre-fırça maliyeti, istasyon sesi ve ev haritasının buluta aktarımı ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "c18e2cd3eaee2e310763ef1ab637be3202fdbfff81b7bfe55e1f94753094b01a"
+      "reviewedBodySha256": "8b6ac2226f27d1f31e3a3826b1e25cd0cbb09f8aff4eee5cc894c59aa7385fe2"
     },
     {
       "id": "siber-guvenlik-yamalarini-geciktirmek-buyuk-risk-olusturuyor",
@@ -769,7 +769,7 @@
       "title": "Ev ve küçük ofiste güvenlik güncellemelerini yönetme",
       "summary": "Makale, işletim sistemiyle birlikte tarayıcı, VPN ve yönlendirici güncellemelerini de takip etmeyi öneriyor. Yedek alma, önce tek cihazda deneme ve ağdan bağımsız yedek kopyası üzerinde duruluyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "30bb15093a11e43c0e1c2849951afaf9c95f53b356e1d2021b52469589c27c74"
+      "reviewedBodySha256": "fbf91f674b8572d1766ed2a6885f11b6afcd65993ff4ab61d6f1f182e50e6416"
     },
     {
       "id": "sirketler-musteri-hizmetlerinde-yapay-zeka-asistanlarini-deniyor",
@@ -779,7 +779,7 @@
       "title": "Müşteri hizmetlerinde yapay zekâ asistanları",
       "summary": "Müşteri hizmeti botları için sık sorulan sorular ve kargo takibi örnek gösteriliyor. Onaylı yanıtlar, canlı fiyat-stok bilgisi ve insan temsilciye geçişin görünür olması gerektiği açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "a54ad574f0353583b63def8c6137a2e657178e0e6c9d2985d465d27000545a4c"
+      "reviewedBodySha256": "a3f78c6e666deeafabd9a854e5cbca742d337a08c3400b5c091b82750249d145"
     },
     {
       "id": "sosyal-medya-uygulamalarinda-guvenlik-ozellikleri-artiyor",
@@ -789,7 +789,7 @@
       "title": "Sosyal medya hesaplarında gizlilik ve güvenlik ayarları",
       "summary": "Sosyal medya güvenliğinde eski oturumlar, tekrar kullanılan şifreler ve konum paylaşımı ele alınıyor. Uygulamayla iki aşamalı doğrulama, kurtarma adresi ve bağlı uygulamaları kontrol etme anlatılıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "309b6f558bb082900516b60e89252872f047465844ae3f69a444188e59650bd1"
+      "reviewedBodySha256": "1101465dbc26e09b8bdf27e4983356f9bb4cc2201133689420fa5f30be452d58"
     },
     {
       "id": "ssd-fiyatlarindaki-degisim-bilgisayar-toplamayi-etkiliyor",
@@ -799,7 +799,7 @@
       "title": "SSD seçerken kapasite, dayanıklılık ve hız",
       "summary": "SSD’lerde sistem diski ile arşiv diskinin ihtiyaçları ayrılıyor. TBW, DRAM/HMB, soğutma ve garanti açıklanırken tek büyük diskin bağımsız yedek kopyasının yerini tutmadığı vurgulanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "3d649098f3aa10d758bb0ea1a5cdf4a717739ec30bddac1f906dcc28fdba2e3e"
+      "reviewedBodySha256": "c0734a32b72e91e4f1ddb717d1ef61b426b4e0bce68bc08c2c0c59fba7d2e421"
     },
     {
       "id": "teknoloji-alisverisinde-garanti-ve-servis-destegi-neden-onemli",
@@ -809,7 +809,7 @@
       "title": "Teknoloji alışverişinde garanti ve servis kontrolü",
       "summary": "Teknoloji alışverişinde faturadaki satıcı unvanı, seri numarası ve yetkili servis ağı kontrol ediliyor. Distribütör ve ithalatçı garantisi ile yerinde servis ve kargoyla onarım farkları ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "9418ebe711fb9bcc5c768424aa6d598eb0e87ec5ddf3349aee496035e4e1fefc"
+      "reviewedBodySha256": "5818c1b0cbe8e4287983f894f196f6f043f08ea8ab5dd1bd468d8f998be76810"
     },
     {
       "id": "teknoloji-alisverisinde-kampanya-donemi-basladi",
@@ -819,7 +819,7 @@
       "title": "Teknoloji kampanyalarında fiyat ve satıcı kontrolü",
       "summary": "Kampanyalarda fiyat geçmişi, satıcı, kargo ve iade koşulları birlikte inceleniyor. Sepeti kargo eşiği için büyütmek ve stok sayaçlarıyla acele karar vermek gibi alışveriş örnekleri anlatılıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "11fea80190ca693b30190e671f9f85972f6fdeaeb4a27aa65d67e7a9d5ab5bfc"
+      "reviewedBodySha256": "eae681ada8f964e3fd31e8c8d0874de15f737e50f50ffff419be66bb0159bbc3"
     },
     {
       "id": "teknoloji-gundeminde-bugun-one-cikan-basliklar",
@@ -829,7 +829,7 @@
       "title": "Teknoloji gündemini düzenli takip etme rehberi",
       "summary": "Teknoloji haberleri cihazı veya faturayı etkileyen, resmî kaynağı bulunan ve karar gerektiren gelişmeler olarak ayrılıyor. Geliştirici, tüketici ve yönetici için aynı haberin farklı anlamı açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "39eba6e572097aeb11bc51ee944185912324c60c1581950bc83077c9cc9840a7"
+      "reviewedBodySha256": "a9e0a0ee8c9cd3374dcfeb24753f6358a11ea9dc50d0bcc0392828c24f0593cf"
     },
     {
       "id": "telefon-alirken-dikkat-edilmesi-gereken-en-onemli-ozellikler",
@@ -839,7 +839,7 @@
       "title": "Telefon alırken ekran, pil ve güncelleme desteği",
       "summary": "Telefon seçerken güvenlik güncellemesi, batarya, ekran okunabilirliği ve servis desteği öne çıkarılıyor. İkinci el alımda IMEI, hesap kilidi ve faturanın neden birlikte kontrol edildiği açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "49decb237a0c4536b4b71cae686012bced7519c8ef5e8b7e4d00d03e8bd3eb40"
+      "reviewedBodySha256": "d7943defb51bb2504576e97789ff7bf32e7cd0652eb65ef99c536550dbd24b11"
     },
     {
       "id": "verimlilik-uygulamalari-gunluk-planlamayi-kolaylastiriyor",
@@ -849,7 +849,7 @@
       "title": "Görev ve planlama uygulaması seçme rehberi",
       "summary": "Görevleri tek listede tutmak, ekipte yapılacak–yapılıyor–bitti durumlarını kullanmak ve biten işleri arşivlemek anlatılıyor. Bildirim yoğunluğu ile kişisel ve iş listelerinin ayrılması ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "a4ecb6f30b85fe74afc254e90d09ce64f4cea2de32106dba22f66ac08bec2286"
+      "reviewedBodySha256": "cf2e29773de0da3242f972833a17c158426f1b780ffa301a6b1fb94132bd54d5"
     },
     {
       "id": "video-uretme-yapay-zekalari-icerik-ureticilerin-radarinda",
@@ -859,7 +859,7 @@
       "title": "Yapay zekâ ile video üretiminde taslak ve yayın kontrolü",
       "summary": "Yapay zekâ videosunda yüz sürekliliği, el ayrıntıları ve görüntü içindeki yazılar sorun oluşturabiliyor. Makale, kısa sahne taslağı ve arka plan görüntüsünü son kurgu, ses ve metin eklemeden ayırıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "9776b30f5bd0c899574a643b2d31190980529542e65988b93f3da454273c920f"
+      "reviewedBodySha256": "09212a4f2e868ee451909c283706bda1027f096d737d56630fbed3e25ea859b3"
     },
     {
       "id": "windows-pc-kullanicilari-icin-performans-ipuclari",
@@ -869,7 +869,7 @@
       "title": "Windows bilgisayarda yavaşlama nedenleri nasıl bulunur?",
       "summary": "Windows’ta yavaşlama başlangıç uygulamaları, dolu disk ve ısınma üzerinden inceleniyor. Görev Yöneticisi, güç planı, üretici sürücüleri ve zararlı yazılım taraması yazının somut adımları.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "58c5d28efc9d0224054ee28edb089d91d89c600e490e3c45ccfc47e7fb07e56a"
+      "reviewedBodySha256": "a017d65565a5813aabd83bac2784accc5ea872485da09f0c198f18ce33148eaf"
     },
     {
       "id": "yapay-zeka-araclari-is-dunyasinda-yeni-verimlilik-donemi-baslatti",
@@ -879,7 +879,7 @@
       "title": "İş yerinde yapay zekâ kullanımı ve onay süreçleri",
       "summary": "E-posta taslağı, toplantı özeti ve kod iskeleti iş yerinde yapay zekâ kullanımına örnek veriliyor. Taslak süresiyle revizyon sayısını birlikte ölçmek, veri erişimi ve insan onayı ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "ce9e72f66169231094c8e4150380928555cf23508b00298238d8320475bd0729"
+      "reviewedBodySha256": "4b48b74a1601a5433e3eb8ad1b87eac7a5e2956e9ab1d00599d74a2ac25a333f"
     },
     {
       "id": "yapay-zeka-destekli-arama-motorlari-klasik-aramayi-zorluyor",
@@ -889,7 +889,7 @@
       "title": "Yapay zekâ destekli aramada yanıtlar nasıl doğrulanır?",
       "summary": "Yapay zekâ destekli arama, bağlantı listesinin yanında yanıt özeti üretiyor. Makale, tarihleri ve kaynak bağlantılarını açarak kontrol etmeyi; çelişkili bilgilerde asıl belgeye dönmeyi anlatıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "447b2c2545ab7fd4602fffe06cb508ace57c162ad378060091e67b066c737f78"
+      "reviewedBodySha256": "8b63594cc53ec0a27bb2d9f1422670bdf437ae3afa5ac283708a217b7ed0c895"
     },
     {
       "id": "yapay-zeka-iceriklerinde-guven-ve-dogrulama-daha-onemli-hale-geldi",
@@ -899,7 +899,7 @@
       "title": "Yapay zekâ metinlerinde bilgi ve kaynak doğrulama",
       "summary": "Yapay zekâ metinlerindeki sayı, tarih ve alıntılar birincil kaynakla kontrol ediliyor. Google Scholar ve resmî belgelerde iddiayı arama, ardından bağımsız ikinci kaynakla karşılaştırma adımları anlatılıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "dc62d4d59886dd008c03df613d7b62042207005506cefdc28f26fa05f4fddb13"
+      "reviewedBodySha256": "78b3fec2cb80dcd33abfbd17ac28e8eb34b468f63d8dc2411f44eaec110110b2"
     },
     {
       "id": "yayin-platformlari-yaz-kataloglarini-guncelliyor",
@@ -909,7 +909,7 @@
       "title": "Dijital yayın aboneliklerinde katalog karşılaştırması",
       "summary": "Yaz aylarında yayın abonelikleri izlenecek dizi ve filmlere göre planlanıyor. Çocuk içerikleri, spor paketleri, çevrimdışı indirme hakkı ve yıllık taahhüdün kullanım süresiyle ilişkisi ele alınıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "98fd8dab49f570bad2d08b0058d0a952a65fc9309fcd422734adce7acda0b676"
+      "reviewedBodySha256": "43d54c9f1caba05c84d157cdbdf8e0cea3b48fafb886b121ec1c950822f3e023"
     },
     {
       "id": "yazilim-gelistiriciler-icin-yapay-zeka-destekli-araclar-yayginlasiyor",
@@ -919,7 +919,7 @@
       "title": "Yazılım geliştirmede yapay zekâ araçlarını değerlendirme",
       "summary": "Kod asistanlarında .env ve API anahtarlarının bağlama alınmaması, önerilen değişikliklerin satır satır incelenmesi anlatılıyor. Test iskeleti üretimiyle ödeme ve yetki kodunun farklı riskleri açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "1c9adb6fa9d54587031cbed217a0871777c16d0c0cd609204ab2699195117eb2"
+      "reviewedBodySha256": "6b5802e3b530e601f5facc5c31c3a317eb1dd9f402e0d5ae4bb576fbf1957e5f"
     },
     {
       "id": "yeni-film-ve-dizi-takvimi-izleyiciler-icin-hareketli-geciyor",
@@ -929,7 +929,7 @@
       "title": "Film ve dizi yayın takvimini planlama rehberi",
       "summary": "Film ve dizi takvimi izleme süresi, tür ve yaş sınıflandırmasına göre sadeleştiriliyor. Platformların aylık takvimi ile Top 10 sıralaması ayrılıyor; abonelik açma ve kapama zamanına değiniliyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "2c50aac8259528047d20cf465adb00e1766e642c6ee268faeacdbeaa4e3469ab"
+      "reviewedBodySha256": "fe48086baad8ee7a7e0da908104acc9fce596ddc606ba0bf0ea5626aa6f9258a"
     },
     {
       "id": "yeni-nesil-dizustu-bilgisayarlar-daha-hafif-ve-guclu-geliyor",
@@ -939,7 +939,7 @@
       "title": "Dizüstü bilgisayar seçerken ekran, ağırlık ve pil",
       "summary": "İnce dizüstülerde kısa süreli işlemci gücüyle uzun kullanımda oluşan ısı ayrılıyor. Lehimli RAM, SSD yuvası, ekran oranı, adaptör ağırlığı ve menteşe onarımı seçimde ele alınan ayrıntılar.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "fc2e31494f353542383d395cec699f63c9f8509f02cd0df5a1686ac2dfdc48f4"
+      "reviewedBodySha256": "5a410a4ccb5719b1f82957555d6e1eb91304e605adbc465250f26ec9917bc98f"
     },
     {
       "id": "yerli-girisimler-yapay-zeka-destekli-cozumler-gelistiriyor",
@@ -957,9 +957,9 @@
       "oldTitle": "Android’de AirDrop benzeri paylaşım: hangi telefon, hangi ayar?",
       "oldSummary": "‘Destekli telefonlar’ tablosu, ayar kapalıysa boştur.",
       "title": "Android’de yakındaki cihazlarla dosya paylaşımı",
-      "summary": "Android’de yakındaki paylaşım için hesap, Bluetooth ve görünürlük ayarları ele alınıyor. iPhone’a fotoğraf veya belge aktarırken bulut, kablo ve mesaj gibi farklı yolların kullanılabileceği anlatılıyor.",
+      "summary": "Android ile Apple cihazları arasında Quick Share ve AirDrop uyumluluğu modele göre değişiyor. Doğrudan aktarım, QR kod, görünürlük ve alternatif dosya paylaşım yolları açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "1c8cbcc950fd2ded4c9305be86ade4c9c797b8430e16a837949b30a072c0af9b"
+      "reviewedBodySha256": "8100e99ee3ded46b33a6ef27c54c6ae7203f40a6dcae0b5281ba92ce1a6adeb3"
     },
     {
       "id": "animasyon-dunyasinda-yeni-proje-duyuruldu",
@@ -1099,7 +1099,7 @@
       "title": "Telefon şarjında adaptör, kablo ve uyumluluk",
       "summary": "Şarjda USB-PD uyumu, adaptör ve kablonun niteliği ile hava alan kullanım ortamı ele alınıyor. Hasarlı kablo, kapalı alan ve güneşte kullanım gibi ısınmayı etkileyen durumlar açıklanıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "d858b6b0869a59b4ffbbae9beb75eb749d92c117eef2bf3c495a8ccb433830b2"
+      "reviewedBodySha256": "9745b7ee0e6b43e64b8ef37d555d90822f94e051cb050891e16f8816952a6f52"
     },
     {
       "id": "ses-klonlama-teknolojileri-icin-guvenlik-tartismasi",
@@ -1109,7 +1109,7 @@
       "title": "Ses klonlama teknolojilerinde izin ve güvenlik",
       "summary": "Ses klonlama, tanıdık bir sesi taklit eden dolandırıcılık aramalarını ayırt etmeyi zorlaştırabiliyor. Makale, aile içi doğrulama sorusu ile kayıt paylaşımı ve ticari kullanımda izin konularını ele alıyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "bcb9ffd2c431ca0fe55613a09d29483bba89c3cec18b2394414d7a8c6b7addc7"
+      "reviewedBodySha256": "11b99a605bc04393170c48a011034f9d7b360dd77dcf97288229159c6ebc7171"
     },
     {
       "id": "yapay-zeka-etiketi-uygulamalarda-daha-gorunur-olacak",
@@ -1199,7 +1199,7 @@
       "title": "Yurt dışından getirilen telefonlarda IMEI kaydı",
       "summary": "Yolcu beraberinde getirilen telefonların IMEI kaydı e-Devlet üzerinden yapılıyor. Başvuruda cihaz numarası, kayıt sahibi ve ödeme bilgilerinin eşleşmesi; ücret ve sürelerin kontrolü gerekiyor.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "bf50f2337e46e74e427183ad04ad1b8f33010d645698ba24042f861fc0d27559"
+      "reviewedBodySha256": "b89b9ee6c623a1e7be3102370b31985d1e1a1f380fe4abc8d176528307266c7c"
     }
   ],
   "summaryReview": "Summaries manually rewritten from the article bodies; no generic guide descriptions."

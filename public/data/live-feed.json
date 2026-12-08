@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:28:00+03:00",
+  "updatedAt": "2026-12-08T19:12:04+03:00",
   "items": [
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -449,7 +449,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Xbox’ın fiyat düzenlemesi yazısında 512 GB ve 1 TB modeller ile 2 TB seçeneğinin durumu ele alınıyor. Depolama kapasitesinin genişletme maliyetine ve satın alma kararına etkisi açıklanıyor.",
+      "excerpt": "Xbox konsollarında fiyat ve depolama birlikte değerlendiriliyor. Sistem alanı, genişletme seçenekleri, bölgesel mağaza ve garanti koşullarının toplam maliyete etkisi açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/Bootup_Wire-9c068aa206c9a72d2b1f.png"
     },
     {
@@ -971,13 +971,13 @@
     },
     {
       "id": "haftanin-kisa-teknoloji-ozeti-yayinda",
-      "title": "Haftanın teknoloji özeti: yapay zekâ, mobil ve oyun",
+      "title": "Yapay zekâ, mobil ve oyunlarda kullanıcıyı etkileyen başlıklar",
       "url": "/haftanin-kisa-teknoloji-ozeti-yayinda/",
       "category": "teknoloji",
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Haftalık özet; yapay zekâ ile içerik üretimi, telefonlarda pil ve kamera, oyun indirimleri ve dijital abonelikleri bir araya getiriyor. Kaynak kontrolü, servis desteği ve kullanım maliyeti öne çıkıyor.",
+      "excerpt": "Yapay zekâ çıktılarının doğrulanması, telefonlarda güncelleme ve servis, oyunlarda erişim hakkı ve dijital aboneliklerde toplam maliyet birlikte ele alınıyor.",
       "image": ""
     },
     {
@@ -1362,7 +1362,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Android’de yakındaki paylaşım için hesap, Bluetooth ve görünürlük ayarları ele alınıyor. iPhone’a fotoğraf veya belge aktarırken bulut, kablo ve mesaj gibi farklı yolların kullanılabileceği anlatılıyor.",
+      "excerpt": "Android ile Apple cihazları arasında Quick Share ve AirDrop uyumluluğu modele göre değişiyor. Doğrudan aktarım, QR kod, görünürlük ve alternatif dosya paylaşım yolları açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/airdrop-destekleyen-android-cihazlari-listesi206363_0.jpg"
     },
     {

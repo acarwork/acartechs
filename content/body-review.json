@@ -1,0 +1,1264 @@
+{
+  "yurt-disi-telefon-kayitlarinda-e-devlet-donemi-ve-2026-harci": {
+    "intro": "Yurt dışından yolcu beraberinde getirilen bir telefonun IMEI kaydı, BTK’nın e-Devlet üzerindeki hizmetinden yürütülür. İşlemde başvuru sahibinin kayıt hakkı, yurda giriş bilgisi ve cihazın IMEI numarası birlikte değerlendirilir. Harcı ödemek, kayıt başvurusunun tamamlandığı anlamına gelmez.",
+    "sections": [
+      [
+        "Başvurmadan önce",
+        "Cihazın IMEI bilgisini ve kayıt hakkınızı resmî sorgulama hizmetlerinden kontrol edin. Çift SIM veya eSIM bulunan telefonlarda birden fazla IMEI olabilir; başvuruya hangi bilgilerin girileceğini BTK açıklamasından öğrenin. Kayıt hakkı, süre ve hat kullanımı koşulları değişebileceği için başka bir kişinin eski başvurusunu örnek almak yeterli değildir."
+      ],
+      [
+        "Ücret ve kayıt sonucunu kontrol etme",
+        "Ödeme tutarını güncel resmî ödeme ekranından doğrulayın; bu yazıda sabit bir ücret verilmemektedir. Ödeme sonrasında e-Devlet’te kayıt adımlarını tamamlayın ve sonucu IMEI sorgulamayla kontrol edin. Bilgiler uyuşmuyorsa tekrar ödeme yapmadan önce BTK’nın 120 numaralı tüketici iletişim merkezinden bilgi alın. Kimlik veya ödeme bilgilerinizi resmî hizmeti taklit eden sitelere girmeyin."
+      ]
+    ],
+    "sources": [
+      [
+        "BTK · Merkezi Cihaz Kayıt Sistemi",
+        "https://tuketici.btk.gov.tr/merkezi-cihaz-kayit-sistemi"
+      ],
+      [
+        "e-Devlet · IMEI Kaydet",
+        "https://www.turkiye.gov.tr/btk-imei-kaydet"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "google-finance-yeni-uygulama-ve-portfolyo-ozellikleriyle-guncellendi": {
+    "intro": "Google Finance, izleme listeleri, piyasa haberleri ve portföy görünümü üzerinden finansal bilgileri takip etmeye yarar. Bir grafiğin yükselmesi veya uygulamanın bildirim göndermesi, belirli bir varlığın alınması gerektiği anlamına gelmez. Takip ekranıyla emir ileten aracı kurum hizmeti birbirinden ayrılmalıdır.",
+    "sections": [
+      [
+        "Verinin kapsamı",
+        "Fiyatın ait olduğu borsa, para birimi ve güncelleme zamanını kontrol edin. Gecikmeli veya farklı saat diliminde gösterilen bir fiyatı başka bir uygulamayla karşılaştırırken bu ayrıntılar önemlidir. Portföy görünümünün vergi kaydı, hesap ekstresi veya yatırım danışmanlığı sağladığını varsaymayın; bu işlemler ilgili kurumun hizmet ve belgelerine bağlıdır."
+      ],
+      [
+        "Hesap ve uygulama güvenliği",
+        "Uygulamaya veya web hizmetine resmî bağlantıdan ulaşın. Kullandığınız hesabı, bağlı erişimleri ve bildirim tercihlerini gözden geçirin. Özellikle paylaşılan cihazlarda kişisel portföy bilgilerinin açık kalmamasına dikkat edin. Bir yatırım kararını yalnızca uygulamadaki sıralama ya da haber başlığı üzerinden vermek yerine bilginin kaynağını ve işlemin risklerini ayrıca araştırın."
+      ]
+    ],
+    "sources": [
+      [
+        "Google · Finance yenilikleri",
+        "https://blog.google/products-and-platforms/products/search/google-finance-updates-june-2026/"
+      ],
+      [
+        "Google · Finance yardım belgesi",
+        "https://support.google.com/websearch/answer/16490185"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "microsoft-windows-10-esu-suresini-kullanicilar-icin-uzatti": {
+    "intro": "Windows 10’un normal desteğinin bitmesiyle güvenlik güncellemelerine erişim için ESU programı ayrı önem kazandı. Microsoft’un tüketici ESU açıklaması, uygun Windows 10 22H2 cihazlara kritik ve önemli güvenlik güncellemeleri sağlandığını belirtiyor. Program yeni özellik, genel ürün geliştirmesi veya teknik destek paketi değildir.",
+    "sections": [
+      [
+        "Kapsam ve uygunluk",
+        "Tüketici programı ile kuruluşlara yönelik ESU aynı koşullara sahip değildir. Windows sürümü, kurulu güncellemeler, hesap ve cihazın yönetim durumu uygunluğu etkileyebilir. Kayıt seçenekleri ve bölgesel koşullar için Microsoft’un güncel ESU sayfası ile Windows Update ekranını birlikte kontrol edin. Mevcut kaydın süresini eski bir haber tarihinden çıkarmayın."
+      ],
+      [
+        "Windows 11’e geçişi planlama",
+        "Önce cihazın donanım uyumluluğunu ve kullandığınız yazılımların desteğini inceleyin. Önemli dosyaların yedeğini alın; yazıcı ve iş uygulamalarını geçiş planına ekleyin. ESU, bu hazırlık için bir seçenek sunar, ancak bütün güvenlik risklerini ortadan kaldırmaz. Bir işletmede çok sayıda cihaz varsa önce sınırlı bir grupta deneme yapmak, uyumluluk sorunlarını görmeyi kolaylaştırır."
+      ]
+    ],
+    "sources": [
+      [
+        "Microsoft · Tüketici ESU programı",
+        "https://www.microsoft.com/en-us/windows/extended-security-updates"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "chatgpt-icin-yeni-saglik-zekasi-guncellemesi-duyuruldu": {
+    "intro": "OpenAI’nin 18 Haziran 2026 tarihli açıklaması, ChatGPT’nin sağlık sorularındaki yanıtlarını geliştirmek için model çalışmalarıyla hekim değerlendirmelerini bir araya getiriyor. Şirket; belirsizliği açıklama, gerekli bağlamı sorma ve sağlık hizmetine başvurulması gereken durumları daha iyi ele alma hedeflerini öne çıkarıyor.",
+    "sections": [
+      [
+        "Bilgiyi anlamak ve görüşmeye hazırlanmak",
+        "Bir tıbbi terimin açıklamasını istemek veya hekimle görüşmeden önce soruları düzenlemek, bilgiye erişimi kolaylaştırabilir. Buna karşılık tanı koyma, ilaç seçme, doz belirleme ya da tedaviyi değiştirme kararları sohbet yanıtına dayanılarak verilmemelidir. Kronik hastalık, gebelik ve çocuk sağlığı gibi konularda kişinin durumunu bilen sağlık profesyonelinin değerlendirmesi gerekir."
+      ],
+      [
+        "Değerlendirme sonuçlarının sınırı",
+        "Modelin bir testte ilerleme göstermesi, her kişiye verilen her yanıtın doğru olduğu anlamına gelmez. Kaynak, tarih ve bağlam kontrolü hâlâ gereklidir. Sağlık belgelerini paylaşmadan önce hesap ve veri ayarlarını inceleyin; ihtiyaç olmayan kişisel bilgileri eklemeyin. Acil bir sağlık durumunda sohbetten yanıt beklemek yerine uygun acil yardım hizmetine başvurulmalıdır."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenAI · Sağlık yanıtlarının geliştirilmesi",
+        "https://openai.com/index/improving-health-intelligence-in-chatgpt/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "samsung-galaxy-watch-icin-yapay-zeka-destekli-saglik-ozelliklerini-duyurdu": {
+    "intro": "Galaxy Watch ve Samsung Health, desteklenen model ve yazılımda uyku, aktivite ve farklı sağlık göstergelerini bir arada sunar. Yapay zekâ destekli yorumlar, bu verilerdeki eğilimleri daha anlaşılır göstermeyi hedefler. Hangi göstergenin kullanılabildiği saat, telefon, uygulama sürümü ve ülkeye göre değişebilir.",
+    "sections": [
+      [
+        "Ölçümü etkileyen koşullar",
+        "Saati üreticinin belirttiği biçimde takmak ve ölçüm talimatlarını izlemek önemlidir. Hareket, sensörün teması ve düzenli kullanım verinin tutarlılığını etkileyebilir. Pil ve şarj düzeni de gece boyunca veri toplanıp toplanamayacağını belirler. Bütün modeller için aynı pil süresi veya tek bir değerlendirme aralığı vermek doğru değildir."
+      ],
+      [
+        "Sağlık bilgisi ve gizlilik",
+        "Samsung, genel sağlık ve iyi yaşam özelliklerinin tıbbi tanı ya da tedavinin yerine geçmediğini belirtiyor. Bir ölçümle ilgili endişeyi veya belirtileri yalnızca saatin verdiği puana göre değerlendirmeyin; sağlık profesyoneline danışın. Samsung Health izinlerini, hesap erişimini ve veri paylaşım seçeneklerini ayrıca inceleyin. Telefondaki asistanı açmakla sağlık verisini paylaşmak aynı tercih değildir."
+      ]
+    ],
+    "sources": [
+      [
+        "Samsung · Sağlık takibi ve kullanım sınırları",
+        "https://www.samsung.com/us/support/owners/app/samsung-health"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "android-telefonlarda-dosya-paylasimi-daha-kolay-hale-geliyor": {
+    "intro": "Android’de Quick Share, yakındaki cihazlara dosya göndermek ve onlardan dosya almak için kullanılır. Bazı cihazlarda eski Nearby Share adı hâlâ görülebilir. Paylaşım menüsünde Quick Share’ı seçerek alıcıyı belirleyebilirsiniz; alıcı cihazın görünür ve gerekli bağlantıların açık olması gerekir.",
+    "sections": [
+      [
+        "Cihaz görünmüyorsa",
+        "Önce alıcıdaki alma ekranını, ekran kilidini ve Bluetooth durumunu kontrol edin. QR kodla bağlantıda Wi-Fi gereksinimini de inceleyin. İzinler ve menü adları üreticiye ve Android sürümüne göre değişebilir. İki cihazın mutlaka aynı ev yönlendiricisine bağlı olması gerektiği şeklinde genel bir kural kullanmayın; aktarım yönteminin kendi koşullarını izleyin."
+      ],
+      [
+        "Büyük dosyalar ve farklı sistemler",
+        "Büyük bir arşivde USB bağlantısı da uygun bir seçenek olabilir; dosya boyutunu ve cihazların bağlantı imkânını birlikte değerlendirin. Google’ın güncel belgesi, seçili cihazlarda AirDrop ile paylaşımı ve diğer cihazlar için QR kod seçeneklerini açıklıyor. iPhone’a aktarımı bütün Android telefonlarda aynı yöntemle çalışır sanmayın. Görünürlüğü işiniz bittiğinde gözden geçirin ve beklemediğiniz dosya isteklerini kabul etmeyin."
+      ]
+    ],
+    "sources": [
+      [
+        "Google · Android’de Quick Share",
+        "https://support.google.com/android/answer/9286773?hl=tr"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "giyilebilir-teknolojiler-saglik-takibinde-daha-iddiali": {
+    "intro": "Akıllı saatler aktivite, uyku ve desteklenen sağlık göstergelerini günlük olarak izlemeyi kolaylaştırabilir. Sunulan ölçümler ve uyarılar her modelde aynı değildir. Sensörün temas biçimi, hareket, yazılım ve kullanım koşulları sonuçları etkileyebilir; tek bir değer bütün sağlık durumunu açıklamaz.",
+    "sections": [
+      [
+        "Düzenli kullanımın önemi",
+        "Saati üreticinin takma ve ölçüm yönergelerine göre kullanın. Verileri incelerken ölçümün hangi koşulda yapıldığını ve eksik kayıt olup olmadığını dikkate alın. Gece şarj edilen bir cihazın uyku kaydı kesilebilir; bu yüzden pil düzeni, özellik listesinden ayrı bir seçim ölçütüdür. Her kullanıcıya aynı pil süresini veya aynı sayıda gün üzerinden değerlendirmeyi önermek uygun değildir."
+      ],
+      [
+        "Tıbbi değerlendirme ve veri paylaşımı",
+        "Genel iyi yaşam puanları tanı ve tedavi kararı için tek başına kullanılmamalıdır. Bazı düzenlenmiş sağlık özelliklerinin ayrı kullanım koşulları bulunur; modelinize ait açıklamayı okuyun. Belirti veya endişe varsa sağlık profesyoneline başvurun. Uygulamadaki sağlık verisi izinlerini, bağlı hesapları ve dışa aktarım seçeneklerini de kontrol edin; paylaşımın amacını anlamadan bütün erişimleri açmayın."
+      ]
+    ],
+    "sources": [
+      [
+        "Samsung · Galaxy Watch sağlık özelliklerinin kapsamı",
+        "https://www.samsung.com/ae/support/apps-services/is-the-galaxy-watch-a-medical-device/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "siber-guvenlik-yamalarini-geciktirmek-buyuk-risk-olusturuyor": {
+    "intro": "Güvenlik güncellemeleri işletim sisteminin yanında tarayıcı, uygulama, VPN ve yönlendirici yazılımını da ilgilendirir. Güncellemeleri değerlendirirken açığın önemi, cihazın internete açıklığı ve üreticinin duyurusu birlikte dikkate alınmalıdır. Her yama için geçerli tek bir saat sınırı koymak, bu farklı riskleri açıklamaz.",
+    "sections": [
+      [
+        "Güncellemeyi planlama",
+        "Desteklenen cihazlarda otomatik güncellemeleri kullanın ve yeniden başlatma bekleyen işlemleri takip edin. Önemli dosyaların geri yüklenebilir yedeğini tutun. Küçük bir ofiste güncellemeyi önce sınırlı sayıda cihazda denemek uyumluluk sorunlarını fark etmeye yardımcı olabilir; aktif olarak istismar edilen kritik bir açıkta üreticinin acil yönergelerini ayrıca izleyin."
+      ],
+      [
+        "Unutulan cihazlar ve yedekler",
+        "Yönlendirici, yazıcı ve ağ kamerası gibi cihazların da destek ve yazılım durumunu kontrol edin. Yedek, yalnızca başka bir klasörde duran kopya değildir: erişim yetkisini ve geri yüklemenin çalıştığını sınayın. Bir kopyanın ana sistemden bağımsız tutulması kayıp riskini azaltabilir. Desteği biten cihazın kullanımını üreticinin yaşam döngüsü bilgisine göre planlayın; antivirüsü eksik yamaların yerine geçen bir çözüm olarak görmeyin."
+      ]
+    ],
+    "sources": [
+      [
+        "IHS · Yazılım güncellemeleri ve CISA önerileri",
+        "https://www.ihs.gov/oit/security/ncsam2022/Updating-Your-Software/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "airdrop-destegine-sahip-tum-android-telefonlar": {
+    "intro": "Android ile Apple cihazları arasında dosya paylaşımı, kullanılan telefonun Quick Share özelliklerine bağlıdır. AirDrop desteğini bütün Android modellerine genellemek doğru değildir. Google’ın güncel yardım sayfası, seçili telefonlarda doğrudan AirDrop uyumluluğunu; diğer cihazlarda ise QR kodla paylaşım seçeneğini açıklıyor.",
+    "sections": [
+      [
+        "Doğru yöntemi seçme",
+        "Telefonunuzdaki Quick Share menüsünü ve üreticinin uyumluluk bilgisini kontrol edin. Doğrudan AirDrop aktarımında Apple cihazının görünürlük ayarı ve alıcının onayı gerekir. QR kod yönteminde bağlantı ve dosyanın nasıl sunulduğu farklıdır; internet gereksinimiyle paylaşım süresini ilgili ekrandan okuyun. Eski bir model listesine bakarak bütün yeni sürümler hakkında karar vermeyin."
+      ],
+      [
+        "Görünürlük ve alternatifler",
+        "Paylaşımı yalnızca beklediğiniz cihazla yapın ve aktarılan dosyanın doğru olduğunu kontrol edin. İşlem bittiğinde açık alma ekranını kapatın; görünürlük tercihinizi gözden geçirin. Kullanımınıza göre USB kablosu, erişimi sınırlı bir bulut bağlantısı veya mesajlaşma da seçenek olabilir. Hassas belgelerde bağlantıyı kimin açabildiğini ve sonradan erişimi nasıl kapatacağınızı ayrıca belirleyin."
+      ]
+    ],
+    "sources": [
+      [
+        "Google · Quick Share ve AirDrop ile paylaşım",
+        "https://support.google.com/android/answer/9286773?hl=tr"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "sarj-teknolojileri-daha-guvenli-ve-hizli-hale-geliyor": {
+    "intro": "Telefon şarjında cihaz, adaptör ve kablonun birlikte desteklediği standart önemlidir. Adaptörün üzerinde daha yüksek watt yazması, telefonun o gücü kullanacağı veya her kablonun uygun olduğu anlamına gelmez. USB-PD gibi bir standart için hem cihazın hem aksesuarların uyumluluğunu kontrol edin.",
+    "sections": [
+      [
+        "Aksesuarı ve kullanım yerini kontrol edin",
+        "Hasar görmüş kabloyu veya bağlantısı bozulmuş adaptörü kullanmayın. Üreticinin kullanım talimatlarına uyun; telefonu ve adaptörü üzeri örtülü, hava almayan bir yerde bırakmayın. Şarj sırasında bir miktar ısınmayla cihazın sıcaklık uyarısı vermesi aynı durum değildir. Uyarı oluşursa telefonun kendi yönergesini izleyin; olağan dışı durum sürüyorsa destek alın."
+      ],
+      [
+        "Şarj sınırları her modelde aynı değildir",
+        "Bazı telefonlarda uyarlanabilir şarj ya da seçilebilir doluluk sınırı bulunur. Apple’ın belgesi de seçeneklerin iPhone modeline göre değiştiğini gösteriyor. Bütün kullanıcıların aynı yüzde değerinde şarjı elle kesmesi gerektiği söylenemez. Ayarı modelinizin açıklamasından seçin; pil süresini sabit dakika kazancı veya belirli bir watt değerine bağlı kesin ömür vaadiyle değerlendirmeyin."
+      ]
+    ],
+    "sources": [
+      [
+        "Apple · Şarj sınırı ve iyileştirilmiş şarj",
+        "https://support.apple.com/en-us/108055"
+      ],
+      [
+        "Apple · Sıcaklık yönetimi",
+        "https://support.apple.com/en-us/118431"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "ses-klonlama-teknolojileri-icin-guvenlik-tartismasi": {
+    "intro": "Ses klonlama, bir kişinin konuşmasına benzeyen sentetik ses üretilmesini sağlar. Bu teknoloji izinli seslendirme çalışmalarında kullanılabildiği gibi, bir yakını veya yöneticiyi taklit eden dolandırıcılık girişimlerinde de kötüye kullanılabilir. Bir sesin tanıdık gelmesi, arayan kişinin kimliğini tek başına doğrulamaz.",
+    "sections": [
+      [
+        "Şüpheli isteği bağımsız yoldan doğrulayın",
+        "FTC, acil para isteyen ve bir yakının sesine benzeyen aramada kişiyi önceden bildiğiniz numaradan geri arayarak durumu kontrol etmeyi öneriyor. Ulaşamıyorsanız başka bir yakından doğrulama isteyin. Arayanın verdiği yeni numarayı doğrulama kanalı olarak kullanmayın. Aile içinde kararlaştırılmış bir soru yardımcı olabilir; ancak tek başına güvenlik garantisi değildir."
+      ],
+      [
+        "Kayıt paylaşımı ve izin",
+        "Başkasının ses kaydını bir hizmete yüklemeden önce kişinin iznini ve hizmetin kayıtları nasıl işlediğini değerlendirin. Özellikle çocuklara ait kayıtların herkese açık paylaşımı konusunda dikkatli olun. Ticari kullanımda izin, lisans ve platform koşulları ayrıca önem taşır. Sentetik sesin belirtilmesi şeffaflık sağlar; gerekli izinlerin alındığı veya her kullanımın hukuka uygun olduğu anlamına gelmez."
+      ]
+    ],
+    "sources": [
+      [
+        "FTC · Ses taklidine dayalı acil durum dolandırıcılığı",
+        "https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "whatsapp-kullanici-adi-rezervasyonunu-baslatti": {
+    "intro": "WhatsApp, 29 Haziran 2026 tarihli duyurusunda kullanıcı adları için rezervasyonu başlattığını açıkladı. Amaç, ilk kez iletişim kurulan kişi veya işletmeye telefon numarası vermeden mesajlaşmayı mümkün kılmak. Rezervasyon ile özelliğin bir ülkede kullanılmaya başlaması ayrı aşamalar olduğundan, uygulamadaki kullanılabilirlik bilgisi önem taşıyor.",
+    "sections": [
+      [
+        "Tam ad ve isteğe bağlı anahtar",
+        "WhatsApp’ın açıklamasına göre kullanıcı adlarının taranabildiği herkese açık bir rehber bulunmuyor. İlk iletişim için tam kullanıcı adının bilinmesi gerekiyor. İsteğe bağlı kullanıcı adı anahtarı da erişimi sınırlandırmak için ek bir bilgi istiyor. Bu önlemler profil fotoğrafı, durum veya mesaj içeriğinde paylaşılan kişisel bilgileri otomatik olarak gizlemiyor."
+      ],
+      [
+        "Rezervasyonu nereden yapmalı?",
+        "Duyuruda en güncel WhatsApp sürümündeki Ayarlar → Hesap → Kullanıcı adı yolu gösteriliyor. Özelliğin ülkelere kademeli sunulduğu belirtiliyor; bu yüzden başka bir telefondaki ekranla kendi hesabınızı birebir karşılaştırmayın. Rezervasyon için uygulamanın kendi ekranını kullanın. Adınızı başkası almasın gerekçesiyle ödeme, doğrulama kodu veya hesap parolası isteyen bağlantılara güvenmeyin."
+      ]
+    ],
+    "sources": [
+      [
+        "blog.whatsapp.com",
+        "https://blog.whatsapp.com/its-time-to-reserve-your-whatsapp-username"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "android-developers-sayfasinda-yeni-gelistirici-duyurulari-yayimlandi": {
+    "intro": "Android Developers haberleri geliştirme ortamı, uygulama dağıtımı ve cihaz güvenliği gibi farklı alanları kapsar. Bir Android Studio yeniliğiyle Play politikasındaki son tarih aynı tür işlem gerektirmez. Duyuruyu okurken etkilenen ürün, sürüm ve uygulanması gereken adımı ayırmak, gereksiz değişiklikleri önler.",
+    "sections": [
+      [
+        "Önizleme ve kararlı sürüm",
+        "Bir özellik önizlemede tanıtıldığında üretim projesinde kullanılmaya hazır olduğu sonucu çıkarılmamalıdır. İlgili SDK, eklenti ve emülatör sürümlerini sürüm notundan kontrol edin. Yeni sürümü mevcut projenin kopyasında veya ayrı dalında deneyin. Derleme, test ve cihaz davranışı doğrulanmadan yalnızca duyuru başlığına dayanarak bütün ekibin ortamını değiştirmeyin."
+      ],
+      [
+        "Dağıtım ve güvenlik duyurularını ayırın",
+        "Kimlik doğrulaması veya mağaza politikasında hesap türü, paket ve yürürlük tarihi önemlidir. Güvenlik yamasında ise hangi cihazın ve yazılımın etkilendiğine bakılır. Takibi resmî haber sayfası ve ürün belgeleri üzerinden yapın; sosyal medya özetini uygulama talimatı saymayın. Ekipte her önemli duyuru için sorumlu kişi ve yapılacak işin kaydı tutulabilir."
+      ]
+    ],
+    "sources": [
+      [
+        "developer.android.com",
+        "https://developer.android.com/news"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "github-desktop-3-6-worktree-ve-copilot-entegrasyonunu-genisletti": {
+    "intro": "GitHub Desktop 3.6, Git worktree desteğini ve Copilot’un commit hazırlama ile birleştirme çatışmalarındaki rolünü genişletiyor. Worktree, aynı deponun farklı dallarını ayrı çalışma dizinlerinde açmaya yarar. Böylece bir özellik üzerinde çalışırken mevcut değişiklikleri sürekli saklamadan başka bir dalda düzeltme yapılabilir.",
+    "sections": [
+      [
+        "Paralel çalışmanın sınırları",
+        "Worktree’ler Git verilerinin bir bölümünü paylaşır; bunları bütünüyle bağımsız iki klon gibi düşünmek doğru değildir. Buna karşılık bağımlılık klasörleri ve derleme çıktıları her dizinde ayrı yer kaplayabilir. Projeyi açmadan önce doğru dizin ve dalda olduğunuzu kontrol edin. Kullanılmayan çalışma dizinlerini kaldırırken kaydedilmemiş değişiklikleri koruyun ve Git’in worktree yönetimini kullanın."
+      ],
+      [
+        "Copilot önerisini inceleyin",
+        "Copilot commit mesajı hazırlayabilir veya çatışan değişiklikleri açıklayıp bir çözüm önerebilir. Bu öneriler değişikliklerin ne yaptığını kontrol etmenin yerine geçmez. Tamamlamadan önce farkları okuyun, testleri çalıştırın ve mesajın gerçek değişikliği anlattığından emin olun. Copilot özelliklerinin erişimi hesap yetkilerine bağlıdır; güncel Desktop sürümü ve plan koşullarını resmî belgede kontrol edin."
+      ]
+    ],
+    "sources": [
+      [
+        "GitHub · Desktop 3.6 sürüm notu",
+        "https://blog.github.com/changelog/2026-06-26-github-desktop-3-6-worktrees-and-deeper-copilot-integration/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "android-gelistirici-dogrulamasi-uygulama-dagitiminda-yeni-donem-baslatiyor": {
+    "intro": "Android geliştirici doğrulaması, uygulamayı dağıtan kişinin kimliği ve paket sahipliğiyle ilgili kontroller içerir. Bu süreç, bir uygulamanın bütün davranışlarının güvenli bulunduğu anlamına gelmez. Geliştirici kimliğinin doğrulanmasıyla uygulama incelemesi ve kullanıcı cihazının güvenlik ayarları farklı konulardır.",
+    "sections": [
+      [
+        "Dağıtım biçimine göre kontrol",
+        "Doğrudan dağıtım, sınırlı kullanım ve mağaza yayını için geçerli koşulları ilgili Android ve Play belgelerinden ayrı okuyun. Hesabın bireysel veya kurumsal olması, gerekli bilgiler ve desteklenen dağıtım seçeneklerini etkileyebilir. Bir ürünün kimlik sürecini başka bir mağazanın hesap açma süreciyle karıştırmayın; güncel belgedeki kapsam ve tarih esas alınmalıdır."
+      ],
+      [
+        "Paket ve hesap erişimini koruyun",
+        "Paket adını, imzalama anahtarını ve yönetici hesabını proje envanterinde tutun. Ekipten ayrılan kişilerin erişimlerini gözden geçirin. Kimlik belgesini veya doğrulama kodunu yalnızca resmî hizmet üzerinden paylaşın. Kullanıcı tarafında ise doğrulanmış bir geliştirici adı görmek, uygulamaya gereksiz izin vermeyi veya kaynağı belirsiz APK dosyasını açmayı haklı çıkarmaz."
+      ]
+    ],
+    "sources": [
+      [
+        "developer.android.com",
+        "https://developer.android.com/news"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "cloudflare-workflows-icin-saga-rollback-destegi-geldi": {
+    "intro": "Bir sipariş akışında stok ayrılması, ödemenin alınması ve kargoya bildirim farklı servislerde gerçekleşebilir. Son adımın başarısız olması, önceki servislerdeki değişiklikleri kendiliğinden geri almaz. Saga yaklaşımı, tamamlanan adımlar için uygun telafi işlemlerini tanımlayarak bu kısmi başarı durumunu yönetir.",
+    "sections": [
+      [
+        "Telafi işlemi ne yapar?",
+        "Örneğin kargo oluşturulamadığında stok rezervasyonu kaldırılabilir; ödeme sağlayıcısının desteklediği işleme göre iptal veya iade süreci başlatılabilir. Bu işlemler önceden tasarlanmalıdır. Her telafi, yapılan işi geçmişte hiç olmamış hâle getirmez; iadenin ayrı kayıt ve tamamlanma süresi olabilir. Cloudflare Workflows gibi uzun süren iş akışlarında her adımın sonucu bu nedenle açık biçimde izlenmelidir."
+      ],
+      [
+        "Tekrarlama ve hata kaydı",
+        "Yeniden denenen bir adımın aynı tahsilatı veya iadeyi iki kez üretmesini önlemek gerekir. İşlem kimliği, durum kaydı ve idempotency desteği burada önem taşır. Telafinin de başarısız olabileceğini hesaba katın; çözülemeyen işlemleri izleme ve gerektiğinde insan müdahalesine yönlendirme yolu bırakın. Kullanılan hizmetin güncel rollback arayüzünü ve sınırlamalarını kendi sürüm belgesinden kontrol edin."
+      ]
+    ],
+    "sources": [
+      [
+        "blog.cloudflare.com",
+        "https://blog.cloudflare.com/rollbacks-for-workflows/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "disney-plus-the-doomies-icin-resmi-fragman-ve-yayin-tarihini-paylasti": {
+    "intro": "The Doomies için yayımlanan tanıtım içeriği, yapımın atmosferi hakkında ilk izlenimi verir. Fragmandaki müzik, seçilen sahneler ve kısa kurgu, bütün bölümün nasıl ilerlediğini göstermez. İzleme kararında yapımın kendi sayfasındaki yaş sınıflandırması ve açıklama, tanıtım videosundan ayrı değerlendirilmelidir.",
+    "sections": [
+      [
+        "Yayın bilgilerini doğrulayın",
+        "Disney Plus’ın bölgenizdeki yapım sayfasında erişim durumunu, sezon ve bölüm bilgisini kontrol edin. Duyurulan tarih ile hesabınızdaki kullanılabilirlik aynı anda görünmeyebilir. Türkçe seslendirme ve altyazı seçenekleri de yapımın dil menüsünden doğrulanmalıdır. Bu yazıdaki eski bir duyuruyu güncel takvim yerine kullanmayın; kesin tarih belirtilmemişse tahmini bir gün eklemeyin."
+      ],
+      [
+        "Aileyle izlerken",
+        "Animasyon biçimi, içeriğin her yaş için uygun olduğunu göstermez. Yaş etiketi, korku unsurları ve bölüm süresini birlikte inceleyin. Çocuk profilindeki otomatik oynatma ve içerik sınırlarını ailenin tercihine göre ayarlayın. Fragmanın uygun görünmesiyle bütün yapımın aynı yoğunlukta olması arasında fark olabilir; ilk bölümü birlikte izlemek bu değerlendirmeye yardımcı olabilir."
+      ]
+    ],
+    "sources": [
+      [
+        "www.disneyplus.com",
+        "https://www.disneyplus.com"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "netflix-haftanin-izlenecek-yapimlarini-yeni-listeyle-paylasti": {
+    "intro": "Netflix Tudum’un 19–25 Haziran 2026 haftası seçkisinde Color Book, The American Experiment, Voicemails for Isabelle ve Avatar: The Last Airbender gibi yapımlar yer alıyor. Bu liste, o haftada öne çıkarılan içeriklerden oluşur; izlenme sayısına göre hazırlanan Top 10 tablosuyla aynı değildir.",
+    "sections": [
+      [
+        "Yapım sayfasında hangi bilgiler var?",
+        "Bir başlığı izleme listesine eklemeden önce film mi dizi mi olduğunu, süresini ve yaş sınıflandırmasını kontrol edin. Dil seçenekleri ve ülkenizdeki erişim durumu da önemlidir. Belgeselle kurmaca bir yapımı yalnızca aynı haftada listelendiği için benzer içerik saymayın; hikâye ve anlatım biçimi tercihinizi etkileyebilir."
+      ],
+      [
+        "Haftalık listeyi güncel erişimden ayırın",
+        "Arşivdeki haftalık yazı, yapımın bugün aynı abonelik koşullarıyla erişilebilir olduğunu garanti etmez. İndirme özelliği veya cihaz sayısı da hesap planına bağlı olabilir. İzlemeye ayırabileceğiniz süreye göre bir başlık seçip diğerlerini listeye eklemek mümkündür; herkes için geçerli bir haftalık film ya da bölüm sayısı yoktur. Son karar için uygulamadaki güncel yapım ekranını kullanın."
+      ]
+    ],
+    "sources": [
+      [
+        "www.netflix.com",
+        "https://www.netflix.com/tudum/articles/what-to-watch-on-netflix-june-19-2026"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "openai-ajanlarin-is-dunyasindaki-etkisini-yeni-arastirmayla-anlatti": {
+    "intro": "Yapay zekâ ajanları, bir hedefi alt görevlere ayırıp farklı araçlarla ilerleyen sistemlerdir. OpenAI’nin iş dünyası değerlendirmesi, yazılım geliştirme ve bilgi işlerinde tekrarlanan adımların bu yolla desteklenmesine odaklanıyor. Dosya derleme, kod taslağı ve belge hazırlama, değerlendirilmesi gereken örnek iş akışlarıdır.",
+    "sections": [
+      [
+        "Hızın yanında ne ölçülmeli?",
+        "Yalnızca ilk taslağın ne kadar çabuk çıktığını ölçmek yeterli değildir. Çalışanın yaptığı düzeltmeler, yanlış sonuçlar, tamamlanmayan adımlar ve toplam maliyet de kayda alınmalıdır. Bir işlem daha hızlı başlayıp daha uzun inceleme gerektirebilir. Küçük bir denemede aynı işi mevcut yöntemle karşılaştırmak, ekibin gerçek kazanımını daha anlaşılır kılar."
+      ],
+      [
+        "Yetki ve insan kontrolü",
+        "Ajanın hangi belgeyi okuyabildiğini, hangi sisteme yazabildiğini ve ne zaman onay isteyeceğini belirleyin. Müşteri taahhüdü, dışarıya gönderilen ileti ve mali sonuç doğuran işlemler ayrıca kontrol edilmelidir. Verinin nasıl işlendiğini hizmet koşullarıyla kurum politikasına göre değerlendirin. Bir araştırmada kullanımın arttığının görülmesi, belirli bir kurum için otomatik başarı veya güvenlik garantisi değildir."
+      ]
+    ],
+    "sources": [
+      [
+        "openai.com",
+        "https://openai.com/index/how-agents-are-transforming-work/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "xbox-konsol-fiyatlarinda-agustos-itibariyla-yeni-donem-basliyor": {
+    "intro": "Xbox Wire’ın konsol fiyatlarına ilişkin duyurusu, farklı depolama seçeneklerini satın alma bütçesiyle birlikte değerlendirmeyi gerektiriyor. Bir konsolun satış fiyatı kadar kurulacak oyunlar için kalan alan ve desteklenen genişletme seçenekleri de önemlidir. Bölgesel fiyat, vergi, kur ve stok koşulları ayrı kontrol edilmelidir.",
+    "sections": [
+      [
+        "Depolama seçeneğinin toplam maliyeti",
+        "Kutudaki kapasitenin tamamı oyunlara ayrılamaz; sistem dosyaları ve güncellemeler de yer kullanır. Kurulu tutmak istediğiniz oyunların gerçek boyutlarını mevcut kütüphanenizden inceleyin. Harici disk veya genişletme kartının hangi oyunları çalıştırabildiği modele bağlıdır. Yalnızca gigabayt fiyatını değil, ürünün konsolla uyumluluğunu da karşılaştırın."
+      ],
+      [
+        "Satın alma zamanını ne belirler?",
+        "Eski fiyatlı stok görmek tek başına yeni konsol almayı gerektirmez. Mevcut cihazın yeterliliği, fiziksel oyun kullanımı ve abonelik tercihi birlikte düşünülmelidir. Mağazada model kodunu, depolamayı, satıcıyı ve garantiyi doğrulayın. Arşivdeki küresel duyurunun bugünkü Türkiye etiketiyle aynı olduğunu varsaymayın; güncel bölgesel mağaza bilgisi ve satın alma koşulları esas alınmalıdır."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/en-us/2026/06/25/xbox-console-price-update/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "android-haziran-drop-guvenlik-ve-kisisellestirme-ozelliklerini-buyuttu": {
+    "intro": "Google’ın 2 Haziran 2026 Android Drop duyurusu, güvenlik ve kişiselleştirme yeniliklerini bir araya getiriyor. Başlıklar arasında Phone by Google’da şüpheli taklit aramalara yönelik uyarılar, Google Photos üzerinden kıyafet planlama ve iPhone kullanıcılarıyla daha kolay fotoğraf paylaşımı bulunuyor.",
+    "sections": [
+      [
+        "Uyarı özelliğinin kapsamı",
+        "Google, fake call detection ile aramanın kişinin cihazından gelip gelmediğini doğrulamaya yönelik bir yaklaşım anlatıyor. Bu uyarıyı bütün dolandırıcılık biçimlerini engelleyen bir garanti olarak okumamak gerekir. Özelliğin uygulama, Android sürümü ve dağıtım koşullarını kendi cihazınız için kontrol edin. Beklenmedik bir isteği yalnızca ekranda tanıdık numara görünmesine dayanarak doğrulanmış saymayın."
+      ],
+      [
+        "Photos ve paylaşım özellikleri",
+        "Kıyafet planlama, fotoğraf arşivindeki içerikleri yeni bir kullanım amacıyla değerlendirdiğinden uygulamanın izinlerini ve veri ayarlarını inceleyin. iPhone ile paylaşımda da desteklenen yöntem ve görünürlük ayarına bakın. Bir Android Drop başlığındaki özelliklerin hepsi aynı telefona aynı gün gelmeyebilir; sistem güncellemesiyle ilgili uygulamanın mağaza sürümü ayrı takip edilmelidir."
+      ]
+    ],
+    "sources": [
+      [
+        "blog.google",
+        "https://blog.google/products-and-platforms/platforms/android/android-drop-june-2026/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "android-studio-quail-1-yapay-zeka-destekli-hata-analizini-guclendirdi": {
+    "intro": "Android Studio Quail 1’in sürüm notlarında App Quality Insights ile yapay zekâ destekli hata analizi öne çıkıyor. Çökme kaydını kaynak koduyla birlikte incelemek, olası nedenleri açıklayan ve düzeltme öneren bir çalışma akışı sağlayabilir. Önerinin yararlı olması, uygulanan değişikliğin doğru olduğunun ayrıca doğrulanması gereğini ortadan kaldırmaz.",
+    "sections": [
+      [
+        "Öneriden düzeltmeye geçiş",
+        "Önce hatanın hangi cihaz, sürüm ve koşulda oluştuğunu belirleyin. Önerilen değişikliği fark görünümünde okuyun; yalnızca ilgili satıra değil bağımlılık ve davranış değişikliklerine de bakın. Mümkünse hatayı yeniden üreten bir örnek oluşturun. Ardından ilgili testleri ve etkilenen kullanıcı akışını çalıştırarak düzeltmenin başka bir soruna yol açmadığını kontrol edin."
+      ],
+      [
+        "Kayıtların ve erişimin korunması",
+        "Çökme raporları uygulama ve kullanıcı hakkında hassas bilgi içerebilir. İlgili projenin erişimlerini ve analiz hizmetinin veri işleme koşullarını kurumunuzun kurallarıyla karşılaştırın. Üretim kaydını ihtiyaç olmayan kişisel bir hesaba taşımayın. Ajan açıklaması incelemeyi destekleyebilir; değişikliği onaylayacak geliştiricinin sorumluluğunu veya sürekli entegrasyon kontrollerini devralmaz."
+      ]
+    ],
+    "sources": [
+      [
+        "developer.android.com",
+        "https://developer.android.com/studio/releases"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "apple-wwdc26da-siri-ai-ve-yeni-apple-intelligence-donemini-tanitti": {
+    "intro": "Apple, WWDC26’da Apple Intelligence ve Siri AI yeniliklerini farklı işletim sistemleri için tanıttı. Şirket; ekrandaki içeriğe ilişkin soruları yanıtlama, kişisel bağlamla uygulamalar arasında arama yapma ve daha fazla sistem işlemini asistana bağlama yaklaşımını anlatıyor.",
+    "sections": [
+      [
+        "Uyumlu cihaz ve dil",
+        "Bir sunumda özellik gösterilmesi, bütün iPhone, iPad veya Mac modellerinde aynı şekilde kullanılacağı anlamına gelmez. Desteklenen donanımı, işletim sistemi sürümünü, dili ve bölgeyi ilgili özellik sayfasından kontrol edin. Apple Watch veya başka bir ürün için açıklanan yeniliği telefonun asistan özelliğiyle aynı dağıtım takvimine koymayın."
+      ],
+      [
+        "Veri ve işlem izinleri",
+        "Cihazda yapılan işlemle bulut hizmetine ihtiyaç duyan işlem farklıdır. Apple’ın gizlilik açıklamasını, uygulama izinlerini ve kişisel bağlamın hangi alanlarda kullanıldığını inceleyin. Kurumsal belgeyle çalışırken iş yerinin veri kuralları da geçerlidir. Asistan bir uygulamada işlem yapabiliyorsa hangi erişimi kullandığını, sonucu nasıl kontrol edeceğinizi ve gerektiğinde işlemi nasıl durduracağınızı öğrenin."
+      ]
+    ],
+    "sources": [
+      [
+        "www.apple.com",
+        "https://www.apple.com/newsroom/2026/06/apple-unveils-next-generation-of-apple-intelligence-siri-ai-and-more/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "apple-yeni-app-store-araclariyla-gelistiricilere-daha-fazla-esneklik-sunuyor": {
+    "intro": "Apple’ın 8 Haziran 2026 App Store duyurusu, uygulamaların tanıtımı ve abonelik sunumu için yeni araçlar içeriyor. Creative Assets, ürün sayfası ve arama sonuçlarında kullanılan görselleri genişletiyor; Asset Library ise ekran görüntüsü ve tanıtım videolarını ortak bir yerde yönetmeye odaklanıyor.",
+    "sections": [
+      [
+        "Tanıtım materyallerini test etmek",
+        "Özel ürün sayfaları ve ürün sayfası optimizasyonu, farklı tanıtım materyallerinin etkisini karşılaştırmayı sağlayabilir. App Store Connect önizlemesinde dil, cihaz yönü ve koyu mod gibi koşulları kontrol edin. Materyalin ayrı incelemeye gönderilebilmesi, uygulama ve içerik kurallarının ortadan kalktığı anlamına gelmez. Kampanyanın sonucunu gösterimle birlikte dönüşüm ve kullanıcı davranışı üzerinden değerlendirin."
+      ],
+      [
+        "Abonelik ve bölgesel koşullar",
+        "Duyuruda grup ve kuruluş abonelikleri, paketler ve abonelikten ayrılma sırasında kullanılan iletişim araçları da yer alıyor. Her seçeneğin takvimi ve kapsamı aynı değildir. Kullanmadan önce App Store Connect’te hesabınıza açık özellikleri, fiyatlandırma ve inceleme belgelerini okuyun. Kullanıcıya deneme süresi, yenileme tutarı ve iptal yolunu anlaşılır biçimde göstermek, yeni aracı açmaktan ayrı bir ürün sorumluluğudur."
+      ]
+    ],
+    "sources": [
+      [
+        "www.apple.com",
+        "https://www.apple.com/newsroom/2026/06/apple-expands-app-store-capabilities-to-help-developers-grow-and-reach-new-users/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "cloudflare-oauth-akisini-tum-gelistiricilere-acti": {
+    "intro": "OAuth, bir uygulamanın kullanıcı adına belirli işlemleri yapması için izin almasını sağlayan bir yetkilendirme yaklaşımıdır. Cloudflare’ın self-managed OAuth duyurusu, entegrasyonların izin akışını ve erişim kapsamını yönetmesiyle ilgilidir. Kullanıcı parolasını paylaşmakla sınırlı bir erişim yetkisi vermek aynı şey değildir.",
+    "sections": [
+      [
+        "Kapsam ve erişimi iptal etme",
+        "Entegrasyonun hangi kaynakları okuyabildiğini ve değiştirebildiğini açıkça belirleyin. Tek bir işlem için bütün hesaba yönetici erişimi istemek gerekmeyebilir. Erişim belirtecinin süresi, yenilenmesi ve iptal yolu ürünün belgelerinde açıklanmalıdır. Bir entegrasyonu uygulamadan kaldırmanın sunucu tarafındaki yetkiyi de kapatıp kapatmadığını ayrıca test edin."
+      ],
+      [
+        "Ajanlar ve istemci uygulamaları",
+        "Bir yapay zekâ ajanının hesapta işlem yapması durumunda izin verilen görevler ve önemli adımlardaki onaylar görünür olmalıdır. Mobil ya da tarayıcı istemcisine gizli anahtar yerleştirerek güvenliği yalnızca OAuth adına bağlamayın. Kullanılan istemci türüne uygun akışı, yönlendirme adreslerini ve belirteç saklama yöntemini güncel Cloudflare belgesine göre uygulayın; bir standart kullanmak hatalı yapılandırmayı kendiliğinden düzeltmez."
+      ]
+    ],
+    "sources": [
+      [
+        "blog.cloudflare.com",
+        "https://blog.cloudflare.com/oauth-for-all/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "acik-kaynak-projeler-teknoloji-dunyasinda-etkisini-artiriyor": {
+    "intro": "Açık kaynak bir paketin koduna erişebilmek, bakım ve kullanım koşullarının kendiliğinden çözüldüğü anlamına gelmez. Projeyi ürüne eklemeden önce lisans dosyası, sürüm geçmişi, sorun bildirimleri ve bağımlılıklar incelenmelidir. GitHub yıldızı projenin görünürlüğü hakkında fikir verir; güvenlik veya uzun vadeli destek belgesi değildir.",
+    "sections": [
+      [
+        "Lisans ve bakım durumunu inceleyin",
+        "MIT, Apache ve GPL gibi lisanslar farklı şartlar içerir. Yükümlülükler kullanım, değişiklik ve dağıtım biçimine göre değerlendirilmelidir; tek bir cümleyle bütün senaryolara hüküm verilemez. LICENSE dosyasını ve ilgili sürümün notlarını okuyun. Son güncelleme tarihiyle birlikte bakım ekibinin sorunlara yanıtını ve projenin destek politikasını kontrol edin."
+      ],
+      [
+        "Bağımlılıkların kaydını tutun",
+        "Kilit dosyası ve mümkünse yazılım bileşen envanteri, üründe hangi sürümlerin bulunduğunu izlemeye yardımcı olur. Kritik bir paket için alternatif, güncelleme ve gerekirse destek planı belirleyin. Katkı yaparken projenin rapor ve değişiklik kurallarını izleyin; yeniden üretilebilir bir hata örneği hazırlayın. Bir paketi ekledikten sonra bakım sorumluluğunu unutmak, başlangıçtaki maliyet avantajını azaltabilir."
+      ]
+    ],
+    "sources": [
+      [
+        "Open Source Initiative · Lisans metinleri",
+        "https://opensource.org/licenses"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "akilli-ev-cihazlari-daha-uyumlu-hale-geliyor": {
+    "intro": "Akıllı evde uyumluluk; ampulün, prizin, hoparlörün ve kontrol uygulamasının birlikte çalışmasını kapsar. Matter ve Thread aynı kavram değildir; ürünün desteklediği bağlantı ve denetleyici ihtiyaçları ayrı incelenmelidir. Bir kutuda standart logosu bulunması, mevcut ev ağındaki bütün özelliklerin kullanılacağı anlamına gelmez.",
+    "sections": [
+      [
+        "Köprü ve ağ gereksinimleri",
+        "Bazı ürünler ek bir köprü veya uygun denetleyici ister. Satın almadan önce bu parçanın kutuya dâhil olup olmadığını ve kullandığınız asistanın destek listesini kontrol edin. Wi-Fi kapsaması, misafir ağı ve ağ ayrımları cihaz keşfini etkileyebilir. Üreticinin kurulum koşullarını izleyin; güvenlik için yaptığınız ağ ayrımını rastgele kaldırmayın."
+      ],
+      [
+        "İnternet kesilince ne olur?",
+        "Aydınlatmanın fiziksel düğmeyle çalışıp çalışmadığını ve otomasyonun yerel mi buluta bağlı mı olduğunu öğrenin. Enerji ölçümü, sahne ve ses komutları her ekosistemde aynı kapsamda olmayabilir. Önce küçük bir cihaz grubuyla deneme yapın. Kamera ve akıllı kilit gibi ürünlerde hesap erişimi, güncelleme desteği ve paylaşım izinlerini aydınlatmadan ayrı bir güvenlik kararı olarak ele alın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "api-kullaniminda-hiz-ve-guvenilirlik-neden-onemli": {
+    "intro": "Bir API’nin ortalama yanıt süresi, üretimde bütün kullanıcıların deneyimini açıklamaz. Yoğun saatlerdeki gecikme, kota ve hata oranı birlikte ölçülmelidir. p95 değeri, isteklerin büyük bölümünün hangi süre içinde tamamlandığını görmeye yardımcı olur; yine de tek başına hizmetin bütün davranışını temsil etmez.",
+    "sections": [
+      [
+        "Hata ve yeniden deneme davranışı",
+        "429 yanıtı kullanım sınırına, 5xx yanıtları sunucu tarafındaki sorunlara işaret edebilir. Yeniden denemeleri sınırsız ve aralıksız yapmak kesintiyi ağırlaştırabilir. Sağlayıcının bekleme ve yeniden deneme yönergelerini izleyin. Ödeme gibi işlemlerde aynı isteğin iki kez sonuç üretmemesi için desteklenen idempotency yöntemlerini kullanın; webhook imzasının nasıl doğrulandığını da kontrol edin."
+      ],
+      [
+        "Maliyet ve erişim güvenliği",
+        "Test yükünü gerçek tepe kullanımınıza yaklaştırın. Fiyatı yalnızca istek başına tutarla değil veri aktarımı, ek araçlar ve kota aşımıyla birlikte hesaplayın. Hizmet durumu geçmişiyle sözleşmedeki destek ve telafi koşullarını inceleyin. Gizli API anahtarlarını herkese dağıtılan mobil veya web istemcisine koymayın; erişimleri gerektiği kadar sınırlayın ve kullanım kayıtlarını takip edin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "bagimsiz-oyunlar-yaratici-fikirleriyle-one-cikiyor": {
+    "intro": "Bağımsız oyunlar kısa anlatı deneyimlerinden uzun simülasyonlara kadar farklı yapılar sunar. Bir mağaza seçkisinde yer almak, oyunun herkes için uygun olduğunu göstermez. Seçimde tür, oynama süresi ve oyunun tamamlanma durumu, tanıtım görselinden daha açıklayıcı olabilir.",
+    "sections": [
+      [
+        "Demo ve erken erişim",
+        "Demo, kontrol hissini ve oyunun ilk bölümünü denemeye imkân verir; son bölümlerin çeşitliliğini bütünüyle göstermez. Erken erişimde ise mevcut içerikle geleceğe dönük planları ayırın. Geliştiricinin güncelleme geçmişini, açıkladığı kapsamı ve geri bildirimlere yanıtını inceleyin. Gelecekte ekleneceği söylenen bir özellik için bugünkü sürümü tamamlanmış ürün gibi değerlendirmeyin."
+      ],
+      [
+        "Bütçe ve zaman planı",
+        "Kısa seanslı bulmaca, uzun hikâye ve sürekli ilerleme isteyen hayatta kalma oyunu aynı zaman ihtiyacına sahip değildir. Mağazadaki sistem gereksinimleri, dil ve erişilebilirlik seçeneklerini kontrol edin. Beğendiğiniz bir demoyu istek listesine almak, hemen satın almak zorunda olmadan takip etmeyi sağlar. Tarayıcıdaki küçük oyunlar da kısa seans tercihlerinizi anlamak için farklı bir deneyim sunabilir."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "belgesel-onerileri-teknoloji-ve-doga-meraklilarini-hedefliyor": {
+    "intro": "Teknoloji ve doğa belgesellerini değerlendirirken yalnızca görüntü kalitesine bakmak yeterli değildir. Yapımın hangi soruya yanıt aradığı, bilgi kaynaklarını nasıl sunduğu ve anlatıcının yaklaşımı da önemlidir. Bölüm süresi ve bölümlerin tek başına izlenebilmesi, ayırabileceğiniz zamanla birlikte düşünülmelidir.",
+    "sections": [
+      [
+        "Anlatı ve kaynak kullanımı",
+        "Bir teknoloji belgeselinde şirket erişimi veya ürün tanıtımı bulunabilir; bu, anlatılan her iddianın bağımsız biçimde doğrulandığı anlamına gelmez. Doğa yapımında da etkileyici görüntülerle açıklanan bilimsel bağlamı ayrı değerlendirin. İddialar, uzman isimleri ve üretim tarihi belirtiliyor mu bakın. Belgeselin görüşüyle kanıtlanmış bilgi arasında ayrım kurabilmek, izleme deneyimini daha anlamlı kılar."
+      ],
+      [
+        "İzleme koşulları",
+        "Platformdaki yaş sınıflandırması, altyazı ve ses seçeneklerini kontrol edin. Doğa belgeselleri avlanma veya yaralanma görüntüsü içerebildiği için çocuklara uygunluğu yalnızca tür adına bakarak belirlemeyin. İzlenmesi gereken evrensel bir bölüm sayısı ya da süre yoktur. Konuyu tamamlayan tek bir bölümle başlamak, uzun bir seriye başlamadan anlatım biçimini tanımanızı sağlayabilir."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "bilgisayar-bakimi-performansi-nasil-etkiler": {
+    "intro": "Bilgisayarda toz birikmesi ve kapanan hava girişleri, soğutmayı ve çalışma sesini etkileyebilir. Ancak her yavaşlama temizlikle çözülmez; yazılım yükü, depolama ve bellek kullanımı da araştırılmalıdır. Bakımı planlamadan önce sıcaklık, fan sesi ve sorunun hangi işte oluştuğu gözlemlenmelidir.",
+    "sections": [
+      [
+        "Temizlik ve kullanım yüzeyi",
+        "Dizüstünü hava girişlerini kapatmayan, üreticinin önerdiği bir yüzeyde kullanın. Masaüstünde filtre ve fanların durumunu kontrol edin. Temizlikte cihazı kapatma, güç bağlantısı ve kullanılacak yöntem için ürünün yönergesini izleyin. Fanı veya elektronik parçaları uygunsuz araçlarla zorlamayın. Sökme işlemi bilgi gerektiriyorsa veya garanti koşulları belirsizse yetkili destekten yardım alın."
+      ],
+      [
+        "Parça değişimine karar verirken",
+        "Termal macun için her cihazda geçerli sabit bir yenileme süresi bulunmaz; sıcaklık davranışı ve servis önerisi önemlidir. İşlem öncesinde önemli dosyaların yedeğini alın. Bakım sonrasında aynı görevi benzer koşullarda tekrar deneyin. Ölçüm olmadan kesin bir FPS artışı vaat etmek veya yalnızca sıcaklık hissine dayanarak yeni parça almak doğru bir değerlendirme sağlamaz."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "bilim-kurgu-filmi-ilk-fragmaniyla-dikkat-cekti": {
+    "intro": "Bilim kurgu fragmanı, filmin dünyası, görsel dili ve atmosferi hakkında ipucu verir. Kısa tanıtım kurgusu bütün hikâyenin temposunu göstermez. Seçilen müzik, konuşmalar ve efektler, filmin öne çıkarılmak istenen yönünü anlatır; gösterilmeyen sahneler hakkında kesin sonuç vermez.",
+    "sections": [
+      [
+        "İlk görüntü ile son sürüm",
+        "Erken tanıtımdaki renk, ses veya görsel efektler tamamlanmış filmde değişebilir. İlk bakış, tam fragman ve kesintisiz sahne farklı miktarda bilgi sunar. Videoyu izlerken tonun macera, gerilim veya başka bir anlatıya mı dayandığını; bunun görüntüden mi yoksa tanıtım müziğinden mi çıkarıldığını ayırın. Yönetmenin önceki işi yararlı bir bağlam sunabilir, fakat aynı sonucu garanti etmez."
+      ],
+      [
+        "Tarih ve yaş bilgisi",
+        "Duyuruda yalnızca yıl veya mevsim varsa bunu kesin bir gösterim günü gibi yazmayın. Dağıtımcı ve bölgesel gösterim takvimini kontrol edin. Çocuklarla izlenecek bir yapımda filmin kendi yaş sınıflandırmasına bakın; kısa fragmanın sunulduğu ortam aynı koşulları taşımayabilir. Bilet veya ön satış kararını güncel resmî gösterim bilgisiyle birlikte değerlendirin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "bulut-depolama-servisleri-kapasite-paketlerini-guncelliyor": {
+    "intro": "Bulut depolamada fotoğraf arşivi, bilgisayar dosyaları ve ortak klasörler farklı gereksinimler oluşturur. Yalnızca toplam gigabayt miktarına bakmak, paketin uygunluğunu göstermez. Otomatik yüklenen cihazlar, sürüm geçmişi ve dosyayı geri indirme imkânı da incelenmelidir.",
+    "sections": [
+      [
+        "Kapasiteyi ne dolduruyor?",
+        "Önce hangi klasörlerin ve telefonların otomatik yüklendiğini belirleyin. Ekran görüntüleri veya tekrar indirilebilen dosyalarla tek kopyası bulunan belgeleri ayırın. Hesaptan silinen bir dosyanın eşlenen diğer cihazlardan da kalkıp kalkmadığını öğrenin. Paket yükseltmeden önce kullanım dağılımını görmek faydalıdır; buna karşılık temizlik, önemli dosyaların bağımsız yedeğinin yerini almaz."
+      ],
+      [
+        "Paylaşım ve hizmetten ayrılma",
+        "Aile veya ekip planında kimin okuyabildiğini, değiştirebildiğini ve silebildiğini kontrol edin. Paylaşılan bağlantıya süre veya erişim sınırı koyulabiliyor mu bakın. Örnek bir klasörü başka bir diske indirerek dışa aktarım yolunu deneyin. Hesap güvenliği, kurtarma seçenekleri ve hizmeti iptal edince verilere ne olacağı, kapasite indirimi kadar önemli karar başlıklarıdır."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "bulut-tabanli-calisma-araclari-ekiplerin-is-akisini-degistiriyor": {
+    "intro": "Bulut ofis araçları aynı dosyanın birden fazla kişi tarafından düzenlenmesini ve değişikliklerin paylaşılmasını kolaylaştırır. Bunun işe yaraması için asıl dosyanın nerede bulunduğu, sürüm geçmişi ve erişim yetkileri açık olmalıdır. Dosyayı buluta taşımak, adlandırma ve sorumluluk sorunlarını kendiliğinden çözmez.",
+    "sections": [
+      [
+        "Küçük bir projeyle başlayın",
+        "Önce tek proje ve sınırlı kullanıcı grubunda paylaşım, düzenleme ve geri yükleme akışını deneyin. Dışarıya açılan bağlantıların kimler tarafından kullanılabildiğini kontrol edin. Dosyanın çevrimdışı kopyası gerekiyorsa yalnızca indirme düğmesine değil, bağlantı kapalıyken gerçekten açılmasına da bakın. Silinen dosyanın veya eski sürümün hangi koşullarda geri alınabildiğini öğrenin."
+      ],
+      [
+        "Kurumsal dosyalarda yönetim",
+        "Müşteri belgelerinde kişisel hesaplarla kurumsal hesapların sorumluluklarını karıştırmayın. Çalışan ayrıldığında erişimi kapatma, dosya sahipliğini devretme ve kayıp cihazı yönetme yollarını belirleyin. Misafir bağlantıları için uygun süre ve izin seçin. Hizmetin maliyetini kullanıcı sayısı, depolama, destek ve yönetim ihtiyaçlarıyla birlikte değerlendirin; aynı dosyada yazabilmek tek başına geçişin tamamlandığını göstermez."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "dijital-servislerde-yeni-abonelik-paketleri-gundemde": {
+    "intro": "Dijital servislerde aylık, yıllık ve aile paketleri farklı kullanım biçimlerine hitap eder. Yeni bir paket seçmeden önce mevcut aboneliklerde neye ödeme yapıldığını görmek gerekir. Aynı hizmetin farklı mağaza veya hesaplardan iki kez ücretlendirilmesi de bu incelemede ortaya çıkabilir.",
+    "sections": [
+      [
+        "Ödemelerle kullanımı karşılaştırın",
+        "Banka ekstresi ve uygulama mağazasındaki abonelik listesini kontrol edin. Her hizmetin yenileme tarihini, mevcut fiyatını ve kullandığınız özelliği not alın. Kullanımı tek bir evrensel saat sınırıyla değerlendirmeyin; seyrek kullanılan ama gerekli bir yedekleme hizmetiyle eğlence aboneliği aynı ölçüte sahip değildir. Deneme bitişinden önce hatırlatma koymak beklenmedik yenilemeyi fark etmeye yardımcı olur."
+      ],
+      [
+        "Plan değiştirmeden önce",
+        "İptalin ne zaman geçerli olacağını ve verilerin erişilebilir kalıp kalmayacağını okuyun. Yıllık ücretin aylık karşılığı düşük görünse bile toplam taahhüt ve iade koşulları farklı olabilir. Aile planında hesap ve paylaşım kurallarını hizmetin resmî açıklamasından doğrulayın. Kararı yalnızca kampanya başlığına göre değil ihtiyaç, toplam ödeme ve hizmetten ayrılma koşullarına göre verin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "donanim-pazarinda-fiyat-ve-performans-dengesi-degisiyor": {
+    "intro": "Bilgisayar donanımında fiyat ve performans dengesi, yapılacak işe göre değişir. Yalnızca yeni ürün etiketine veya tek bir oyun sonucuna bakmak yeterli değildir. Monitör çözünürlüğü, hedef kare hızı, kullanılan uygulamalar ve mevcut sistemin parçaları birlikte düşünülmelidir.",
+    "sections": [
+      [
+        "Parçaları bir sistem olarak değerlendirin",
+        "Ekran kartının güç gereksinimi kadar güç kaynağının bağlantıları ve ürün kalitesi de önemlidir. Kasa boyu, hava akışı ve soğutucu uyumu kontrol edilmelidir. Bellek ihtiyacı ise işletim sistemi ve eşzamanlı işlere bağlıdır; bütün kullanıcılar için tek kapasiteyi zorunlu göstermek doğru değildir. İnceleme sonuçlarını benzer çözünürlük ve ayarlardaki testlerle karşılaştırın."
+      ],
+      [
+        "Garanti ve ikinci el",
+        "İkinci el üründe model kodunu, fatura ve garanti durumunu, fiziksel koşulları ve mümkünse çalışma testini inceleyin. Her ikinci el kartın aynı geçmişe sahip olduğunu varsaymayın. Yeni üründe de satıcı ve servis desteğini kontrol edin. Toplam bütçeye gerekebilecek güç kaynağı, kasa veya bağlantı değişikliklerini ekleyin; tek parçanın ucuz görünmesi bütün yükseltmenin ekonomik olduğunu göstermeyebilir."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "e-spor-turnuvalarinda-final-haftasi-heyecani-basladi": {
+    "intro": "E-spor turnuvasını takip ederken maç formatı ve eleme düzeni, skorun anlamını belirler. Bo3 ile bo5 farklı galibiyet sayıları gerektirir; çift eleme düzeninde üst ve alt tablo farklı ilerler. Turnuvanın kendi kural sayfası, bir takımın hâlâ şansı olup olmadığını anlamak için temel kaynaktır.",
+    "sections": [
+      [
+        "Takvim ve resmî yayın",
+        "Maç saatinin hangi saat diliminde verildiğini kontrol edin. Resmî lig veya organizatörün yayın bağlantısından ilerleyin; benzer isimli sahte canlı yayınlara dikkat edin. Maç tekrarının yayımlanıp yayımlanmadığı, canlı izleyemeyenler için önemlidir. Yayın sırasında gelen reklam ya da sohbet bağlantısını organizatörün açıklamasıyla aynı güvenilirlikte saymayın."
+      ],
+      [
+        "Yeni izleyici için oyun bağlamı",
+        "Kadroyu bütünüyle ezberlemek yerine takımın erken veya geç oyun yaklaşımı, seçtiği haritalar ve serinin önceki sonuçlarıyla başlamak faydalı olabilir. Haber anlatımı, gerçekleşmiş sonuçla yorum ve tahmini ayırmalıdır. Turnuva izlemek bahis oynamayı gerektirmez. Bu yazı izleme düzeni ve yayın takibine odaklanır; kupon veya kesin sonuç iddiası sunmaz."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "egitimde-yapay-zeka-destekli-calisma-araclari-yayginlasiyor": {
+    "intro": "Yapay zekâ araçları bir kavramı farklı biçimde açıklamak, alıştırma sorusu hazırlamak veya dil pratiği yapmak için kullanılabilir. Ancak öğrencinin yapması gereken çalışmayı tamamen araca devretmek, konuyu anladığını göstermez. Okulun ve öğretmenin hangi kullanımlara izin verdiği önceden öğrenilmelidir.",
+    "sections": [
+      [
+        "Öğrenmeyi destekleyen örnekler",
+        "Bir paragrafın daha sade açıklamasını isteyebilir, çözülen bir sorudaki adımın nedenini sorabilir veya yanıtı sonra gösterilecek bir alıştırma hazırlatabilirsiniz. Üretilen açıklamayı ders kitabı ve öğretmenin anlattığı yöntemle karşılaştırın. Modelin verdiği kaynak adı veya alıntı gerçek olmayabilir; özellikle ödevde kullanılacak bilgiyi asıl yayında aramak gerekir."
+      ],
+      [
+        "Hesap ve veri tercihleri",
+        "Yaşa uygun erişim, hesap ve okul politikalarını ilgili hizmetin kurallarından kontrol edin. Öğrencinin adı, fotoğrafı veya başka kişisel bilgileri çalışma için gerekli değilse paylaşmayın. Öğretmenler, izin verilen yardımın sınırını ve kaynak gösterme beklentisini açıkça belirtebilir. Amaç bitmiş bir cevap almak yerine öğrencinin konuyu açıklayabilmesi ve kendi çözümünü kontrol edebilmesidir."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "ekran-teknolojilerinde-parlaklik-ve-enerji-verimliligi-yarisi": {
+    "intro": "Ekran parlaklığı, görüntünün kullanıldığı ortamla birlikte değerlendirilir. Mağazadaki güçlü ışıkla akşam kullanılan bir oda aynı koşula sahip değildir. Nit değeri, yansıma, HDR içeriği ve panelin parlaklığı ne kadar süre koruyabildiği, tek bir en yüksek değerden daha kapsamlı bilgi sunar.",
+    "sections": [
+      [
+        "Panel ve kullanım senaryosu",
+        "OLED ile Mini-LED farklı görüntü üretim yaklaşımlarıdır; performans model ve uygulamaya göre değişir. Siyah düzeyi, aydınlık sahneler, yansıma ve görüş açısını benzer koşullarda inceleyin. Oyun monitöründe yenileme hızı ve tepki davranışı da önemlidir. Katalogdaki en düşük tepki süresinin hangi ayarda ölçüldüğünü öğrenmeden bunu günlük kullanıma doğrudan taşımayın."
+      ],
+      [
+        "Evde ayar ve enerji kullanımı",
+        "Ekranı kurduktan sonra film, oyun ve masaüstü kullanımına uygun profilleri deneyin. Mağaza gösterim modu evde gereğinden güçlü görünebilir. Otomatik parlaklık ve enerji seçeneklerini konforunuza göre ayarlayın. Panel bakımı ve görüntü koruma özelliklerinde üreticinin açıklamasını izleyin. Tek bir parlaklık seviyesinin herkeste aynı göz konforunu veya elektrik tüketimini sağlayacağını varsaymayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "elektrikli-araclarda-sarj-altyapisi-rekabeti-hizlandi": {
+    "intro": "Elektrikli araçta şarj imkânı yalnızca yakındaki istasyon sayısıyla açıklanamaz. Aracın nerede park ettiği, evde veya işte ne kadar süre kaldığı ve uzun yol güzergâhı da önemlidir. Araçtaki şarj desteğiyle istasyonun ilan ettiği en yüksek güç aynı anda gerçekleşmeyebilir.",
+    "sections": [
+      [
+        "Ev ve iş yeri koşulları",
+        "Bir şarj noktası kurmadan önce binanın elektrik altyapısını, kullanım izinlerini ve uygulamayı yetkin kişilerle değerlendirin. Normal priz, sabit şarj ünitesi ve farklı güç seçenekleri aynı kurulum koşullarına sahip değildir. İş yerindeki erişimin sürekli mi paylaşımlı mı olduğunu ve ücretlendirmeyi öğrenin. Günlük mesafeyle park süresini birlikte düşünmek, ihtiyaç duyulan şarjı daha gerçekçi gösterir."
+      ],
+      [
+        "Uzun yol ve batarya durumu",
+        "Güzergâhta bağlantı tipi, istasyon durumu, alternatif durak ve ödeme yöntemini kontrol edin. Hava, hız, yük ve batarya sıcaklığı menzili etkileyebilir; bütün araçlara sabit bir kayıp yüzdesi uygulamayın. İkinci el araçta batarya ve servis kayıtlarını modelin desteklediği raporlarla inceleyin. Yol planını yalnızca katalog menziline değil kendi kullanımınızda gözlenen tüketime göre güncelleyin."
+      ]
+    ],
+    "sources": [
+      [
+        "ABD Enerji Bakanlığı · Evde araç şarjı",
+        "https://afdc.energy.gov/fuels/electricity-charging-home"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "ev-internetinde-hiz-ve-gecikme-degerleri-daha-fazla-onem-kazaniyor": {
+    "intro": "Ev internetindeki sorun, servis sağlayıcının hattından, modemden veya odalardaki Wi-Fi bağlantısından kaynaklanabilir. Bu katmanları ayırmadan daha yüksek hızlı pakete geçmek sorunu çözmeyebilir. İndirme ve yükleme hızına ek olarak gecikme, bağlantının kararlılığı ve eşzamanlı kullanım da değerlendirilmelidir.",
+    "sections": [
+      [
+        "Kablolu ve kablosuz ölçümü karşılaştırın",
+        "Uygun bir cihazı Ethernet ile bağlayıp aynı hizmeti benzer saatlerde deneyin. Ardından Wi-Fi sonucuyla karşılaştırın. Kablolu bağlantı iyi, kablosuz bağlantı zayıfsa konum, duvarlar, frekans bandı ve kanal yoğunluğu araştırılabilir. Sonuçların hepsi kötü ise hat ve modem tarafında destek gerekebilir. Tek bir ölçümün bütün günün performansını temsil etmediğini unutmayın."
+      ],
+      [
+        "Oyun, görüşme ve yedekleme",
+        "Oyun ve görüntülü görüşmede gecikme ile dalgalanma, büyük dosya yedeklemede ise yükleme hızı belirleyici olabilir. Ağın aynı anda yaptığı işleri not edin. Mesh sistemin yerleşimi ve düğümler arası bağlantı da sonucu etkiler; yalnızca cihaz sayısını artırmak garanti değildir. Modemin yönetici parolasını ve güncelleme durumunu kontrol edin; ihtiyaçlarınıza uygun misafir ve cihaz ayrımı seçeneklerini inceleyin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "gorsel-uretme-araclari-tasarim-surecini-degistiriyor": {
+    "intro": "Yapay zekâ görsel araçları, bir tasarım fikrini farklı kompozisyonlarda denemeyi ve fikir panosu hazırlamayı kolaylaştırabilir. Üretilen görüntü, yayınlanacak son dosyayla aynı aşama değildir. Tipografi, yüz tutarlılığı, gerçek ürün ayrıntıları ve baskı gereksinimleri ayrıca kontrol edilmelidir.",
+    "sections": [
+      [
+        "Taslağı iş akışına yerleştirin",
+        "Önce görselin amacı, hedef boyutu ve kullanılacağı alanı belirleyin. Birkaç taslağı karşılaştırarak yön seçin; ardından yazıları, ürün fotoğraflarını ve marka öğelerini uygun tasarım araçlarında düzenleyin. Kare ve yatay kapak için yalnızca otomatik kırpmaya güvenmeyin; önemli öğelerin farklı ölçülerde görünür kaldığını kontrol edin. Tekrar üretmenin maliyetini mevcut fotoğraf veya çizim seçenekleriyle de karşılaştırın."
+      ],
+      [
+        "Kullanım hakları ve onay",
+        "Görsel hizmetinin koşullarını, kullanılan kaynak malzemeleri ve yayın amacını inceleyin. Başkasının yüzü, logosu veya korunan karakteriyle ilgili kullanımlar ayrıca değerlendirme gerektirebilir; yapay zekâ çıktısı olmak otomatik izin sağlamaz. Son dosyayı kimin onaylayacağını belirleyin. Gerçek olay anlatan temsili bir görseli haber fotoğrafı gibi sunmayın; gerektiğinde üretim biçimini okura açıkça belirtin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "haftanin-kisa-teknoloji-ozeti-yayinda": {
+    "intro": "Yapay zekâ araçları, mobil cihazlar, oyun hizmetleri ve dijital abonelikler farklı ürünler olsa da kullanıcı açısından ortak sorular doğurur: hangi iş kolaylaşıyor, veri nerede işleniyor ve toplam maliyet ne oluyor? Bu yazı bu alanları genel kullanım başlıklarıyla birlikte ele alır; belirli bir haftanın doğrulanmış haber listesi değildir.",
+    "sections": [
+      [
+        "Yapay zekâ ve mobil cihazlar",
+        "Metin, görsel ve sunum üretiminde sonucu kontrol etmek, aracı kullanmanın bir parçasıdır. Kaynak ve kişisel veri ayarları önem taşır. Telefon seçiminde de yalnızca işlemci veya kamera sayısı değil, güncelleme desteği, batarya kullanımı ve servis seçenekleri incelenmelidir. Bir özellik belirli bir modelde iyi çalışsa bile aynı sonucu bütün cihazlarda vermeyebilir."
+      ],
+      [
+        "Oyunlar ve dijital servisler",
+        "İndirimli oyunlarda mağaza, erişim süresi ve oynanacak cihaz kontrol edilmelidir. Abonelikte sunulan katalogla kalıcı sahiplik farklıdır. Bulut depolama ve verimlilik hizmetlerinde kapasite, hesap sayısı ve dışa aktarım yolu fiyatla birlikte değerlendirilir. Düzenli kullanılanlarla yalnızca açık kalan paketleri ayırmak, toplam ödemeyi anlamayı kolaylaştırır. Güncel duyuru, fiyat ve kampanya için ilgili resmî hizmet sayfasına bakılmalıdır."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "ios-ve-android-arasindaki-farklar-kullanici-deneyiminde-belirginlesiyor": {
+    "intro": "iOS ve Android arasında seçim yaparken uygulama alışkanlıkları, diğer cihazlar ve bütçe birlikte değerlendirilmelidir. Bir platformun her kullanıcı için daha akıcı veya daha uzun ömürlü olduğunu söylemek yeterli bir karşılaştırma değildir. Güncelleme desteği de model ve üreticinin açıkladığı koşullara göre incelenmelidir.",
+    "sections": [
+      [
+        "Dosya, yedek ve cihazlar arası kullanım",
+        "Fotoğraf ve belgelerin nasıl yedeklendiğini, başka bilgisayara nasıl aktarıldığını ve uygulama verisinin yeni telefona taşınıp taşınamadığını kontrol edin. Android’de USB ve dosya yönetimi seçenekleriyle iOS’un uygulama ve paylaşım akışları farklı olabilir. Mac, iPad veya Windows bilgisayarla birlikte kullanırken gerçekten yaptığınız işlemleri örnek alarak deneme yapın."
+      ],
+      [
+        "Aile ayarları ve servis",
+        "Family Link ve Ekran Süresi gibi aile araçlarının kullandığınız cihaz ve hesapta nasıl çalıştığını inceleyin. Uygulama yükleme, ödeme ve hesap kurtarma tercihlerini de karşılaştırın. Bankacılık veya iş uygulamalarının desteklediği sürüm önemlidir. Yerel servis, parça, onarım ve ikinci el koşullarını ürün bazında değerlendirin; platform adı tek başına satış sonrası deneyimi açıklamaz."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "kablosuz-kulakliklarda-gurultu-engelleme-ozellikleri-gelisiyor": {
+    "intro": "Aktif gürültü engelleme, farklı seslerde ve kullanım ortamlarında aynı sonucu vermez. Sürekli motor uğultusu, yakın konuşma ve rüzgâr ayrı sorunlardır. Kulaklığın tasarımı, kulağa oturması ve yazılım ayarları, ANC etiketinin yanında değerlendirilmelidir.",
+    "sections": [
+      [
+        "Konfor ve ses geçirgenliği",
+        "Kulak içi modelde uygun uç boyutunu, kulak üstünde yastık ve kafa bandı baskısını deneyin. Kısa denemede rahat görünen ürün uzun oturumda farklı hissettirebilir. Şeffaf modun çevre sesini nasıl ilettiğine ve kendi konuşmanızın anlaşılır olup olmadığına bakın. Trafik gibi çevreyi duymanız gereken yerlerde izolasyonun kullanım koşullarını özellikle değerlendirin."
+      ],
+      [
+        "Mikrofon ve cihaz geçişi",
+        "Görüşme için mikrofonu sessiz ortamın yanında kullanacağınız gürültülü yerde de değerlendirin. İş bilgisayarı ve telefon arasında geçiş gerekiyorsa çoklu bağlantının gerçekten nasıl çalıştığını kontrol edin. Pil süresini ANC açıkken ve kullandığınız ses ayarlarıyla karşılaştırın. Uygulama hesabı, izinler ve yedek uç veya yastık bulunabilirliği de uzun süreli kullanımın parçasıdır."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "kamera-odakli-akilli-telefonlar-sosyal-medya-kullanicilarini-hedefliyor": {
+    "intro": "Sosyal medya için telefon kamerası seçerken megapiksel değeri bütün sonucu göstermez. Ön kamera, düşük ışık, sabitleme, mikrofon ve uygulamanın videoyu nasıl işlediği de önemlidir. Karşılaştırmayı yalnızca tanıtım fotoğrafıyla değil paylaşmayı düşündüğünüz koşullarla yapmak gerekir.",
+    "sections": [
+      [
+        "Fotoğraf ve yakınlaştırma",
+        "İç mekânda yüz ayrıntısına, hareket eden kişiye ve parlak alanlarla gölgelerin birlikte görünmesine bakın. Optik ve dijital yakınlaştırma farklı yöntemlerdir; son görüntünün kalitesini modelin gerçek örneğinde değerlendirin. Telefonun renk profiliyle sosyal medya uygulamasındaki filtre üst üste gelebilir. Mümkünse aynı sahnenin galeri ve paylaşım sonrası hâlini karşılaştırın."
+      ],
+      [
+        "Video, depolama ve ses",
+        "Daha yüksek çözünürlük ve kare hızı dosyayı büyütebilir, işlem yükünü artırabilir. Her içerikte en yüksek ayarı kullanmak zorunlu değildir. Çekim süresi, düzenleme ihtiyacı ve yükleme koşuluna uygun ayarı seçin. Depolamayı yalnızca kamera dosyasıyla değil uygulama ve mesaj arşiviyle birlikte hesaplayın. Konuşma ağırlıklı içerikte mikrofon ve rüzgâr davranışı görüntü kadar önem taşıyabilir."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "katlanabilir-telefonlarda-2026-rekabeti-hizlandi": {
+    "intro": "Katlanabilir telefonlar büyük iç ekranı daha taşınabilir bir gövdede sunmayı amaçlar. Buna karşılık kalınlık, ağırlık, menteşe ve farklı ekran ölçülerine uyarlanan uygulamalar günlük deneyimi etkiler. Klasik telefonla farkı yalnızca ekranın açık büyüklüğüne göre değerlendirmek yeterli değildir.",
+    "sections": [
+      [
+        "Uygulamayı iki durumda deneyin",
+        "Kullandığınız mesajlaşma, video, not ve PDF uygulamalarını dış ve iç ekranda inceleyin. Geçişte metnin, klavyenin ve bölünmüş ekran düzeninin nasıl değiştiğine bakın. Tek elle kullanım ve cepte taşıma da denemenin parçasıdır. Bir uygulamanın büyük ekranda açılması, bütün düğmelerinin o düzen için iyi tasarlandığını göstermeyebilir."
+      ],
+      [
+        "Bakım ve onarım koşulları",
+        "İç ekran koruyucusunun bakımını ve değişimini üreticinin yönergesine göre yapın. Menteşe, toz ve sıvı dayanımı modelden modele farklı olabilir. Ekran ve menteşe onarım bedelini, garanti kapsamını ve varsa sigortanın istisnalarını öğrenin. Fiyat farkının sizin not alma veya belge okuma alışkanlığınızda karşılık bulup bulmadığını gerçek kullanım üzerinden değerlendirin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "kucuk-isletmeler-yapay-zeka-ile-otomasyon-firsatlarini-arastiriyor": {
+    "intro": "Küçük işletmelerde otomasyona aday işler arasında sık sorulan fiyat soruları, randevu talepleri ve kargo durumunu öğrenme bulunur. Yapay zekâ her süreci otomatikleştirmek zorunda değildir; bazen düzenli bir form veya hazır yanıt yeterli olabilir. İlk adım, en çok tekrarlanan ve sonucu kolay kontrol edilen işi belirlemektir.",
+    "sections": [
+      [
+        "Tek süreçle deneme",
+        "Önce onaylı bilgilere dayalı yanıt taslağı hazırlamayı deneyin. Yanlış cevapları, personelin düzeltme süresini ve müşterinin temsilciye geçme ihtiyacını kaydedin. Sonraki aşamada uygun görülürse randevu veya sipariş formu sisteme bağlanabilir. Muhasebe, kişiye özel teklif ve anlaşmazlık gibi sonuçları daha ağır işlerde otomatik gönderim yerine insan onayı gerekebilir."
+      ],
+      [
+        "Maliyet ve müşteri verisi",
+        "Lisans, kullanım, kurulum ve bakım giderlerini birlikte hesaplayın. Müşteri bilgisinin hangi hizmete gittiğini ve nasıl saklandığını değerlendirin; kurumun veri kurallarını ve geçerli yükümlülüklerini dikkate alın. Kişisel hesapla iş hesabının kullanım koşulları aynı olmayabilir. Bir pakette sınırsız yazması, entegrasyon ve kontrol ihtiyacının ortadan kalktığı anlamına gelmez; faydayı gerçek işte ölçün."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "kult-serinin-devam-filmi-icin-hazirliklar-basladi": {
+    "intro": "Bir devam filmi için geliştirme çalışmalarının başlaması, çekimlerin başladığı veya gösterim gününün kesinleştiği anlamına gelmez. Senaryo, finansman, oyuncu anlaşmaları ve dağıtım farklı aşamalardır. Haber okunurken hangi aşamanın resmen doğrulandığı açıkça ayrılmalıdır.",
+    "sections": [
+      [
+        "Kadro ve yapım bilgisi",
+        "Oyuncunun görüşmede olmasıyla sözleşmesinin açıklanması aynı bilgi değildir. Yönetmen veya yaratıcı ekip değişikliği yapımın takvimini ve yaklaşımını etkileyebilir. Sosyal medyadaki hayran görselini resmî afiş, bir sızıntıyı doğrulanmış kadro listesi gibi değerlendirmeyin. Stüdyo, dağıtımcı ve yapımcı açıklamasının tarihine bakın; eski haberin yeniden paylaşılması yeni gelişme sayılmaz."
+      ],
+      [
+        "İzleyici için takip",
+        "Gösterim bilgisi yalnızca yıl veya dönem olarak açıklanmışsa kesin gün uydurmayın. Bölgesel takvim, dublaj ve dağıtım seçenekleri daha sonra netleşebilir. Fragman veya ilk görüntüler filmin tamamını temsil etmez. Ön satış gibi bir işlemde güncel tarih ve iptal koşulları önemlidir. Bir seriye ilgi duymak, doğrulanmamış yapım planına göre ödeme yapmayı gerektirmez."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "laptoplarda-yapay-zeka-islemcileri-daha-fazla-kullanilacak": {
+    "intro": "NPU, belirli yapay zekâ işlerini çalıştırmak için kullanılan işlem birimidir. Bir dizüstünde NPU bulunması, her uygulamanın onu kullanacağı veya bütün yapay zekâ işlemlerinin cihazda kalacağı anlamına gelmez. Desteklenen yazılım, işlem türü ve bellek gereksinimi birlikte değerlendirilmelidir.",
+    "sections": [
+      [
+        "Hangi iş hangi kaynağı kullanıyor?",
+        "Toplantıda arka plan efekti veya desteklenen altyazı işleviyle büyük bir yerel dil modelini çalıştırmak farklı yüklerdir. İkinci işte sistem belleği, GPU ve depolama gereksinimi öne çıkabilir. Uygulamanın önerdiği donanımı ve gerçekten kullandığı hızlandırıcıyı kontrol edin. Tek bir TOPS sayısını farklı işlerde ölçülmüş performans sonucu gibi karşılaştırmayın."
+      ],
+      [
+        "Taşınabilirlik ve gizlilik",
+        "Belleğin yükseltilip yükseltilemediğine ve uzun iş yükünde soğutmanın davranışına bakın. Her kullanıcı için tek RAM kapasitesini zorunlu kabul etmeyin; mevcut projelerinizle ihtiyacı ölçün. Yerel işlem seçeneğiyle telemetri veya bulut özellikleri ayrı ayarlardır. Gizlilik kararını yalnızca AI PC etiketinden çıkarmak yerine uygulamanın veri akışını ve kapatılabilen seçeneklerini inceleyin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "mini-pc-modelleri-ev-ve-ofis-kullanimi-icin-yayginlasiyor": {
+    "intro": "Mini PC, masa alanını azaltmak isteyen ofis ve ev kullanıcıları için bir seçenek olabilir. Ancak küçük kasa, bütün donanım ihtiyaçlarına aynı cevabı vermez. İşlemci sınıfı, güç sınırı, soğutma ve bağlantılar model bazında incelenmelidir; ofis işiyle ağır video kurgu veya oyun aynı yükü oluşturmaz.",
+    "sections": [
+      [
+        "Yükseltme ve ekran çıkışları",
+        "RAM’in lehimli mi yuvalı mı olduğunu, desteklenen kapasiteyi ve depolama yuvası sayısını ürün belgesinden kontrol edin. Ekran çıkışında yalnızca HDMI veya DisplayPort adı yeterli değildir; desteklenen çözünürlük ve yenileme hızı önemlidir. Kullandığınız monitörleri ve çevre birimlerini aynı anda bağlayıp bağlayamadığınızı da inceleyin."
+      ],
+      [
+        "Ses, enerji ve lisans",
+        "Medya izlerken fan sesi, sürekli açık kullanımda boşta güç tüketimi önemli olabilir. Benzer koşullardaki ölçümlere bakın; bütün mini bilgisayarların sessiz olduğunu varsaymayın. VESA montajı varsa kablo ve hava girişini kapatmadığından emin olun. İşletim sistemi lisansı, güvenlik özellikleri, garanti ve servis desteğini satıcı açıklamasıyla üretici bilgisini karşılaştırarak doğrulayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "mobil-uygulama-gelistirmede-performans-odakli-yeni-yaklasimlar": {
+    "intro": "Mobil uygulama performansı açılış, kaydırma ve ağla çalışma gibi farklı anlarda ölçülmelidir. Soğuk açılış, kare süresi ve bellek tüketimi aynı sorunu anlatmaz. Kullanıcının gördüğü takılmanın hangi işlemde ortaya çıktığını belirlemek, yalnızca yeni bir geliştirme aracına geçmekten daha açıklayıcıdır.",
+    "sections": [
+      [
+        "İlk ekranın yükünü azaltma",
+        "Başlangıçta gerekli olmayan SDK ve işleri uygun aşamaya ertelemek açılış yükünü azaltabilir. Ancak reklam, analitik veya bildirim bileşenini değiştirirken uygulamanın davranışını da test edin. Görselleri ekranda gereken boyuta göre hazırlayın; WebP veya AVIF gibi biçimlerin cihaz desteğini kontrol edin. Sadece dosya uzantısını değiştirmek doğru bir optimizasyon değildir."
+      ],
+      [
+        "Gerçek cihazda karşılaştırma",
+        "Emülatöre ek olarak hedef kullanıcıların donanımına yakın cihazlarda ölçüm yapın. Aynı görev, benzer ağ ve benzer veriyle önceki sürümü karşılaştırın. Isınma ve pil tüketimini tek kısa denemeden kesinleştirmeyin. Her uygulama için evrensel bir açılış süresi koymak yerine ürünün kullanımına uygun performans bütçesi belirleyin; değişikliklerin hataları ve işlevleri etkilemediğini doğrulayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "mobil-uygulamalarda-yapay-zeka-destekli-yeni-donem-basladi": {
+    "intro": "Telefondaki yapay zekâ; fotoğraf düzenleme, metin özetleme, çeviri veya sesli asistan gibi farklı işlevlerde kullanılabilir. Bir özelliğin cihaz içinde çalışması, uygulamanın bütün işlemlerinin çevrimdışı olduğu anlamına gelmez. Her işlevin veri akışı, internet ihtiyacı ve kullanım koşulu ayrı incelenmelidir.",
+    "sections": [
+      [
+        "Veri nerede işleniyor?",
+        "Uygulamanın açıklamasından hangi işlemin yerel, hangisinin bulut destekli olduğunu öğrenin. Çeviri için çevrimdışı dil paketi gerekiyorsa önceden indirin ve bağlantısız kullanımını deneyin. Fotoğraf yükleme, sohbet geçmişi ve analitik ayarları birbirinden farklı olabilir. İş belgesi veya kişisel albümle çalışmadan önce paylaşım kapsamını kontrol edin; gereksiz veriyi yüklemeyin."
+      ],
+      [
+        "Pil ve sonuç kontrolü",
+        "Arka planda albüm tarama veya büyük model çalıştırma cihaz kaynaklarını kullanabilir. Etkiyi kendi telefonunuzun pil ve kullanım ekranından gözlemleyin; her model için aynı dakika kaybını varsaymayın. Üretilen metni ve düzenlenen görüntüyü kaydetmeden veya paylaşmadan önce kontrol edin. Çocuk hesabı ve iş telefonunda erişim tercihini ilgili hizmetin ve kurumun kurallarına göre belirleyin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "ofis-bilgisayari-alirken-nelere-dikkat-edilmeli": {
+    "intro": "Ofis bilgisayarı seçimi, kullanılan yazılım ve çevre birimleriyle başlamalıdır. E-posta, belge ve toplantı işleriyle CAD veya video kurgu aynı sistem ihtiyacına sahip değildir. Bellek, işlemci, ekran sayısı ve bağlantılar gerçek iş yükü üzerinden değerlendirilmelidir.",
+    "sections": [
+      [
+        "Çalışma ortamı ve güvenlik",
+        "İki monitör kullanılacaksa uygun çıkışların aynı anda desteklendiğini kontrol edin. Fan sesi ve kasa boyutu çalışma alanını etkileyebilir. Disk şifreleme veya merkezi yönetim gerekiyorsa donanımın yanında işletim sistemi sürümü ve lisans koşulunu da inceleyin. Bir güvenlik özelliğinin bütün Windows paketlerinde aynı biçimde sunulduğunu varsaymayın."
+      ],
+      [
+        "Toplu alım ve bakım",
+        "Benzer donanım ve yazılım yapılandırmaları, kurulum ile destek işini kolaylaştırabilir. Buna rağmen tek modele bağlı kalmanın stok ve tedarik riskini de değerlendirin. Garanti süresi, yerinde servis, parça temini ve yedek cihaz ihtiyacını bütçeye ekleyin. Yeni cihazı standart imaj ve temel iş uygulamalarıyla deneyin; yalnızca katalog değerine bakarak bütün ofise dağıtmayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "orta-segment-telefonlarda-fiyat-performans-yarisi-buyuyor": {
+    "intro": "Orta segment telefonlar farklı özellik dengeleri sunar; aynı fiyat düzeyinde ekran, kamera, güncelleme ve servis koşulları değişebilir. Belirli bir yılda bütün modellerin aynı yenileme hızı, depolama veya bağlantıyı standart sunduğunu söylemek doğru değildir. Ürünleri kendi model kodları üzerinden karşılaştırmak gerekir.",
+    "sections": [
+      [
+        "Uzun süreli kullanım",
+        "Üreticinin güvenlik güncellemesi ve işletim sistemi desteğini ilgili model için okuyun. Kullandığınız uygulama, fotoğraf ve video miktarına göre depolamayı hesaplayın. Pil ve şarj için desteklenen adaptörü, kutu içeriğini ve gerçek kullanım ölçümlerini inceleyin. Yalnızca hızlı şarj watt değeri, günlük pil süresini veya cihaz ömrünü açıklamaz."
+      ],
+      [
+        "Mağazada ve serviste",
+        "Ekranda metin kaydırmayı, düşük parlaklıkta kullanımı ve ön kamerayı deneyin. Titreşim, hoparlör veya çerçeve malzemesi gibi ayrıntıların sizin kullanımınıza etkisini değerlendirin. Servis ve garanti koşulları satıcı ve ithalat biçimine göre farklı olabilir. En düşük etiketi seçmeden önce faturayı, modelin bölgesel sürümünü ve bulunduğunuz yerdeki destek seçeneklerini doğrulayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "oyuncu-bilgisayarlarinda-ekran-karti-secimi-yeniden-gundemde": {
+    "intro": "Ekran kartı seçimi, oynanacak oyunlar ve monitörün çözünürlük ile yenileme hızıyla birlikte yapılmalıdır. 1080p hedefiyle 4K hedefi aynı yükü oluşturmaz. Ortalama FPS kadar kare süreleri ve düşük kare hızlarının davranışı da oyun deneyimini etkiler.",
+    "sections": [
+      [
+        "VRAM ve görüntü ayarları",
+        "Bellek ihtiyacı oyun, doku paketi, çözünürlük ve ışın izleme ayarına göre değişir. Bir kapasiteyi bütün oyunlar için yeterli veya yetersiz ilan etmek yerine kullandığınız oyunların benzer ayardaki testlerine bakın. Kare üretimi gibi özelliklerde ekrandaki akıcılıkla giriş gecikmesi aynı ölçüm değildir. Rekabetçi ve tek oyunculu kullanımın öncelikleri de farklı olabilir."
+      ],
+      [
+        "Kasa, güç ve satın alma koşulları",
+        "Kartın uzunluğu, kalınlığı ve güç bağlantılarını kontrol edin. Güç kaynağında yalnızca watt etiketi değil modelin uygunluğu ve üretici önerisi önemlidir. Hava akışı ve fan davranışı uzun kullanımda sonucu değiştirebilir. İkinci elde fatura, garanti ve çalışma koşulunu inceleyin. Toplam yükseltme maliyetine gerekebilecek kasa ve güç değişikliklerini de ekleyin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "robot-supurge-modellerinde-haritalama-teknolojisi-gelisiyor": {
+    "intro": "Robot süpürgenin haritası, zemindeki engelleri her durumda aşabildiğini göstermez. Kapı eşiği, kablo, halı saçağı ve uzun saç günlük kullanımı etkileyebilir. Evin yerleşimini ve cihazın fiziksel sınırlarını birlikte değerlendirmek, yalnızca emiş gücü veya haritalama görseline bakmaktan daha açıklayıcıdır.",
+    "sections": [
+      [
+        "Evdeki koşulları ölçün",
+        "Eşik yüksekliğini, alçak mobilyaları ve hassas bölgeleri not edin. Üreticinin geçiş, zemin ve sensör koşullarını ilgili model için okuyun. LIDAR, kamera ve düşme sensörü aynı görevi yapmaz; birinin bulunması diğer sorunların çözüldüğü anlamına gelmez. Desteklenen yasak alan veya oda profillerini kurduktan sonra ilk çalışmayı gözlemleyin."
+      ],
+      [
+        "Bakım ve veri ayarları",
+        "Fırça, filtre ve varsa torba gibi sarf malzemelerinin fiyatını ve bulunabilirliğini kontrol edin. Toz boşaltma istasyonunun sesiyle cihazın kendi çalışma sesi farklı olabilir. Saç dolanması ve temizlik sıklığı evin kullanımına bağlıdır. Ev haritası veya kamera verisi toplanıyorsa saklama ve paylaşım koşullarını inceleyin; ürünün gizlilik ayarlarını kurulumun bir parçası olarak ele alın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "sirketler-musteri-hizmetlerinde-yapay-zeka-asistanlarini-deniyor": {
+    "intro": "Müşteri hizmetlerinde botlar, sık sorulan soruların yanıtlanması ve kargo durumunun bulunması gibi tekrarlanan işlerde kullanılabilir. Ancak her talep aynı bağlama sahip değildir. İade anlaşmazlığı, fatura itirazı veya kişiye özel karar gerektiğinde insan temsilciye ulaşılabilmesi önemlidir.",
+    "sections": [
+      [
+        "Bilginin kaynağını belirleyin",
+        "Botun onaylı yardım içeriğiyle çalışmasını ve fiyat, stok gibi değişen bilginin güncel sistemden gelmesini sağlayın. Bilmediği durumda cevap uydurmak yerine sınırını belirtmesi gerekir. Yanıtları farklı müşteri örnekleriyle deneyin; yanlış yönlendirme ve temsilciye geçiş durumlarını kaydedin. Başarıyı yalnızca kaç sorunun otomatik yanıtlandığıyla değil çözüm ve tekrar başvuru oranıyla da değerlendirin."
+      ],
+      [
+        "Temsilciye geçiş ve veri",
+        "Kullanıcıyı uzun bir döngüde tutmadan temsilci seçeneğini görünür sunun. Aktarılan görüşme özetini çalışan kontrol edebilmelidir. Kayıt, saklama ve kişisel veri işleme koşullarını açıklayın. Küçük işletmede hazır yanıtlarla başlayan basit bir çözüm de yeterli olabilir; bot yatırımı için herkes adına geçerli sabit bir soru sayısı yoktur. Kararı gerçek talep ve bakım kapasitesine göre verin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "sosyal-medya-uygulamalarinda-guvenlik-ozellikleri-artiyor": {
+    "intro": "Sosyal medya hesabının güvenliği parola, oturumlar, kurtarma yolları ve paylaşım ayarlarının birlikte yönetilmesini gerektirir. Yeni bir güvenlik özelliğinin duyurulması, hesabınızdaki eski erişimleri otomatik kapatmaz. Özellikle tekrar kullanılan parolalar ve açık kalan cihaz oturumları düzenli gözden geçirilmelidir.",
+    "sections": [
+      [
+        "Kimlik doğrulama ve hesap kurtarma",
+        "Her hizmette farklı ve güçlü parola kullanın; uygun bir parola yöneticisinden yararlanabilirsiniz. Hizmet destekliyorsa geçiş anahtarı veya uygun çok aşamalı doğrulama seçeneğini değerlendirin. Bir yöntemi kapatmadan önce yenisini kurun ve yedek kodlarla kurtarma bilgilerinin erişilebilir olduğunu kontrol edin. Eski telefon veya e-posta adresine bağlı kurtarma yolu, ihtiyaç anında hesabı geri almayı zorlaştırabilir."
+      ],
+      [
+        "Görünürlük ve bağlı uygulamalar",
+        "Konum, etiketleme, mesaj alabilme ve profil görünürlüğünü tercihlerinize göre ayarlayın. Bağlı uygulamalar listesinden kullanmadığınız erişimleri kaldırın; tanımadığınız oturumları hizmetin güvenlik ekranından inceleyin. Çocuk ve genç hesaplarında yaşa uygun araçları kontrol edin. Hesabı silmeden veya büyük değişiklik yapmadan önce arşiv ve veri indirme seçeneklerini öğrenin; işlem süreleri hizmete göre değişebilir."
+      ]
+    ],
+    "sources": [
+      [
+        "CISA · Çok aşamalı doğrulama",
+        "https://www.cisa.gov/sites/default/files/2024-09/Secure-Our-World-MFA-Tip-Sheet.pdf"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "ssd-fiyatlarindaki-degisim-bilgisayar-toplamayi-etkiliyor": {
+    "intro": "SSD seçiminde kapasite, bağlantı standardı, dayanıklılık bilgisi ve uzun süreli aktarım davranışı birlikte incelenmelidir. Sistem diskiyle arşiv diski aynı kullanım yüküne sahip olmayabilir. Ürünün ilan ettiği en yüksek sıralı hız, günlük işlerin hepsinde aynı sonucu vereceği anlamına gelmez.",
+    "sections": [
+      [
+        "Dayanıklılık ve bağlantı",
+        "TBW ve garanti koşulları, kullanım sınırlarını anlamaya yardımcı olur; bunları belirli bir günde arıza tahmini gibi okumayın. DRAM veya HMB desteğinin etkisi denetleyici ve iş yüküne bağlıdır. Anakart ya da dizüstünün yuva, fiziksel boy ve PCIe desteğini kontrol edin. Isınma ve hızın uzun aktarımda değişip değişmediğini uygun testlerden inceleyin; yalnızca kısa bir ölçümle karar vermeyin."
+      ],
+      [
+        "Kapasite ve yedek",
+        "İşletim sistemi, uygulamalar ve büyüyen arşiv için ihtiyacınızı mevcut kullanım üzerinden hesaplayın. Her kullanıcıya tek bir terabayt düzeni önermek yerine yükseltme imkânını değerlendirin. Büyük bir diskte bütün dosyaları toplamak bağımsız yedek ihtiyacını ortadan kaldırmaz. Önemli dosyaların ayrı kopyasını ve geri yükleme yolunu tutun; eski diski değiştirmeden aktarımın tamamlandığını kontrol edin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "teknoloji-alisverisinde-garanti-ve-servis-destegi-neden-onemli": {
+    "intro": "Teknoloji ürününde satış fiyatının yanında satış sonrası desteğin kim tarafından sağlandığı önemlidir. Satıcı, ithalatçı, üretici ve yetkili servis farklı sorumluluklara sahip olabilir. Aynı model adı altında sunulan ürünlerin bölgesel sürümü, garanti belgesi veya servis koşulları farklı olabilir.",
+    "sections": [
+      [
+        "Belge ve kapsamı kontrol edin",
+        "Satıcının ticari bilgisiyle faturayı, ürünün seri veya IMEI bilgisini ve garanti belgesini inceleyin. Yetkili servis listesini resmî kaynaktan kontrol edin. Uzatılmış garanti veya sigorta sunuluyorsa kapsamı ve istisnaları ayrı okuyun; ekran hasarı, pil ve aksesuarlar aynı koşullara sahip olmayabilir. Bir satıcının kendi ifadesini bütün yasal hakların tam açıklaması saymayın."
+      ],
+      [
+        "Arıza ve iade sürecini öğrenin",
+        "Ürünün kargoyla mı yerinde mi değerlendirildiğini, başvurunun nereden açıldığını ve hangi belgelerin istendiğini öğrenin. İnternetten ve mağazadan alışverişte uygulanabilen haklar ile ürün veya işlem istisnaları farklı olabilir. Güncel bilgi için Ticaret Bakanlığının tüketici açıklamalarını kullanın. Fatura ve başvuru kayıtlarını saklayın; belirsiz bir durumda her ürün için tek süre veya aynı iade kuralını varsaymayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "teknoloji-alisverisinde-kampanya-donemi-basladi": {
+    "intro": "Bir teknoloji kampanyasında indirim yüzdesi kadar karşılaştırılan model ve satıcı önemlidir. Farklı depolama, bölgesel sürüm veya kutu içeriği olan iki ürün aynı fiyat karşılaştırmasına uygun olmayabilir. Alışveriş listesini ihtiyaca göre oluşturmak, yalnızca kargo eşiğini geçmek için gereksiz ürün eklemeyi fark etmeye yardımcı olur.",
+    "sections": [
+      [
+        "Sepetin toplamını karşılaştırın",
+        "Fiyat geçmişini mümkünse birden fazla güvenilir kaynaktan inceleyin. Kargo, taksit ve ek hizmet bedellerini toplam tutara katın. Stok sayacı veya kampanya saati tek başına ürünün gerçekten sınırlı olduğunu kanıtlamaz. Acele karar vermeden model kodunu ve alışverişin hangi satıcıyla kurulduğunu kontrol edin; benzer isimli sahte mağazalara dikkat edin."
+      ],
+      [
+        "Ödeme ve işlem koşulları",
+        "İade, teslimat ve garanti bilgisini ödeme öncesinde okuyun. Kargo ücretinin veya ürün istisnasının nasıl uygulandığını güncel işlem koşulundan ve resmî tüketici bilgisinden doğrulayın. Bireysel ve ticari alımın belge ve hak kapsamı farklı olabilir; her satın almaya tek bir kural uygulamayın. Sipariş özeti, fatura ve yazışmaların kaydını tutun. İndirim, açık olmayan bir satıcıyı güvenilir hâle getirmez."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "teknoloji-gundeminde-bugun-one-cikan-basliklar": {
+    "intro": "Teknoloji gündemini takip etmek, bütün duyuruları aynı önemle okumayı gerektirmez. Bir gelişmenin kendi cihazınızı, kullandığınız hizmeti veya iş akışınızı nasıl etkilediğini ayırmak faydalıdır. Duyuru, söylenti, ürün incelemesi ve yorum farklı tür bilgiler sunar.",
+    "sections": [
+      [
+        "Kaynak ve tarih",
+        "Önce asıl duyuruyu ve yayın tarihini bulun. Bir eski haberin yeniden paylaşılması yeni özellik çıktığını göstermeyebilir. Sızıntı ve tahminler kesin tarih veya fiyat yerine kullanılmamalıdır. Geliştirici için API değişikliği önemliyken tüketici için servis ve erişim tarihi belirleyici olabilir; aynı haberin etkisini kullanımınıza göre değerlendirin."
+      ],
+      [
+        "Okuma düzeni kurma",
+        "Takip ettiğiniz birkaç konu için resmî blog, sürüm notu ve bağımsız inceleme kaynaklarını ayırın. Aynı duyuruyu tekrar eden metinleri elemek, daha fazla haberi daha hızlı okumaktan etkili olabilir. Yapılacak bir işlem varsa tarihini ve kaynağını not edin. Herkesin günde aynı sayıda başlık okuması gerektiği söylenemez; amaç önemli değişikliği, bağlamını kaybetmeden anlayabilmektir."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "telefon-alirken-dikkat-edilmesi-gereken-en-onemli-ozellikler": {
+    "intro": "Telefon seçerken ekran, kamera, pil ve işlemciyi kullanımınızla birlikte düşünmek gerekir. Uzun süreli deneyimde güvenlik güncellemeleri, tamir ve servis de önem taşır. Bütçe sınıfı tek başına ürünün ne kadar destek alacağını göstermez; modelin üretici sayfasındaki taahhüt kontrol edilmelidir.",
+    "sections": [
+      [
+        "Günlük kullanım ve bağlantı",
+        "Ekranı farklı parlaklıkta, yazı ve video için deneyin. Pil süresini yalnızca kapasite veya hızlı şarj değeriyle karşılaştırmayın; benzer kullanımdaki ölçümler daha açıklayıcıdır. Ağ desteği, kapsama ve uygulamalar tüketimi etkileyebilir. Suya dayanım iddiasında modelin test koşulları ve garanti açıklamasını okuyun; bir IP derecesini her sıvı ve kullanım için koruma garantisi saymayın."
+      ],
+      [
+        "İkinci el ve satış sonrası destek",
+        "Fatura, seri veya IMEI bilgisi ve cihazın hesap kilidini kontrol edin. Yeni veya ikinci el üründe servis ağıyla parça ve pil değişim seçeneklerini öğrenin. İhtiyaç duyduğunuz bankacılık veya iş uygulamasının sürüm desteğini inceleyin. Bütün giriş, orta ve üst segment modeller için aynı güncelleme yılı ya da depolama miktarı önermek yerine satın alacağınız ürünün gerçek koşullarını karşılaştırın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "verimlilik-uygulamalari-gunluk-planlamayi-kolaylastiriyor": {
+    "intro": "Görev ve planlama uygulaması, işlerin nerede tutulduğunu ve nasıl takip edildiğini açıklığa kavuşturduğu ölçüde faydalıdır. Aynı görevin birkaç listede farklı durumda bulunması karışıklık yaratabilir. Kişisel bir yapılacaklar listesiyle ekipte görev sahibi ve son tarih takibi aynı ihtiyaca cevap vermez.",
+    "sections": [
+      [
+        "Basit bir düzenle başlayın",
+        "Kişisel işlerde başlık ve tarih yeterli olabilir. Ekipte yapılacak, yapılıyor ve bitti gibi durumlar ile sorumlu kişi eklenebilir. Mevcut işleri küçük bir örnekle yeni araca aktarın; gereksiz alan ve otomasyonun iş yükünü artırıp artırmadığına bakın. Her ekip için aynı geçiş süresini veya aynı araç sayısını zorunlu kabul etmeyin."
+      ],
+      [
+        "Bildirim ve bakım",
+        "Hatırlatıcıları gerçekten karar vermeniz gereken olaylara göre ayarlayın. Bitenleri arşivleme ve eski görevleri gözden geçirme için uygun bir rutin oluşturun; bütün onayları e-posta olarak almak zorunda değilsiniz. Öğrenci teslimleri, kişisel işler ve müşteri projeleri gerekirse ayrı görünümde tutulabilir. Takvim, görev ve dosya bağlantılarının hangi kaynağın güncel olduğunu açıkça göstermesi, yeni görünümden daha kalıcı fayda sağlar."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "video-uretme-yapay-zekalari-icerik-ureticilerin-radarinda": {
+    "intro": "Yapay zekâ video araçları kısa sahne taslağı, arka plan görüntüsü ve görsel denemeler hazırlamak için kullanılabilir. Sonucun kullanılabilirliği sahneye ve araca bağlıdır. Yüzlerin devamlılığı, hareket, el ayrıntıları ve görüntü içindeki metinler her üretimde kontrol edilmelidir; belirli bir saniye sınırı bütün araçların kalitesini açıklamaz.",
+    "sections": [
+      [
+        "Taslakla son kurguyu ayırın",
+        "Önce sahnenin ne anlatacağını ve hangi görüntünün gerektiğini belirleyin. Üretilen parçaları ses, kesme ve yazı yerleşimiyle birlikte inceleyin. Metni sonradan eklemek bazı işlerde daha fazla kontrol sağlayabilir. Kısa, etkileyici bir örneğin daha uzun anlatıda aynı tutarlılığı koruyacağını varsaymayın. Revizyon sayısını ve toplam süreyi başka üretim yöntemleriyle karşılaştırın."
+      ],
+      [
+        "Kullanım koşulları ve yayın kontrolü",
+        "Kullanılan yüz, müzik, logo ve kaynak görüntünün haklarını yayın amacına göre değerlendirin. Hizmetin ticari kullanım ve veri işleme koşullarını okuyun. Son dosyada sahne sürekliliği, ses uyumu, çözünürlük ve altyazıyı kontrol edin. Gerçek kişi veya olayla karıştırılabilecek sentetik içeriği yanıltıcı sunmayın; gerektiğinde temsili üretim olduğunu açıkça belirtin. Yapay zekâ kullanılması editoryal onay ihtiyacını kaldırmaz."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "windows-pc-kullanicilari-icin-performans-ipuclari": {
+    "intro": "Windows’ta yavaşlama, başlangıç uygulamaları, bellek baskısı, depolama veya ısınma gibi farklı nedenlerden kaynaklanabilir. Önce sorunun açılışta mı, belirli programda mı yoksa bütün sistemde mi oluştuğunu belirleyin. Rastgele temizleme programı kurmak, nedeni bulmadan yeni değişkenler ekleyebilir.",
+    "sections": [
+      [
+        "Yerleşik araçlarla inceleme",
+        "Görev Yöneticisi’nde hangi işlemlerin kaynak kullandığını ve başlangıçta nelerin açıldığını kontrol edin. Windows’un depolama ekranında dosyaları tanıyarak ilerleyin; her bilgisayar için tek bir boş alan yüzdesi zorunlu değildir. Güç planını ve üreticinin sürücü önerilerini inceleyin. Bir ayarı değiştirdikten sonra aynı işi benzer koşulda tekrar deneyerek etkisini gözlemleyin."
+      ],
+      [
+        "Donanım ve güvenlik",
+        "Bellek veya SSD ihtiyacını kullandığınız uygulamalara göre değerlendirin; herkese aynı RAM kapasitesini yeterli ya da zorunlu ilan etmeyin. Desteklenen güvenlik aracıyla tarama yapın ve sürücüleri resmî kaynaklardan alın. Isınmada hava girişleri ve fan davranışını kontrol edin; sökme gerekiyorsa uygun destek alın. Önemli dosyaları koruyun ve yedek almadan sistem dosyalarını topluca silmeyin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yapay-zeka-araclari-is-dunyasinda-yeni-verimlilik-donemi-baslatti": {
+    "intro": "İş yerinde yapay zekâ; e-posta taslağı, toplantı özeti ve kod iskeleti gibi işlerin hazırlanmasını destekleyebilir. İlk çıktının daha hızlı oluşması, sonucun kontrol edilmeden kullanılabileceği anlamına gelmez. Verimlilik, işi başlatma süresinin yanında inceleme, düzeltme ve teslim süresiyle ölçülmelidir.",
+    "sections": [
+      [
+        "Araç ve veri sınırını belirleyin",
+        "Hangi hizmetin hangi bilgilerle kullanılabileceğini kurum politikasında açıklayın. Müşteri sözleşmesi ve şirket içi belge gibi verilerde hizmetin işleme koşullarıyla yükümlülükleri birlikte değerlendirin; her hesabın aynı korumayı sunduğunu varsaymayın. Erişimi görev için gerekli kapsamla sınırlayın. Dışarıya gönderilecek metin ve mali sonuç doğuran işlemler için uygun insan onayı bırakın."
+      ],
+      [
+        "Küçük bir denemeyi ölçün",
+        "Tek bir süreçte mevcut yöntemle yapay zekâ destekli yöntemi karşılaştırın. Taslak süresi, revizyon sayısı, hata türleri ve maliyeti kaydedin. Kazanımı ölçmeden kesin dakika veya gün tasarrufu açıklamayın. Çalışanlara yalnızca lisans vermek yerine çıktı kontrolü ve veri paylaşımı konusunda uygulamalı bilgi sağlayın. Yöntem iş yükünü artırıyorsa kapsamını veya kullanım biçimini yeniden değerlendirin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yapay-zeka-destekli-arama-motorlari-klasik-aramayi-zorluyor": {
+    "intro": "Yapay zekâ destekli arama, bağlantıların yanında bir yanıt veya özet sunabilir. Bu metin konuya girişte yardımcı olsa da her cümlenin asıl kaynakla aynı bağlamda aktarıldığı varsayılmamalıdır. Özellikle tarih, sayı ve değişebilen bilgiler için kaynak sayfasını açmak gerekir.",
+    "sections": [
+      [
+        "Yanıttan kaynağa gidin",
+        "Önemli iddiayı ilgili belge veya duyuruda bulun. Sayfanın tarihine ve bilginin hangi sürüm, ülke veya ürün için verildiğine bakın. Kaynaklar çelişiyorsa güvenilir başka bir belgeyle kontrol edin; yalnızca aynı metni tekrarlayan iki sayfa bağımsız doğrulama sağlamaz. Ödev veya haber gibi atıf gereken işlerde asıl yayını kaynak gösterin."
+      ],
+      [
+        "Gizlilik ve yöntem seçimi",
+        "İş yeri belgesini veya kişisel veriyi arama kutusuna girmeden önce hizmetin veri koşullarını değerlendirin. Nadir bir hata kodu veya belirli bir PDF ararken klasik bağlantı listesi de faydalı olabilir; her sorguda tek yöntemi üstün ilan etmek doğru değildir. Sağlık, hukuk ve mali kararları arama özetine bırakmayın. Yanıtı bir başlangıç noktası olarak kullanıp sonucu uygun kaynak ve uzmanlıkla doğrulayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yapay-zeka-iceriklerinde-guven-ve-dogrulama-daha-onemli-hale-geldi": {
+    "intro": "Yapay zekânın ürettiği metin akıcı olsa da yanlış sayı, tarih, isim veya uydurma kaynak içerebilir. Kontrol, yalnızca dil bilgisini düzeltmekten ibaret değildir. Metindeki doğrulanabilir iddiaları ayırmak ve her birini gerçekten destekleyen belgeyi bulmak gerekir.",
+    "sections": [
+      [
+        "İddiayı asıl yayında arayın",
+        "Bilimsel iddiada makalenin kendisine, ürün bilgisinde resmî duyuruya, istatistikte ilgili rapora ulaşın. Google Scholar veya arama motoru kaynak bulmaya yardımcı olabilir; sonuç başlığını okumak belgenin incelendiği anlamına gelmez. Tarih ve kapsamı karşılaştırın. Bir alıntının gerçekten aynı ifadeyle geçip geçmediğini ve gerekli yer bilgisini kontrol edin."
+      ],
+      [
+        "Kaynakların bağımsızlığı",
+        "Gerekli olduğunda ikinci bir bağımsız kaynakla karşılaştırın. Aynı duyuruyu kopyalayan sayfalar farklı kanıt sayılmaz. Her konu için sihirli bir kaynak sayısı yoktur; kaynağın niteliği ve iddiayı doğrudan desteklemesi önemlidir. Doğrulanamayan bilgiyi kesinleştirmeyin. Yapay zekâ ile üretildi etiketi, metnin doğruluk kontrolünün yapıldığını göstermez; yayın sorumluluğu devam eder."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yayin-platformlari-yaz-kataloglarini-guncelliyor": {
+    "intro": "Yayın platformlarında yaz kataloğu, yeni sezonlar ve filmlerle birlikte farklı izleme seçenekleri sunar. Hangi aboneliğin uygun olduğu izlenecek yapımlar, ayrılabilecek süre ve erişim koşullarına bağlıdır. Her ev için tek platform veya aynı sayıda film kuralı koymak gerçek kullanım farklarını açıklamaz.",
+    "sections": [
+      [
+        "İzleme listesini hesabınızla eşleştirin",
+        "Önce gerçekten izlemek istediğiniz başlıkları, sürelerini ve bulunduğunuz ülkede hangi platformda olduklarını kontrol edin. Çocuk içerikleri veya spor yayını ayrı erişim ve yaş koşulları taşıyabilir. Bir yapımın katalogda görünmesi, kullandığınız planın bütün ek özellikleri sunduğunu garanti etmez. Aynı başlığın farklı platformlarda bulunması durumunda mevcut hesabınızı da hesaba katın."
+      ],
+      [
+        "Seyahat ve yenileme",
+        "Çevrimdışı indirme hakkı, cihaz sınırı ve indirilen dosyanın geçerliliğini yola çıkmadan kontrol edin. Yıllık planın aylık karşılığı düşük olabilir; buna karşılık yalnızca kısa bir dönem kullanacaksanız toplam taahhüt farklıdır. Yenileme tarihini ve iptal yolunu öğrenin. Eski bir yaz takvimi bugünkü katalog yerine kullanılamaz; güncel erişim için uygulamadaki yapım sayfası esas alınmalıdır."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yazilim-gelistiriciler-icin-yapay-zeka-destekli-araclar-yayginlasiyor": {
+    "intro": "Kod asistanları tekrar eden kodu hazırlama, işlev açıklama ve test taslağı üretme gibi işlerde yardımcı olabilir. Üretilen kodun derlenmesi, işlevsel ve güvenli olduğunu tek başına göstermez. Değişikliklerin uygulamanın bağlamıyla ve ekip kurallarıyla birlikte incelenmesi gerekir.",
+    "sections": [
+      [
+        "Bağlam ve gizli bilgiler",
+        "Depoya erişen aracın hangi dosyaları okuyabildiğini kontrol edin. .env, API anahtarı ve müşteri verisi gibi bilgileri paylaşmadan önce erişim ve veri işleme koşullarını değerlendirin. Üretilen kodun lisans ve köken sorunları olabileceğini dikkate alın; otomatik çıktıyı hukuken sorunsuz kabul etmeyin. Yetki, ödeme veya kriptografi gibi hassas alanlarda uygun kütüphane ve uzman incelemesi özellikle önemlidir."
+      ],
+      [
+        "Kod incelemesi ve test",
+        "Önerilen farkı satır satır okuyun. Beklenen davranışı ve hata durumlarını test edin; mevcut kodun neden değiştiğini açıklayabilin. Kuralları proje belgelerinde tutmak, farklı çalışanların aracı daha tutarlı kullanmasına yardımcı olur. Başarıyı üretilen satır sayısıyla değil doğrulanmış işlev ve bakım yüküyle değerlendirin. Asistan, geliştiricinin anlamadığı bir değişikliği güvenle birleştirmesi için gerekçe değildir."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yeni-film-ve-dizi-takvimi-izleyiciler-icin-hareketli-geciyor": {
+    "intro": "Film ve dizi takviminde yeni başlıkların çok olması, hepsini aynı dönemde izlemek gerektiğini göstermez. Plan, ayırabileceğiniz zaman ve ilginizi çeken türlerle başlamalıdır. Aylık yayın takvimi neyin geleceğini, Top 10 ise platformun açıkladığı izlenme sıralamasını anlatır; bunlar farklı bilgiler sunar.",
+    "sections": [
+      [
+        "Yapım ve bölge bilgisi",
+        "Bir başlığı seçerken bölüm veya film süresi, yaş sınıflandırması, dil ve bölgenizdeki platform erişimini kontrol edin. Yalnızca yıl veya mevsim verilmişse kesin gün eklemeyin. Farklı ülkelerde yayın günü ve lisans koşulları değişebilir. Çocuklarla izlenecek içerikte yapımın kendi sayfasındaki bilgiyi kullanın; fragman veya sosyal medya karesi bütün yapımın kapsamını göstermez."
+      ],
+      [
+        "Abonelik ve takip listesi",
+        "İzlemek istediğiniz başlıkları listeye ekleyip yenileme tarihleriyle birlikte değerlendirin. Yalnızca bir sezon için açılan hesapla düzenli kullanılan aboneliğin değeri farklı olabilir. İptalin erişimi ne zaman sonlandıracağını ve indirme hakkını önceden öğrenin. Evrensel bir aylık film sayısı yerine gerçek kullanımınızı esas alın; listeyi güncel resmî yapım bilgileriyle yenileyin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yeni-nesil-dizustu-bilgisayarlar-daha-hafif-ve-guclu-geliyor": {
+    "intro": "Dizüstünde hafiflik, ekran, pil ve performans birlikte değerlendirilmelidir. İnce bir gövdenin kısa süreli yüksek performansı, uzun toplantı veya işlem yükündeki davranışını tek başına göstermez. Soğutma, güç sınırları ve kullanılan uygulama sonuçları etkiler; bütün ince kasalar için aynı hüküm verilemez.",
+    "sections": [
+      [
+        "Bellek, ekran ve bağlantılar",
+        "RAM’in yükseltilebilirliğini ve uygulamalarınızın ihtiyacını kontrol edin. Depolama yuvası sayısı da sonraki yükseltmeleri etkileyebilir. Ekran oranı, parlaklık, yansıma ve dokunmatik tercihini kullanımınızla karşılaştırın. HDMI, USB ve şarj seçeneklerini çevre birimlerinizle birlikte inceleyin. Tek kapasite veya tek ekran ölçüsü bütün öğrenciler, ofis çalışanları ve üretim işleri için zorunlu değildir."
+      ],
+      [
+        "Taşıma ve satış sonrası kullanım",
+        "Çantadaki toplam ağırlığa adaptör ve gerekli bağlantı parçalarını da ekleyin. Pil süresini hangi iş, parlaklık ve güç ayarında ölçüldüğünü bilerek karşılaştırın; katalog süresiyle kendi gününüz aynı olmayabilir. Klavye, menteşe ve ekran onarım seçeneklerini, garanti ve servis yolunu öğrenin. Seçimi yalnızca ilk günkü tasarıma değil uzun süre kullanacağınız koşullara göre yapın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  }
+}
