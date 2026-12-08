@@ -532,34 +532,74 @@
     "reviewed": "2026-12-08"
   },
   "akilli-ev-cihazlari-daha-uyumlu-hale-geliyor": {
-    "intro": "Akıllı evde uyumluluk; ampulün, prizin, hoparlörün ve kontrol uygulamasının birlikte çalışmasını kapsar. Matter ve Thread aynı kavram değildir; ürünün desteklediği bağlantı ve denetleyici ihtiyaçları ayrı incelenmelidir. Bir kutuda standart logosu bulunması, mevcut ev ağındaki bütün özelliklerin kullanılacağı anlamına gelmez.",
+    "intro": "Matter logosu görmek, yeni ürünün evinizdeki bütün işlevleri destekleyeceğini tek başına göstermez. Önce ürünün bağlantısını, onu yönetecek merkezi ve kullanmak istediğiniz özelliği eşleştirin. Bu rehber, satın almadan ve kurulumdan önce doldurulabilecek bir uyumluluk kaydı öneriyor.",
     "sections": [
       [
-        "Köprü ve ağ gereksinimleri",
-        "Bazı ürünler ek bir köprü veya uygun denetleyici ister. Satın almadan önce bu parçanın kutuya dâhil olup olmadığını ve kullandığınız asistanın destek listesini kontrol edin. Wi-Fi kapsaması, misafir ağı ve ağ ayrımları cihaz keşfini etkileyebilir. Üreticinin kurulum koşullarını izleyin; güvenlik için yaptığınız ağ ayrımını rastgele kaldırmayın."
+        "1. Ürün ile kontrol merkezini ayrı yazın",
+        "Ürünün tam modelini, yazılım sürümünü, Wi-Fi mı Thread mi kullandığını ve hangi uygulamada yönetileceğini kaydedin. Google Home’un resmî belgesi Wi-Fi kullanan Matter ürünleriyle, Thread bağlantısı da gereken ürünler için merkez gereksinimlerini ayrı listeliyor. Thread cihaz için uygun sınır yönlendiricisinin bulunması gerekir; her akıllı hoparlörün bu görevi yaptığını varsaymayın. Listeyi satın alacağınız tam ürünle karşılaştırın."
       ],
       [
-        "İnternet kesilince ne olur?",
-        "Aydınlatmanın fiziksel düğmeyle çalışıp çalışmadığını ve otomasyonun yerel mi buluta bağlı mı olduğunu öğrenin. Enerji ölçümü, sahne ve ses komutları her ekosistemde aynı kapsamda olmayabilir. Önce küçük bir cihaz grubuyla deneme yapın. Kamera ve akıllı kilit gibi ürünlerde hesap erişimi, güncelleme desteği ve paylaşım izinlerini aydınlatmadan ayrı bir güvenlik kararı olarak ele alın."
+        "2. İstenen özelliği tek tek doğrulayın",
+        "Açma-kapama, parlaklık, enerji ölçümü, zamanlama ve uzaktan erişimi ayrı satırlara yazın. Satış sayfasındaki genel uyumluluk ifadesi bu işlevlerin tamamını aynı kapsamda garanti etmez. CSA’nın sertifika ve ürün bilgisiyle birlikte üreticinin destek belgesine bakın. Ek köprü gerekiyorsa kutu içeriğini ve maliyetini toplam hesaba katın; yalnızca ana cihazın fiyatını karşılaştırmayın."
+      ],
+      [
+        "3. Ağ ayarını rastgele değiştirmeyin",
+        "Google Home belgesi Matter kurulumunda IPv6 desteğinin önemini açıklıyor; bazı sorunların ilk eşleştirmeden sonra ortaya çıkabileceğini belirtiyor. Yönlendiricinizin modeline ait belgeyi kontrol edin. Sorunu çözmek için misafir ağını, güvenlik duvarını veya tüm ağ ayrımlarını gelişigüzel kapatmayın. Hangi cihazın hangi ağda olduğu ve yönlendirici yapılandırmasının ne zaman değiştiği destek görüşmesinde işe yarayan kayıtlardır."
+      ],
+      [
+        "4. Küçük bir kurulumla kullanım senaryosunu deneyin",
+        "Önce tek odadaki bir cihazla başlayın. Fiziksel düğme, uygulama kontrolü, planlanan zamanlama ve internet kesildiğinde gereken işlevleri üreticinin tarifine uygun biçimde kontrol edin. Sonucu “çalışıyor” diye tek satıra indirmek yerine hangi işlevin hangi koşulda çalıştığını yazın. Kamera ve kapı kilidi gibi güvenlikle ilişkili ürünleri, aydınlatmayla aynı deneme planına koymayın; erişim ve güncelleme koşullarını ayrıca değerlendirin."
       ]
     ],
-    "sources": [],
-    "reviewed": "2026-12-08"
+    "sources": [
+      [
+        "Google Home · Matter için merkez ve ağ gereksinimleri",
+        "https://support.google.com/googlehome/answer/12391458?hl=en"
+      ],
+      [
+        "Connectivity Standards Alliance · Matter",
+        "https://csa-iot.org/all-solutions/matter/"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Rehber"
   },
   "api-kullaniminda-hiz-ve-guvenilirlik-neden-onemli": {
-    "intro": "Bir API’nin ortalama yanıt süresi, üretimde bütün kullanıcıların deneyimini açıklamaz. Yoğun saatlerdeki gecikme, kota ve hata oranı birlikte ölçülmelidir. p95 değeri, isteklerin büyük bölümünün hangi süre içinde tamamlandığını görmeye yardımcı olur; yine de tek başına hizmetin bütün davranışını temsil etmez.",
+    "intro": "API değerlendirmesinde yalnızca tek başarılı isteğin hızına bakmak yanıltıcıdır. Bu kontrol akışı; normal yanıt, geçici sınır, kalıcı kota sorunu ve sonucu belirsiz kalan işlem için ayrı davranış belirlemenize yardımcı olur. Aşağıdaki kayıt örnekleri bir performans ölçümü veya belirli sağlayıcı için hız vaadi değildir.",
     "sections": [
       [
-        "Hata ve yeniden deneme davranışı",
-        "429 yanıtı kullanım sınırına, 5xx yanıtları sunucu tarafındaki sorunlara işaret edebilir. Yeniden denemeleri sınırsız ve aralıksız yapmak kesintiyi ağırlaştırabilir. Sağlayıcının bekleme ve yeniden deneme yönergelerini izleyin. Ödeme gibi işlemlerde aynı isteğin iki kez sonuç üretmemesi için desteklenen idempotency yöntemlerini kullanın; webhook imzasının nasıl doğrulandığını da kontrol edin."
+        "1. Ölçüm kaydını istekten önce tasarlayın",
+        "Her denemede işlem türü, başlangıç ve bitiş zamanı, HTTP durumu, zaman aşımı ve kaç kez yeniden denendiğini kaydedin. İçeriğinde kişisel veri bulunan gövdeleri veya API anahtarlarını kayda koymayın. Aynı veri büyüklüğü ve benzer eşzamanlı istek sayısıyla karşılaştırma yapın. Ortalama gecikmenin yanında p95 gibi dağılım ölçülerini inceleyin; az sayıda örnekle elde edilen sonucu bütün trafiğe genellemeyin."
       ],
       [
-        "Maliyet ve erişim güvenliği",
-        "Test yükünü gerçek tepe kullanımınıza yaklaştırın. Fiyatı yalnızca istek başına tutarla değil veri aktarımı, ek araçlar ve kota aşımıyla birlikte hesaplayın. Hizmet durumu geçmişiyle sözleşmedeki destek ve telafi koşullarını inceleyin. Gizli API anahtarlarını herkese dağıtılan mobil veya web istemcisine koymayın; erişimleri gerektiği kadar sınırlayın ve kullanım kayıtlarını takip edin."
+        "2. Geçici sınır ile bitmiş kotayı ayırın",
+        "OpenAI’nin güncel belgesinde geçici hız sınırı için Retry-After bilgisinin dikkate alınması, gecikmeye rastgele küçük bir pay eklenmesi ve hem deneme sayısının hem toplam sürenin sınırlandırılması anlatılıyor. Kota veya faturalandırma nedeniyle işlem yapılamıyorsa bekleme döngüsü sorunu çözmez. Bu ayrımı kullandığınız API’nin hata kodu ve hata gövdesiyle kurun; her 429 yanıtını aynı nedenle oluşmuş saymayın."
+      ],
+      [
+        "3. İki farklı yeniden deneme katmanı oluşturmayın",
+        "Kullandığınız SDK zaten yeniden deniyorsa uygulamada eklediğiniz döngü toplam isteği çoğaltabilir. Sağlayıcının davranışını okuyup tek bir toplam deneme bütçesi belirleyin. Kullanıcı işlemi iptal ettiğinde veya toplam süre dolduğunda arka planda yeni denemeler başlatmayın. Testte başarılı isteğin yanı sıra iptal, bağlantı kesintisi ve kalıcı hata yanıtını da ayrı senaryolar olarak çalıştırın."
+      ],
+      [
+        "4. Sonucu belirsiz işlemi körlemesine tekrarlamayın",
+        "Sipariş veya ödeme isteğinde zaman aşımı, işlemin sunucuda hiç gerçekleşmediği anlamına gelmez. Sağlayıcı destekliyorsa idempotency anahtarının aynı mantıksal işlem için nasıl kullanılacağını inceleyin. Örneğin Stripe bu amaçla ayrı bir istek anahtarı mekanizması belgeliyor; bu özellik bütün API’lerde aynı şekilde var sayılmaz. İşlem kimliğiyle durum sorgulama ve kullanıcıya bekleyen durumu gösterme yolunu da tasarlayın."
+      ],
+      [
+        "5. Kabul ölçütünüzü ürünün ihtiyacına bağlayın",
+        "Arka planda dosya işleyen uygulama ile kasada bekleyen müşterinin süre beklentisi farklıdır. Beklenen yük, kabul edilen hata oranı ve kullanıcıya gösterilecek bekleme mesajını ekip içinde yazılı hâle getirin. Sağlayıcının test ortamında geçici hata ve tekrar gönderme davranışını deneyin. Gizli anahtarları tarayıcıya veya dağıtılan mobil uygulamaya gömmek yerine, erişim yetkisini ve anahtarın nerede tutulduğunu ayrıca kontrol edin."
       ]
     ],
-    "sources": [],
-    "reviewed": "2026-12-08"
+    "sources": [
+      [
+        "OpenAI · Hız sınırları ve yeniden deneme davranışı",
+        "https://developers.openai.com/api/docs/guides/rate-limits"
+      ],
+      [
+        "Stripe · Idempotent istekler",
+        "https://docs.stripe.com/api/idempotent_requests"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Rehber"
   },
   "bagimsiz-oyunlar-yaratici-fikirleriyle-one-cikiyor": {
     "intro": "Bağımsız oyunlar kısa anlatı deneyimlerinden uzun simülasyonlara kadar farklı yapılar sunar. Bir mağaza seçkisinde yer almak, oyunun herkes için uygun olduğunu göstermez. Seçimde tür, oynama süresi ve oyunun tamamlanma durumu, tanıtım görselinden daha açıklayıcı olabilir.",
@@ -622,19 +662,37 @@
     "reviewed": "2026-12-08"
   },
   "bulut-depolama-servisleri-kapasite-paketlerini-guncelliyor": {
-    "intro": "Bulut depolamada fotoğraf arşivi, bilgisayar dosyaları ve ortak klasörler farklı gereksinimler oluşturur. Yalnızca toplam gigabayt miktarına bakmak, paketin uygunluğunu göstermez. Otomatik yüklenen cihazlar, sürüm geçmişi ve dosyayı geri indirme imkânı da incelenmelidir.",
+    "intro": "Bulut depolamada paket seçmeden önce hangi verinin kotayı kullandığını ve hangi hesabın ödeme yaptığını bulmak gerekir. Boş alanın azalması, tek başına daha büyük paket satın almak için yeterli açıklama değildir. Aşağıdaki kontrol akışı, depolama miktarını ve dosyaları geri alabilme ihtiyacını birlikte değerlendirir.",
     "sections": [
       [
-        "Kapasiteyi ne dolduruyor?",
-        "Önce hangi klasörlerin ve telefonların otomatik yüklendiğini belirleyin. Ekran görüntüleri veya tekrar indirilebilen dosyalarla tek kopyası bulunan belgeleri ayırın. Hesaptan silinen bir dosyanın eşlenen diğer cihazlardan da kalkıp kalkmadığını öğrenin. Paket yükseltmeden önce kullanım dağılımını görmek faydalıdır; buna karşılık temizlik, önemli dosyaların bağımsız yedeğinin yerini almaz."
+        "1. Kotayı hizmetlere ayırın",
+        "Google’ın belgesine göre standart Google Hesabı depolaması Drive, Gmail ve Google Fotoğraflar arasında paylaşılır. Önce hizmetin kendi depolama yöneticisinden bu dağılımı inceleyin. Fotoğraf yedeği, e-posta eki ve paylaşılan çalışma klasörünü aynı kullanım türü saymayın. Farklı bir sağlayıcı kullanıyorsanız hangi verilerin kotaya dâhil edildiğini o sağlayıcının belgesinden doğrulayın; Google’daki kuralları her hizmete uygulamayın."
       ],
       [
-        "Paylaşım ve hizmetten ayrılma",
-        "Aile veya ekip planında kimin okuyabildiğini, değiştirebildiğini ve silebildiğini kontrol edin. Paylaşılan bağlantıya süre veya erişim sınırı koyulabiliyor mu bakın. Örnek bir klasörü başka bir diske indirerek dışa aktarım yolunu deneyin. Hesap güvenliği, kurtarma seçenekleri ve hizmeti iptal edince verilere ne olacağı, kapasite indirimi kadar önemli karar başlıklarıdır."
+        "2. Silmeden önce geri dönüşü planlayın",
+        "Önce örnek bir klasörü dışarı aktararak dosyaların açıldığını kontrol edin. Büyük bir toplu silme işlemine başlamadan önce cihazdaki kopya, eşitlenen kopya ve bağımsız yedeğin nerede olduğunu yazın. Eşitleme klasöründeki dosyayı silmenin diğer cihazlara nasıl yansıyacağını öğrenin. Kâğıt üzerinde boş alan kazanmak, geri gelmesi gereken dosyayı kaybettiğinizde yararlı bir sonuç değildir."
+      ],
+      [
+        "3. İhtiyaç tablosunu kendi dosyalarınızla doldurun",
+        "Başlangıçtaki doluluk, son dönemde eklenen veri, tek dosya sınırı, paylaşım yetkileri ve önceki sürüme dönme koşullarını ayrı satırlara yazın. Büyüme tahminini herkese aynı gigabaytı önererek değil, kendi dosya artışınıza göre yapın. Aileyle alan paylaşımı ile aile üyelerinin birbirinin dosyalarını görmesi aynı konu değildir; erişim izinlerini ayrıca inceleyin."
+      ],
+      [
+        "4. Ödeme ve çıkış koşullarını karşılaştırın",
+        "Aylık veya yıllık ödeme, dönem sonunda yenilenen tutar, yükseltme sonrası toplam kota ve iptalden sonra dolu alanın durumu için güncel koşulları okuyun. Bu yazı sabit bir fiyat listesi değildir. Fiyatı not ettiğiniz tarihi de kaydedin; uzun dönemli ücretli hizmette ilk kampanya tutarıyla sonraki yenilemeyi birbirine karıştırmayın."
+      ],
+      [
+        "5. Küçük dosyayla geri yükleme kontrolü yapın",
+        "Satın alma kararından önce örnek bir belgeyi yükleme, başka cihazda açma ve izin verdiğiniz kişiyle paylaşma akışını deneyin. Yanlışlıkla silme veya sürüm değiştirme durumunda hangi kurtarma adımlarının bulunduğunu öğrenin. Test dosyasında kişisel veri kullanmanız gerekmez. Dosyanın yüklenmiş görünmesini tek kontrol saymak yerine, gerçekten geri alınabildiğini görmek daha anlamlıdır."
       ]
     ],
-    "sources": [],
-    "reviewed": "2026-12-08"
+    "sources": [
+      [
+        "Google One · Depolamanın hesap hizmetleri arasında kullanımı",
+        "https://support.google.com/googleone/answer/9004014?hl=tr"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Rehber"
   },
   "bulut-tabanli-calisma-araclari-ekiplerin-is-akisini-degistiriyor": {
     "intro": "Bulut ofis araçları aynı dosyanın birden fazla kişi tarafından düzenlenmesini ve değişikliklerin paylaşılmasını kolaylaştırır. Bunun işe yaraması için asıl dosyanın nerede bulunduğu, sürüm geçmişi ve erişim yetkileri açık olmalıdır. Dosyayı buluta taşımak, adlandırma ve sorumluluk sorunlarını kendiliğinden çözmez.",
@@ -652,19 +710,41 @@
     "reviewed": "2026-12-08"
   },
   "dijital-servislerde-yeni-abonelik-paketleri-gundemde": {
-    "intro": "Dijital servislerde aylık, yıllık ve aile paketleri farklı kullanım biçimlerine hitap eder. Yeni bir paket seçmeden önce mevcut aboneliklerde neye ödeme yapıldığını görmek gerekir. Aynı hizmetin farklı mağaza veya hesaplardan iki kez ücretlendirilmesi de bu incelemede ortaya çıkabilir.",
+    "intro": "Abonelik iptalinde ilk soru uygulamanın adı değil, ücretin kim tarafından alındığıdır. Aynı hizmet web sitesi, Google Play veya Apple üzerinden satılabilir. Aşağıdaki akış yenileme tarihi, doğru hesap ve iptal kaydını birlikte kontrol etmek için hazırlanmıştır.",
     "sections": [
       [
-        "Ödemelerle kullanımı karşılaştırın",
-        "Banka ekstresi ve uygulama mağazasındaki abonelik listesini kontrol edin. Her hizmetin yenileme tarihini, mevcut fiyatını ve kullandığınız özelliği not alın. Kullanımı tek bir evrensel saat sınırıyla değerlendirmeyin; seyrek kullanılan ama gerekli bir yedekleme hizmetiyle eğlence aboneliği aynı ölçüte sahip değildir. Deneme bitişinden önce hatırlatma koymak beklenmedik yenilemeyi fark etmeye yardımcı olur."
+        "1. Faturadaki satıcıyı ve hesabı bulun",
+        "E-posta makbuzu veya hizmetin faturalandırma ekranından ücretin hangi platform üzerinden alındığını belirleyin. Uygulamada kullandığınız hesapla mağaza hesabı farklı olabilir. Başkasına ait hesabın bilgilerini istemek yerine aboneliğin gerçekten hangi hesapta göründüğünü kontrol edin. Ücretin sahibini bulmadan farklı bir mağazada aramak, abonelik yokmuş izlenimi oluşturabilir."
       ],
       [
-        "Plan değiştirmeden önce",
-        "İptalin ne zaman geçerli olacağını ve verilerin erişilebilir kalıp kalmayacağını okuyun. Yıllık ücretin aylık karşılığı düşük görünse bile toplam taahhüt ve iade koşulları farklı olabilir. Aile planında hesap ve paylaşım kurallarını hizmetin resmî açıklamasından doğrulayın. Kararı yalnızca kampanya başlığına göre değil ihtiyaç, toplam ödeme ve hizmetten ayrılma koşullarına göre verin."
+        "2. Google Play üzerinden alınan abonelik",
+        "Aboneliğin bağlı olduğu Google Hesabı ile Google Play’in abonelikler bölümünü açın. İlgili hizmeti seçip iptal adımlarını tamamlayın. Google’ın yardım belgesi uygulamayı kaldırmanın aboneliği iptal etmediğini açıkça belirtiyor. İşlemden sonra ekranda görünen yenileme veya erişim bitiş bilgisini kaydedin. Menü adları cihaz ve dil sürümüne göre değişebileceğinden, kaynak bağlantısındaki güncel adımlarla karşılaştırın."
+      ],
+      [
+        "3. Apple veya doğrudan satıcı üzerinden alınan abonelik",
+        "Apple üzerinden alınan abonelikler için Apple’ın abonelik yönetimi adımlarını izleyin; doğru Apple Hesabı ile işlem yaptığınızı kontrol edin. Makbuz farklı bir satıcıyı gösteriyorsa o satıcının hesap ve destek sayfasına geçin. Bir platformda iptal düğmesi görememek, başka platformdan yapılan ödemenin sona erdiği anlamına gelmez. Ücretsiz denemenin ve yenilemenin koşullarını kendi satın alma kaydınızdan okuyun."
+      ],
+      [
+        "4. İptal ile geri ödeme talebini ayırın",
+        "Yenilemeyi durdurma, mevcut dönemdeki erişim ve ücret iadesi ayrı işlemlerdir. Birini yapmak diğerinin otomatik gerçekleştiğini göstermez. İptal ekranındaki sonucu ve gelen e-postayı saklayın; ücretle ilgili sorun varsa tarih, işlem numarası ve satıcı adıyla destek alın. Kart veya hesap bilgilerini herkese açık mesajlarda paylaşmayın. Geri ödeme sonucu için kendi satın alma koşullarınız ve ilgili platformun resmî süreci esas alınır."
+      ],
+      [
+        "5. Aylık abonelik kaydı tutun",
+        "Hizmet adı, satıcı, kullanılan hesap, dönem tutarı, yenileme tarihi ve iptal sonucu alanlarını içeren basit bir liste hazırlayın. Bu liste belirli bir bütçe veya herkes için aynı abonelik sayısı önermez; fark edilmeden devam eden yenilemeleri görünür kılar. İşlemden sonra yeni bir ücret oluşursa kaydı makbuzla karşılaştırabilirsiniz."
       ]
     ],
-    "sources": [],
-    "reviewed": "2026-12-08"
+    "sources": [
+      [
+        "Google Play · Abonelik iptali ve değiştirme",
+        "https://support.google.com/googleplay/answer/7018481?hl=tr"
+      ],
+      [
+        "Apple · Aboneliği iptal etme",
+        "https://support.apple.com/en-us/118428"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Rehber"
   },
   "donanim-pazarinda-fiyat-ve-performans-dengesi-degisiyor": {
     "intro": "Bilgisayar donanımında fiyat ve performans dengesi, yapılacak işe göre değişir. Yalnızca yeni ürün etiketine veya tek bir oyun sonucuna bakmak yeterli değildir. Monitör çözünürlüğü, hedef kare hızı, kullanılan uygulamalar ve mevcut sistemin parçaları birlikte düşünülmelidir.",
@@ -912,19 +992,41 @@
     "reviewed": "2026-12-08"
   },
   "mobil-uygulama-gelistirmede-performans-odakli-yeni-yaklasimlar": {
-    "intro": "Mobil uygulama performansı açılış, kaydırma ve ağla çalışma gibi farklı anlarda ölçülmelidir. Soğuk açılış, kare süresi ve bellek tüketimi aynı sorunu anlatmaz. Kullanıcının gördüğü takılmanın hangi işlemde ortaya çıktığını belirlemek, yalnızca yeni bir geliştirme aracına geçmekten daha açıklayıcıdır.",
+    "intro": "Uygulamanın ilk ekranı yavaşsa açılış, veri indirme ve ekranın kullanılabilir hâle gelmesini ayrı ölçmek gerekir. Android’in performans belgelerini temel alan bu akış, hangi işi öne alacağınızı ve değişikliği nasıl karşılaştıracağınızı somutlaştırır.",
     "sections": [
       [
-        "İlk ekranın yükünü azaltma",
-        "Başlangıçta gerekli olmayan SDK ve işleri uygun aşamaya ertelemek açılış yükünü azaltabilir. Ancak reklam, analitik veya bildirim bileşenini değiştirirken uygulamanın davranışını da test edin. Görselleri ekranda gereken boyuta göre hazırlayın; WebP veya AVIF gibi biçimlerin cihaz desteğini kontrol edin. Sadece dosya uzantısını değiştirmek doğru bir optimizasyon değildir."
+        "1. Aynı başlangıç koşulunu oluşturun",
+        "Uygulama sürümünü, cihaz modelini, Android sürümünü ve ağ koşulunu kaydedin. İşlem kapalıyken yapılan açılışı, bellekteki uygulamaya geri dönmekle aynı sonuç grubuna koymayın. İlk kurulumun izin, veri indirme ve hesap açma adımlarını günlük açılıştan ayrı inceleyin. Önceki ve yeni sürümü farklı cihazlarda çalıştırıp aradaki farkı yalnızca kod değişikliğine bağlamayın."
       ],
       [
-        "Gerçek cihazda karşılaştırma",
-        "Emülatöre ek olarak hedef kullanıcıların donanımına yakın cihazlarda ölçüm yapın. Aynı görev, benzer ağ ve benzer veriyle önceki sürümü karşılaştırın. Isınma ve pil tüketimini tek kısa denemeden kesinleştirmeyin. Her uygulama için evrensel bir açılış süresi koymak yerine ürünün kullanımına uygun performans bütçesi belirleyin; değişikliklerin hataları ve işlevleri etkilemediğini doğrulayın."
+        "2. İlk ekran ile arka plan işlerini ayırın",
+        "Android belgeleri başlangıç sırasında uygulamanın ve ilk ekranın yaptığı işleri incelemeyi öneriyor. İlk etkileşim için gerekmeyen başlatma işlemlerini belirleyin; her SDK’yı aynı anda kaldırmak yerine bir değişikliğin etkisini ölçün. Ekran çizilmiş olsa da kullanıcı düğmeye basamıyorsa yalnızca ilk görüntünün süresini başarılı sonuç saymayın. Başlatma işini ertelediğinizde bildirim, oturum veya çevrimdışı işlevin bozulmadığını kontrol edin."
+      ],
+      [
+        "3. Açılıştan sonraki işi de deneyin",
+        "Giriş yaptıktan sonra uzun bir listeyi kaydırma, görsel açma ve ağ yanıtı bekleme gibi ürünün gerçek görevlerini ayrı test edin. Görselin dosya boyutuyla bellekte kapladığı alanı aynı şey saymayın. Ekranda gereken çözünürlük, tekrar kullanılan görseller ve işin ana iş parçacığını meşgul edip etmediği üzerinde durun. Dosya uzantısını değiştirmek tek başına ölçülmüş bir optimizasyon değildir."
+      ],
+      [
+        "4. Laboratuvar sonucunu kullanım verisiyle karşılaştırın",
+        "Android vitals; kullanıcı izin verdiğinde toplanan kararlılık, performans ve pil gibi göstergeleri Play Console’da sunar. Buradaki veriyi yerel testin yerine değil, farklı cihazlardaki durumu görmek için kullanın. Test cihazında iyileşme görünmesi bütün kullanıcıların aynı kazancı yaşayacağını kanıtlamaz. Özellikle hata ve donma oranı artıyorsa daha kısa açılış süresini tek başına başarı saymayın."
+      ],
+      [
+        "5. Değişikliğin kaydını tamamlayın",
+        "Sürüm, başlangıç koşulu, tekrarlanan görev, gözlem ve geri dönüş planı alanları olan kısa bir kayıt tutun. Sonuç karşılaştırılabilir değilse yeni bir sayı yayımlamak yerine denemenin koşullarını düzeltin. Pil ömrü veya sıcaklık konusunda tek kısa açılış testinden kesin kazanç çıkarmayın. Performans çalışmasını işlev, erişilebilirlik ve veri bütünlüğü kontrolleriyle birlikte bitirin."
       ]
     ],
-    "sources": [],
-    "reviewed": "2026-12-08"
+    "sources": [
+      [
+        "Android Developers · Uygulama başlangıcını inceleme",
+        "https://developer.android.com/topic/performance/appstartup/analysis-optimization"
+      ],
+      [
+        "Android Developers · Android vitals",
+        "https://developer.android.com/google/play/vitals"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Rehber"
   },
   "mobil-uygulamalarda-yapay-zeka-destekli-yeni-donem-basladi": {
     "intro": "Telefondaki yapay zekâ; fotoğraf düzenleme, metin özetleme, çeviri veya sesli asistan gibi farklı işlevlerde kullanılabilir. Bir özelliğin cihaz içinde çalışması, uygulamanın bütün işlemlerinin çevrimdışı olduğu anlamına gelmez. Her işlevin veri akışı, internet ihtiyacı ve kullanım koşulu ayrı incelenmelidir.",
@@ -942,19 +1044,37 @@
     "reviewed": "2026-12-08"
   },
   "ofis-bilgisayari-alirken-nelere-dikkat-edilmeli": {
-    "intro": "Ofis bilgisayarı seçimi, kullanılan yazılım ve çevre birimleriyle başlamalıdır. E-posta, belge ve toplantı işleriyle CAD veya video kurgu aynı sistem ihtiyacına sahip değildir. Bellek, işlemci, ekran sayısı ve bağlantılar gerçek iş yükü üzerinden değerlendirilmelidir.",
+    "intro": "Ofis bilgisayarı seçerken önce işlemci markası yerine günlük işi tanımlayın. Aynı anda açık belgeler, tarayıcı sekmeleri, görüntülü görüşme, ekran sayısı ve kurumun kullandığı yazılımlar ihtiyaç tablosunu belirler. Bu akış, belirli bir modeli satın almanızı değil teklifleri aynı koşullarda karşılaştırmanızı sağlar.",
     "sections": [
       [
-        "Çalışma ortamı ve güvenlik",
-        "İki monitör kullanılacaksa uygun çıkışların aynı anda desteklendiğini kontrol edin. Fan sesi ve kasa boyutu çalışma alanını etkileyebilir. Disk şifreleme veya merkezi yönetim gerekiyorsa donanımın yanında işletim sistemi sürümü ve lisans koşulunu da inceleyin. Bir güvenlik özelliğinin bütün Windows paketlerinde aynı biçimde sunulduğunu varsaymayın."
+        "1. İş yükünü bir sayfaya yazın",
+        "Kullandığınız programları ve aynı anda çalışacak işleri listeleyin. Büyük çalışma kitabı açmak, uzaktan toplantı yapmak ve yalnızca e-posta okumak aynı yük değildir. Bellek ve işlemci seçimini bu listeye bağlayın; her ofis için tek RAM kapasitesi veya tek işlemci sınıfı yeterlidir demeyin. Kurumsal yazılımın işletim sistemi ve donanım gereksinimlerini satın almadan önce üreticisiyle doğrulayın."
       ],
       [
-        "Toplu alım ve bakım",
-        "Benzer donanım ve yazılım yapılandırmaları, kurulum ile destek işini kolaylaştırabilir. Buna rağmen tek modele bağlı kalmanın stok ve tedarik riskini de değerlendirin. Garanti süresi, yerinde servis, parça temini ve yedek cihaz ihtiyacını bütçeye ekleyin. Yeni cihazı standart imaj ve temel iş uygulamalarıyla deneyin; yalnızca katalog değerine bakarak bütün ofise dağıtmayın."
+        "2. Bağlantıları cihaz adediyle sayın",
+        "Kullanılacak monitör, klavye, fare, kulaklık, yazıcı ve kablolu ağ bağlantısını tek tek yazın. Monitörün yalnızca soket biçimini değil, kullanacağınız çözünürlük ve yenileme hızındaki desteği kontrol edin. Dönüştürücü veya istasyon gerekiyorsa fiyatını ve güç adaptörünü toplam teklife ekleyin. USB-C bağlantısının varlığı, her cihazda aynı görüntü veya şarj özelliği bulunduğunu göstermez."
+      ],
+      [
+        "3. İki teklifin aynı yapılandırma olup olmadığını kontrol edin",
+        "İşlemci, bellek, depolama, işletim sistemi lisansı ve garanti kapsamını ayrı sütunlara yazın. Bir teklifte lisans, diğerinde ek bellek veya adaptör bulunuyorsa yalnızca etiket fiyatını kıyaslamayın. Microsoft’un satın alma rehberi bileşenlerin görevlerini açıklıyor; üretici önerisini kendi iş yükünüz ve yazılım gereksiniminizle birlikte değerlendirin."
+      ],
+      [
+        "4. Kabul denemesini önceden belirleyin",
+        "Varsa deneme veya kabul sürecinde kendi işinize benzeyen, kişisel veri içermeyen bir dosya kullanın. Görüşme sırasında belge açma, ikinci ekrana geçme ve kullandığınız çevre birimini bağlama adımlarını deneyin. Fan sesi, masa alanı ve erişilebilir bağlantılar da günlük kullanıma etki eder. Buradaki senaryolar ölçülmüş bir cihaz incelemesi değildir; teslim alınan ürünün ihtiyacınızı karşılayıp karşılamadığını kontrol etmek içindir."
+      ],
+      [
+        "5. Bakım ve devamlılığı teklife katın",
+        "Bellek ve depolamanın yükseltilip yükseltilemediğini, servis başvurusunu ve arıza sırasında işin nasıl süreceğini öğrenin. Garanti süresiyle yerinde servis taahhüdünü aynı bilgi saymayın; yazılı kapsamı okuyun. Cihazı kullanmaya başlamadan önce yedekleme ve hesap erişim planını da belirleyin. Sadece satın alma bedeline bakmak, iş kesintisinin etkisini görünmez bırakabilir."
       ]
     ],
-    "sources": [],
-    "reviewed": "2026-12-08"
+    "sources": [
+      [
+        "Microsoft · Yeni bilgisayarda değerlendirilecek bileşenler",
+        "https://www.microsoft.com/en-us/windows/learning-center/what-to-look-for-in-new-pc"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Rehber"
   },
   "orta-segment-telefonlarda-fiyat-performans-yarisi-buyuyor": {
     "intro": "Orta segment telefonlar farklı özellik dengeleri sunar; aynı fiyat düzeyinde ekran, kamera, güncelleme ve servis koşulları değişebilir. Belirli bir yılda bütün modellerin aynı yenileme hızı, depolama veya bağlantıyı standart sunduğunu söylemek doğru değildir. Ürünleri kendi model kodları üzerinden karşılaştırmak gerekir.",
@@ -1152,19 +1272,41 @@
     "reviewed": "2026-12-08"
   },
   "windows-pc-kullanicilari-icin-performans-ipuclari": {
-    "intro": "Windows’ta yavaşlama, başlangıç uygulamaları, bellek baskısı, depolama veya ısınma gibi farklı nedenlerden kaynaklanabilir. Önce sorunun açılışta mı, belirli programda mı yoksa bütün sistemde mi oluştuğunu belirleyin. Rastgele temizleme programı kurmak, nedeni bulmadan yeni değişkenler ekleyebilir.",
+    "intro": "Windows yavaşladığında ilk iş yeni bir temizleyici kurmak değil, yavaşlamanın hangi işlemde oluştuğunu kaydetmektir. Açılış, uygulama başlatma ve dosya kopyalama farklı nedenlerle yavaşlayabilir. Aşağıdaki sıra, her seferinde tek değişkeni değiştirerek nedeni daraltmak için hazırlanmıştır.",
     "sections": [
       [
-        "Yerleşik araçlarla inceleme",
-        "Görev Yöneticisi’nde hangi işlemlerin kaynak kullandığını ve başlangıçta nelerin açıldığını kontrol edin. Windows’un depolama ekranında dosyaları tanıyarak ilerleyin; her bilgisayar için tek bir boş alan yüzdesi zorunlu değildir. Güç planını ve üreticinin sürücü önerilerini inceleyin. Bir ayarı değiştirdikten sonra aynı işi benzer koşulda tekrar deneyerek etkisini gözlemleyin."
+        "1. Sorunu tekrar edilebilir bir işe dönüştürün",
+        "Yavaşlayan işi adlandırın: bilgisayarı açmak, belirli bir belgeyi açmak veya dosya kopyalamak gibi. Aynı dosya ve uygulamayı kullanın; cihazın prize bağlı olup olmadığını, güncelleme indirip indirmediğini ve açık programları not edin. Tek bir denemeyi genel bilgisayar performansı diye değerlendirmeyin. Farklı dosyalarla yapılan iki deneme, değiştirilen ayarın etkisini ayırt etmeyi zorlaştırır."
       ],
       [
-        "Donanım ve güvenlik",
-        "Bellek veya SSD ihtiyacını kullandığınız uygulamalara göre değerlendirin; herkese aynı RAM kapasitesini yeterli ya da zorunlu ilan etmeyin. Desteklenen güvenlik aracıyla tarama yapın ve sürücüleri resmî kaynaklardan alın. Isınmada hava girişleri ve fan davranışını kontrol edin; sökme gerekiyorsa uygun destek alın. Önemli dosyaları koruyun ve yedek almadan sistem dosyalarını topluca silmeyin."
+        "2. Kaynak kullanımını işlem sırasında izleyin",
+        "Ctrl+Shift+Esc ile Görev Yöneticisi’ni açın. İşlemler bölümünde CPU, Bellek ve Disk sütunlarını ayrı ayrı sıralayın; yavaşlama anında hangi uygulamanın öne çıktığını kaydedin. Yüksek bellek yüzdesi tek başına RAM satın alma kararı değildir; aynı anda açık uygulamalar ve işin tamamlanma süresiyle birlikte değerlendirilir. Tanımadığınız Windows işlemlerini rastgele sonlandırmayın."
+      ],
+      [
+        "3. Başlangıç uygulamalarını tek tek değerlendirin",
+        "Görev Yöneticisi’ndeki Başlangıç uygulamaları bölümünde günlük kullanımda gerekmeyen bir uygulamayı devre dışı bırakıp yeniden başlatmayı deneyin. Uygulamanın kendisini kaldırmanız gerekmez. Güvenlik, erişilebilirlik, yedekleme ve donanım bileşenlerinin işlevini anlamadan bunları kapatmayın. Microsoft’un kaynak belgesi, başlangıç davranışının Ayarlar veya Görev Yöneticisi üzerinden yönetilebildiğini açıklıyor."
+      ],
+      [
+        "4. Depolama ve güvenlik kontrolünü ayırın",
+        "Ayarlar > Sistem > Depolama bölümünde hangi kategorinin yer kapladığını inceleyin. Geçici dosyaları seçmeden önce açıklamalarını okuyun; İndirilenler gibi kişisel dosya bulunan klasörleri yedeklemeden temizlemeyin. Güncellemeleri tamamlayıp yeniden başlatın ve Windows Güvenliği ile kontrol yapın. Kayıt defteri temizleyicisini, sürücü paketini veya sistem dosyalarını toplu silmeyi bu akışın zorunlu adımı saymayın."
+      ],
+      [
+        "5. Sonucu ve geri dönüşü kaydedin",
+        "Her değişiklik için önceki durum, yapılan işlem ve sonraki gözlemi üç ayrı satıra yazın. İyileşme yoksa kapattığınız başlangıç uygulamasını yeniden açıp sonraki olasılığı değerlendirin. Cihaz ısınıyor, kapanıyor veya sürücü hatası veriyorsa yazılım ayarlarıyla uğraşmak yerine üreticinin tanılama ve servis yönlendirmesine geçin. Bu kayıt, destek alırken “bilgisayar yavaş” demekten daha somut bilgi sağlar."
       ]
     ],
-    "sources": [],
-    "reviewed": "2026-12-08"
+    "sources": [
+      [
+        "Microsoft · Windows performans sorunlarını inceleme",
+        "https://support.microsoft.com/en-us/windows/experience/performance-optimization/tips-to-improve-pc-performance-in-windows"
+      ],
+      [
+        "Microsoft · Başlangıç uygulamalarını yapılandırma",
+        "https://support.microsoft.com/en-us/windows/experience/startup-boot/configure-startup-applications-in-windows"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Rehber"
   },
   "yapay-zeka-araclari-is-dunyasinda-yeni-verimlilik-donemi-baslatti": {
     "intro": "İş yerinde yapay zekâ; e-posta taslağı, toplantı özeti ve kod iskeleti gibi işlerin hazırlanmasını destekleyebilir. İlk çıktının daha hızlı oluşması, sonucun kontrol edilmeden kullanılabileceği anlamına gelmez. Verimlilik, işi başlatma süresinin yanında inceleme, düzeltme ve teslim süresiyle ölçülmelidir.",
@@ -2126,5 +2268,30 @@
       ]
     ],
     "reviewed": "2026-12-08"
+  },
+  "cihaz-ici-yapay-zeka-ajanlari-telefon-ve-bilgisayarlarda-yeni-donemi-aciyor": {
+    "intro": "Qualcomm ve Hugging Face, 24 Haziran 2026’da cihazdan veri merkezine uzanan yapay zekâ işbirliğini genişlettiklerini duyurdu. Duyuru, cihaz ve bulut arasında iş yükü dağıtımını ve model kurulumunun kolaylaştırılmasını hedefleyen planları anlatıyor.",
+    "sections": [
+      [
+        "Duyuruda hangi çalışmalar var?",
+        "Qualcomm’un açıklaması Dragonfly veri merkezi çözümleri, model dağıtımı ve cihaz-bulut arasında ajan tabanlı orkestrasyonu üç çalışma alanı olarak tanımlıyor. Hugging Face Agent geliştirilmesi de bu kapsamda yer alıyor. Bunlar işbirliğinin hedefleridir; metin, her telefon veya bilgisayarda hemen kullanılabilecek ortak bir tüketici özelliği takvimi vermiyor."
+      ],
+      [
+        "Hibrit yapı hakkında hangi sorular sorulmalı?",
+        "Bir uygulama bu yaklaşımı kullandığını söylüyorsa hangi görevin cihazda, hangi görevin uzak sunucuda çalıştığını sorun. Örneğin belgenin okunması, arama yapılması ve yanıtın hazırlanması farklı aşamalara ayrılabilir. İşlem sırasında internet gereksinimi, hesap yetkileri ve gönderilen veri belirtilmeden yalnızca “cihaz içi” ifadesine dayanarak gizlilik sonucu çıkarmayın."
+      ],
+      [
+        "Ürün seçimi açısından ne söylenebilir?",
+        "Bu işbirliği tek başına belirli modelde hız, pil kazancı veya çevrimdışı çalışma garantisi değildir. Satın alma kararını kullanacağınız uygulamanın desteklediği model, işletim sistemi ve somut işlev listesiyle ilişkilendirin. Acartechs’in bu duyurudan çıkardığı kontrol noktası, çip isminden önce görev ve veri akışına bakmaktır. Gerçek uygulama desteği ortaya çıktığında ürünün kendi belgeleri ayrıca kontrol edilmelidir."
+      ]
+    ],
+    "sources": [
+      [
+        "Qualcomm · 24 Haziran 2026 Hugging Face işbirliği duyurusu",
+        "https://www.qualcomm.com/news/releases/2026/06/qualcomm-and-hugging-face-expand-relationship-to-advance-open--d"
+      ]
+    ],
+    "reviewed": "2026-12-08",
+    "kind": "Haber"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "reviewedArticles": 121,
+  "reviewedArticles": 122,
   "changes": [
     {
       "id": "openai-chatgpt-agent-ile-gorevleri-tek-akista-topluyor",
@@ -437,9 +437,9 @@
       "oldTitle": "Akıllı evde uyumluluk: Matter, köprü ve gerçek maliyet",
       "oldSummary": "Yeni standartlar işe yarar; ancak evdeki eski priz ve ampul köprü ister.",
       "title": "Akıllı evde Matter ve cihaz uyumluluğu",
-      "summary": "Matter ve Thread desteği tek başına bütün akıllı ev cihazlarını uyumlu hâle getirmiyor. Makale; köprü ihtiyacı, mevcut Wi-Fi ağı ve internet kesildiğinde cihazların çalışmasını ele alıyor.",
+      "summary": "Matter ürünü seçerken Wi-Fi ve Thread bağlantısını, kontrol merkezini, IPv6 gereksinimini ve kullanacağınız özellikleri birlikte kontrol edin.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "fea4855baa2fa5e0d8120a3a830cba025b54a112ba23354266b00f4ab783592a"
+      "reviewedBodySha256": "c99bb2b0ece9eae1a32c3594617aabe4f96441b08232462267180e8808a7de8c"
     },
     {
       "id": "android-telefonlarda-dosya-paylasimi-daha-kolay-hale-geliyor",
@@ -457,9 +457,9 @@
       "oldTitle": "API seçimi: gecikme, kota ve hata bütçesi",
       "oldSummary": "Demo milisaniyesi, fatura günündeki p95 değildir.",
       "title": "API seçerken gecikme, kota ve güvenilirlik",
-      "summary": "API hizmetlerinde p95 gecikmesi, kota ve hata oranı birlikte değerlendiriliyor. 429/5xx hataları, yeniden deneme, webhook imzaları ve aynı işlemin iki kez yürütülmesini önleme yazının başlıkları.",
+      "summary": "API testlerinde gecikme kaydı, geçici hız sınırı, kalıcı kota, yeniden deneme bütçesi ve sonucu belirsiz işlemler için ayrı kontrol adımları.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "b0484c3e6561a8092537334e04759f70033d5c3e8da4f5fb1df1578a848cd946"
+      "reviewedBodySha256": "02235f63edb561910ae456e1292999e8ff1a0b41aa39fafb0b7a549d0f0d581c"
     },
     {
       "id": "bagimsiz-oyunlar-yaratici-fikirleriyle-one-cikiyor",
@@ -507,9 +507,9 @@
       "oldTitle": "Bulut depolama paketi seçimi: fotoğraf, yedek, paylaşım",
       "oldSummary": "GB sayısı, aile fotoğrafı ile iş yedeğini aynı kutuya koymaz.",
       "title": "Bulut depolama paketi seçerken nelere bakılmalı?",
-      "summary": "Bulut depolamada fotoğraf yükleme, bilgisayar yedeği ve klasör paylaşımı farklı ihtiyaçlar oluşturuyor. Otomatik yüklenen klasörler, aile üyelerinin silme yetkisi ve dosyaları geri indirme ele alınıyor.",
+      "summary": "Depolama kotasının hangi hizmetlerde kullanıldığını inceleme, yedek ve eşitlemeyi ayırma, paket koşullarını karşılaştırma ve örnek dosyayla geri yükleme kontrolü.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "1f4ba7728f824bb0f0a1dca8d5e4e6a4302f6182a738a2298c7626cc8f459454"
+      "reviewedBodySha256": "e3932d1709f8754635624b385027004ce1f7f31c91b54c7e48b726b883173257"
     },
     {
       "id": "bulut-tabanli-calisma-araclari-ekiplerin-is-akisini-degistiriyor",
@@ -527,9 +527,9 @@
       "oldTitle": "Dijital abonelik budama rehberi: hangisi durur, hangisi iner?",
       "oldSummary": "Yeni paket, kullanılmayan eski paketi otomatik iptal etmez.",
       "title": "Dijital abonelikleri düzenleme ve iptal kontrolü",
-      "summary": "Dijital abonelikleri düzenlemek için banka ekstresindeki tekrarlayan ödemeler ile gerçek kullanım karşılaştırılıyor. Deneme bitişleri, yıllık ödeme ve aile planlarının toplam maliyeti ele alınıyor.",
+      "summary": "Ödemeyi alan platformu bulma, Google Play veya Apple üzerinden iptal etme ve yenileme sonucunu kaydetme adımları; iptal ile geri ödeme ayrımı.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "7dff7a5bf65dcecf3f336e060375e3ccf3cab436ddc5fd12423ed9b062d9e65b"
+      "reviewedBodySha256": "fcb98c8f4a3f5cedbcab101c056e2578d6429c2dba1cf5591a7cbae425629bb4"
     },
     {
       "id": "donanim-pazarinda-fiyat-ve-performans-dengesi-degisiyor",
@@ -707,9 +707,9 @@
       "oldTitle": "Mobil uygulamada performans: ilk açılış, ısınma, ağ",
       "oldSummary": "Yeni framework, soğuk açılışı tek başına düzeltmez.",
       "title": "Mobil uygulamalarda açılış ve çalışma performansı",
-      "summary": "Mobil uygulamada soğuk açılış, kare süresi ve ağ istekleri performansı etkiliyor. SDK’ları erteleme, doğru boyutlu görseller ve gerçek orta segment cihazla ölçüm örnekleri anlatılıyor.",
+      "summary": "Android uygulamasının açılışını aynı cihaz ve koşullarda karşılaştırma, ilk ekran işlerini ayırma ve sonuçları Android vitals ile değerlendirme akışı.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "3cbb8959d2a5d3031d034bb384be61ec7be007b9e36fe207603e7f71be32cb67"
+      "reviewedBodySha256": "ba2c49babd8767b007e62fe671c4a55404d8e71a574b2f875a0da2147a1b3538"
     },
     {
       "id": "mobil-uygulamalarda-yapay-zeka-destekli-yeni-donem-basladi",
@@ -727,9 +727,9 @@
       "oldTitle": "Ofis bilgisayarı: sessizlik, port, yönetim, gürültü",
       "oldSummary": "RGB kasa, muhasebe masasında gürültü ve toz üretir.",
       "title": "Ofis bilgisayarı seçerken performans ve bağlantılar",
-      "summary": "Ofis bilgisayarında çift ekran bağlantısı, sessizlik, güvenlik özellikleri ve servis desteği öne çıkıyor. Toplu alımda aynı model ve sistem imajı kullanmanın bakım üzerindeki etkisi açıklanıyor.",
+      "summary": "İş yükü ve bağlantı listesi hazırlama, iki bilgisayar teklifini aynı yapılandırmayla karşılaştırma ve teslimde uygulanacak kabul denemesi.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "035197b06d5031c162b912b453bccc9562592edff20af70bf88d4cbe7af2ca9d"
+      "reviewedBodySha256": "251604d872cb991513e57d94e2ebd8f993f4b8b7e1b21584c048d55e4f24ec2f"
     },
     {
       "id": "orta-segment-telefonlarda-fiyat-performans-yarisi-buyuyor",
@@ -867,9 +867,9 @@
       "oldTitle": "Windows’ta yavaşlık: başlangıç, disk, ısınma",
       "oldSummary": "Tema ve ‘oyun modu’, dolu diski ve tozlu fanı düzeltmez.",
       "title": "Windows bilgisayarda yavaşlama nedenleri nasıl bulunur?",
-      "summary": "Windows’ta yavaşlama başlangıç uygulamaları, dolu disk ve ısınma üzerinden inceleniyor. Görev Yöneticisi, güç planı, üretici sürücüleri ve zararlı yazılım taraması yazının somut adımları.",
+      "summary": "Görev Yöneticisi, başlangıç uygulamaları ve depolama ekranıyla Windows yavaşlığını adım adım inceleyin; her değişikliğin sonucunu aynı işle karşılaştırın.",
       "summarySource": "article-text",
-      "reviewedBodySha256": "a017d65565a5813aabd83bac2784accc5ea872485da09f0c198f18ce33148eaf"
+      "reviewedBodySha256": "ab679cded00977eaafdb97b08df1fd6246c752973ec0a46bd370cb0a6c483edd"
     },
     {
       "id": "yapay-zeka-araclari-is-dunyasinda-yeni-verimlilik-donemi-baslatti",
@@ -1210,6 +1210,16 @@
       "summary": "Samsung’un 8 Temmuz tarihli daveti, 22 Temmuz’da Londra’da yapılacak etkinliği ve canlı yayın kanallarını duyuruyordu; teknik özellikler açıklanmamıştı.",
       "summarySource": "article-text",
       "reviewedBodySha256": "44ed300a5315463939abc705ae3e1ee8d249acdc0008f2b4dfdcf7345e47873a"
+    },
+    {
+      "id": "cihaz-ici-yapay-zeka-ajanlari-telefon-ve-bilgisayarlarda-yeni-donemi-aciyor",
+      "originalDate": "2026-07-02",
+      "oldTitle": "Cihaz içi yapay zekâ ajanları telefon ve bilgisayarlarda yeni dönemi açıyor",
+      "oldSummary": "Qualcomm ve Hugging Face iş birliği, yapay zekâ ajanlarının cihaz ve bulut arasında çalışan hibrit yapılara taşındığını gösteriyor.",
+      "title": "Qualcomm ve Hugging Face cihaz-bulut yapay zekâ işbirliğini genişletti",
+      "summary": "24 Haziran 2026 duyurusu; model kurulumu, Dragonfly veri merkezleri ve cihaz-bulut arasında ajan tabanlı iş dağıtımı için planlanan çalışmaları açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "c239a8fd2f2bcc491b4a3ef3a0f2fbb1ab4107bb4106a6fd94d295d1a31086f4"
     }
   ],
   "summaryReview": "Summaries manually rewritten from the article bodies; no generic guide descriptions."

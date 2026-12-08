@@ -66,6 +66,8 @@ for slug, row in reviews.items():
     text, count = re.subn(r'(<div class="article-text">).*?(</div><aside)', lambda m: m[1] + body + m[2], text, count=1, flags=re.S)
     assert count == 1, slug
     text = re.sub(r'<section class="side-panel"><h2>Bu yazıda</h2>.*?</section>', lambda m: '<section class="side-panel"><h2>Bu yazıda</h2>' + toc + '</section>', text, count=1, flags=re.S)
+    if row.get('kind') in {'Haber', 'Rehber', 'Yorum'}:
+        text = re.sub(r'(<header class="article-intro">).*?(</header>)', lambda m: re.sub(r'<span>(?:Haber|Rehber|Yorum)</span>', '<span>'+row['kind']+'</span>', m[0]), text, count=1, flags=re.S)
     words = len(re.sub('<[^>]*>', ' ', body).split())
     text = re.sub(r'<span>\d+ dk okuma</span>', f'<span>{max(1, math.ceil(words / 180))} dk okuma</span>', text, count=1)
     article_path.write_text(text, 'utf-8')

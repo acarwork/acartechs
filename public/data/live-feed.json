@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:29:40+03:00",
+  "updatedAt": "2026-12-08T22:08:54+03:00",
   "items": [
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -278,13 +278,13 @@
     },
     {
       "id": "cihaz-ici-yapay-zeka-ajanlari-telefon-ve-bilgisayarlarda-yeni-donemi-aciyor",
-      "title": "Cihaz içi yapay zekâ ajanları telefon ve bilgisayarlarda yeni dönemi açıyor",
+      "title": "Qualcomm ve Hugging Face cihaz-bulut yapay zekâ işbirliğini genişletti",
       "url": "/cihaz-ici-yapay-zeka-ajanlari-telefon-ve-bilgisayarlarda-yeni-donemi-aciyor/",
       "category": "yapay-zeka",
       "categoryLabel": "Yapay Zeka",
       "date": "2026-07-02",
       "iso": "2026-07-02T12:00:00+03:00",
-      "excerpt": "Qualcomm ve Hugging Face iş birliği, yapay zekâ ajanlarının cihaz ve bulut arasında çalışan hibrit yapılara taşındığını gösteriyor.",
+      "excerpt": "24 Haziran 2026 duyurusu; model kurulumu, Dragonfly veri merkezleri ve cihaz-bulut arasında ajan tabanlı iş dağıtımı için planlanan çalışmaları açıklıyor.",
       "image": "/wp-content/uploads/2026/07/cihaz-ici-yapay-zeka-ajanlari-telefon-ve-bilgisayarlarda-yeni-donemi-aciyor.jpg"
     },
     {
@@ -779,7 +779,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Matter ve Thread desteği tek başına bütün akıllı ev cihazlarını uyumlu hâle getirmiyor. Makale; köprü ihtiyacı, mevcut Wi-Fi ağı ve internet kesildiğinde cihazların çalışmasını ele alıyor.",
+      "excerpt": "Matter ürünü seçerken Wi-Fi ve Thread bağlantısını, kontrol merkezini, IPv6 gereksinimini ve kullanacağınız özellikleri birlikte kontrol edin.",
       "image": ""
     },
     {
@@ -801,7 +801,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "API hizmetlerinde p95 gecikmesi, kota ve hata oranı birlikte değerlendiriliyor. 429/5xx hataları, yeniden deneme, webhook imzaları ve aynı işlemin iki kez yürütülmesini önleme yazının başlıkları.",
+      "excerpt": "API testlerinde gecikme kaydı, geçici hız sınırı, kalıcı kota, yeniden deneme bütçesi ve sonucu belirsiz işlemler için ayrı kontrol adımları.",
       "image": ""
     },
     {
@@ -856,7 +856,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Bulut depolamada fotoğraf yükleme, bilgisayar yedeği ve klasör paylaşımı farklı ihtiyaçlar oluşturuyor. Otomatik yüklenen klasörler, aile üyelerinin silme yetkisi ve dosyaları geri indirme ele alınıyor.",
+      "excerpt": "Depolama kotasının hangi hizmetlerde kullanıldığını inceleme, yedek ve eşitlemeyi ayırma, paket koşullarını karşılaştırma ve örnek dosyayla geri yükleme kontrolü.",
       "image": ""
     },
     {
@@ -878,7 +878,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Dijital abonelikleri düzenlemek için banka ekstresindeki tekrarlayan ödemeler ile gerçek kullanım karşılaştırılıyor. Deneme bitişleri, yıllık ödeme ve aile planlarının toplam maliyeti ele alınıyor.",
+      "excerpt": "Ödemeyi alan platformu bulma, Google Play veya Apple üzerinden iptal etme ve yenileme sonucunu kaydetme adımları; iptal ile geri ödeme ayrımı.",
       "image": ""
     },
     {
@@ -1076,7 +1076,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Mobil uygulamada soğuk açılış, kare süresi ve ağ istekleri performansı etkiliyor. SDK’ları erteleme, doğru boyutlu görseller ve gerçek orta segment cihazla ölçüm örnekleri anlatılıyor.",
+      "excerpt": "Android uygulamasının açılışını aynı cihaz ve koşullarda karşılaştırma, ilk ekran işlerini ayırma ve sonuçları Android vitals ile değerlendirme akışı.",
       "image": ""
     },
     {
@@ -1098,7 +1098,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Ofis bilgisayarında çift ekran bağlantısı, sessizlik, güvenlik özellikleri ve servis desteği öne çıkıyor. Toplu alımda aynı model ve sistem imajı kullanmanın bakım üzerindeki etkisi açıklanıyor.",
+      "excerpt": "İş yükü ve bağlantı listesi hazırlama, iki bilgisayar teklifini aynı yapılandırmayla karşılaştırma ve teslimde uygulanacak kabul denemesi.",
       "image": ""
     },
     {
@@ -1252,7 +1252,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Windows’ta yavaşlama başlangıç uygulamaları, dolu disk ve ısınma üzerinden inceleniyor. Görev Yöneticisi, güç planı, üretici sürücüleri ve zararlı yazılım taraması yazının somut adımları.",
+      "excerpt": "Görev Yöneticisi, başlangıç uygulamaları ve depolama ekranıyla Windows yavaşlığını adım adım inceleyin; her değişikliğin sonucunu aynı işle karşılaştırın.",
       "image": ""
     },
     {
