@@ -44,7 +44,11 @@ def main():
  assets=['assets/magazine/site.js','assets/magazine/site.css','assets/magazine/tools.js','assets/magazine/tools.css','assets/magazine/office-export.js','assets/magazine/chrome-ram-guide.webp','assets/magazine/windows-storage-guide.webp']
  for asset in assets:
   try:
-   status,data=fetch(BASE+'/'+asset);assert hashlib.sha256(data).digest()==hashlib.sha256((PUBLIC/asset).read_bytes()).digest(),(asset,'deployed content differs')
+   status,data=fetch(BASE+'/'+asset);expected=(PUBLIC/asset).read_bytes()
+   # Git uses CRLF in this Windows checkout and LF in Cloudflare's Linux build.
+   if Path(asset).suffix in {'.js','.css'}:
+    data=data.replace(b'\r\n',b'\n');expected=expected.replace(b'\r\n',b'\n')
+   assert hashlib.sha256(data).digest()==hashlib.sha256(expected).digest(),(asset,'deployed content differs')
   except Exception as e:errors.append({'asset':asset,'error':str(e)})
  try:
   _,data=fetch(BASE+'/data/live-feed.json');assert json.loads(data)['items']==json.loads((PUBLIC/'data/live-feed.json').read_text('utf-8'))['items'],'live search index drift'
