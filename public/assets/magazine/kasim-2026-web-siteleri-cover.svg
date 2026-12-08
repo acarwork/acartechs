@@ -1,1 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750"><defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#071524"/><stop offset="1" stop-color="#123b5a"/></linearGradient><linearGradient id="a" x2="1"><stop stop-color="#1684dc"/><stop offset="1" stop-color="#5ce0ce"/></linearGradient></defs><rect width="1200" height="750" rx="24" fill="url(#b)"/><g opacity=".12" stroke="#9ac7e8"><path d="M0 130H1200M0 260H1200M0 390H1200M0 520H1200M0 650H1200"/><path d="M120 0V750M240 0V750M360 0V750M480 0V750M600 0V750M720 0V750M840 0V750M960 0V750M1080 0V750"/></g><rect x="68" y="65" width="10" height="45" rx="5" fill="url(#a)"/><text x="100" y="96" fill="#b5d7ee" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="4">DİJİTAL TRAFİK RAPORU · KASIM 2026</text><text x="68" y="188" fill="#fff" font-family="Arial,sans-serif" font-size="61" font-weight="800">Web’in ziyaret</text><text x="68" y="258" fill="#fff" font-family="Arial,sans-serif" font-size="61" font-weight="800">haritası</text><text x="70" y="304" fill="#a9c3d8" font-family="Arial,sans-serif" font-size="25">Türkiye ve dünyada öne çıkan alan adları</text><rect x="68" y="374" width="500" height="300" rx="22" fill="#10243a" stroke="#29455f" stroke-width="2"/><rect x="596" y="374" width="536" height="300" rx="22" fill="#10243a" stroke="#29455f" stroke-width="2"/><text x="100" y="423" fill="#83c4f6" font-family="Arial,sans-serif" font-size="18" font-weight="700">DÜNYA GENELİ</text><text x="628" y="423" fill="#73dfcb" font-family="Arial,sans-serif" font-size="18" font-weight="700">TÜRKİYE</text><g font-family="Arial,sans-serif" font-weight="700" font-size="27" fill="#fff"><text x="106" y="482">01</text><text x="174" y="482">google.com</text><text x="106" y="536">02</text><text x="174" y="536">youtube.com</text><text x="106" y="590">03</text><text x="174" y="590">facebook.com</text><text x="634" y="482">01</text><text x="702" y="482">google.com</text><text x="634" y="536">02</text><text x="702" y="536">youtube.com</text><text x="634" y="590">03</text><text x="702" y="590">instagram.com</text></g><path d="M100 505H520M100 559H520M628 505H1100M628 559H1100" stroke="#29455f"/><text x="102" y="638" fill="#a9c3d8" font-family="Arial,sans-serif" font-size="17">#4 Instagram · #5 ChatGPT</text><text x="630" y="638" fill="#a9c3d8" font-family="Arial,sans-serif" font-size="17">#4 X · #5 WhatsApp</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title desc">
+  <title id="title">Kasım 2026’da en çok ziyaret edilen siteler</title>
+  <desc id="desc">Dünya ve Türkiye’de ilk beş sıradaki web sitelerinin karşılaştırması. Her iki listede de Google ve YouTube ilk iki sırada.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071827"/>
+      <stop offset="1" stop-color="#102d46"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#56b9ff"/>
+      <stop offset="1" stop-color="#61ddc6"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#168ed0" stop-opacity=".2"/>
+      <stop offset="1" stop-color="#168ed0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" rx="24" fill="url(#background)"/>
+  <circle cx="1050" cy="80" r="280" fill="url(#glow)"/>
+  <path d="M60 56h38" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <text x="112" y="63" fill="#a9c8dd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2.5">ACARTECHS  /  DİJİTAL RAPOR</text>
+  <text x="1110" y="63" text-anchor="end" fill="#a9c8dd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="1.5">KASIM 2026</text>
+  <path d="M60 88h1080" stroke="#28445a" stroke-width="1"/>
+  <text x="60" y="155" fill="#fff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="48" font-weight="750">Web’in ziyaret haritası</text>
+  <text x="62" y="195" fill="#b9ccda" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="20">Türkiye ve dünya genelinde en çok ziyaret edilen alan adları</text>
+  <rect x="60" y="238" width="1080" height="54" rx="12" fill="#173951" stroke="#315a72"/>
+  <circle cx="88" cy="265" r="6" fill="#61ddc6"/>
+  <text x="108" y="272" fill="#e1f2fb" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17" font-weight="600">Google ve YouTube iki listede de ilk iki sırada</text>
+  <text x="1110" y="272" text-anchor="end" fill="#93abc0" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">İLK 5 · TÜM KATEGORİLER</text>
+
+  <rect x="60" y="320" width="520" height="372" rx="18" fill="#0d2236" stroke="#29465d" stroke-width="1.5"/>
+  <rect x="620" y="320" width="520" height="372" rx="18" fill="#0d2236" stroke="#29465d" stroke-width="1.5"/>
+  <text x="88" y="360" fill="#78c5ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">DÜNYA GENELİ</text>
+  <text x="648" y="360" fill="#68dfc7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="1.5">TÜRKİYE</text>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <circle cx="105" cy="408" r="18" fill="#143e59"/><text x="105" y="414" text-anchor="middle" fill="#9bd8ff" font-size="13" font-weight="700">01</text><text x="143" y="415" fill="#fff" font-size="20" font-weight="700">google.com</text>
+    <path d="M88 440h464" stroke="#294155"/>
+    <circle cx="105" cy="461" r="18" fill="#143e59"/><text x="105" y="467" text-anchor="middle" fill="#9bd8ff" font-size="13" font-weight="700">02</text><text x="143" y="468" fill="#fff" font-size="20" font-weight="700">youtube.com</text>
+    <path d="M88 493h464" stroke="#294155"/>
+    <circle cx="105" cy="514" r="18" fill="#143e59"/><text x="105" y="520" text-anchor="middle" fill="#9bd8ff" font-size="13" font-weight="700">03</text><text x="143" y="521" fill="#e5edf4" font-size="19" font-weight="600">facebook.com</text>
+    <path d="M88 546h464" stroke="#294155"/>
+    <circle cx="105" cy="567" r="18" fill="#143e59"/><text x="105" y="573" text-anchor="middle" fill="#9bd8ff" font-size="13" font-weight="700">04</text><text x="143" y="574" fill="#e5edf4" font-size="19" font-weight="600">instagram.com</text>
+    <path d="M88 599h464" stroke="#294155"/>
+    <circle cx="105" cy="620" r="18" fill="#143e59"/><text x="105" y="626" text-anchor="middle" fill="#9bd8ff" font-size="13" font-weight="700">05</text><text x="143" y="627" fill="#e5edf4" font-size="19" font-weight="600">chatgpt.com</text>
+
+    <circle cx="665" cy="408" r="18" fill="#17463f"/><text x="665" y="414" text-anchor="middle" fill="#8ef0dc" font-size="13" font-weight="700">01</text><text x="703" y="415" fill="#fff" font-size="20" font-weight="700">google.com</text>
+    <path d="M648 440h464" stroke="#294155"/>
+    <circle cx="665" cy="461" r="18" fill="#17463f"/><text x="665" y="467" text-anchor="middle" fill="#8ef0dc" font-size="13" font-weight="700">02</text><text x="703" y="468" fill="#fff" font-size="20" font-weight="700">youtube.com</text>
+    <path d="M648 493h464" stroke="#294155"/>
+    <circle cx="665" cy="514" r="18" fill="#17463f"/><text x="665" y="520" text-anchor="middle" fill="#8ef0dc" font-size="13" font-weight="700">03</text><text x="703" y="521" fill="#e5edf4" font-size="19" font-weight="600">instagram.com</text>
+    <path d="M648 546h464" stroke="#294155"/>
+    <circle cx="665" cy="567" r="18" fill="#17463f"/><text x="665" y="573" text-anchor="middle" fill="#8ef0dc" font-size="13" font-weight="700">04</text><text x="703" y="574" fill="#e5edf4" font-size="19" font-weight="600">x.com</text>
+    <path d="M648 599h464" stroke="#294155"/>
+    <circle cx="665" cy="620" r="18" fill="#17463f"/><text x="665" y="626" text-anchor="middle" fill="#8ef0dc" font-size="13" font-weight="700">05</text><text x="703" y="627" fill="#e5edf4" font-size="19" font-weight="600">whatsapp.com</text>
+  </g>
+</svg>
