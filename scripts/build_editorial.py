@@ -213,7 +213,7 @@ def update_sitemap():
     index.write_text(text,encoding='utf-8')
 
 def main():
-    build_art();save('assets/editorial/site.css',CSS+'\n.at-toc>strong{display:block}\n');save('assets/editorial/site.js',JS)
+    build_art();save('assets/editorial/site.css',CSS+'\n.at-toc>strong{display:block}\n.at-article-cover{object-fit:contain}\n');save('assets/editorial/site.js',JS)
     build_articles();build_home()
     build_index('rehberler','Daha iyi kullanmak için.','Bir sorunu çözmek, bir seçimi netleştirmek veya bir uygulamayı tanımak için hazırlanan rehberler.',ARTICLES,True)
     build_index('uygulama-notlari','Uygulamanın içinden notlar.','Kendi geliştirdiğimiz araçların özellikleri, kullanım adımları ve bilinen sınırları. Ürün ilişkisini açıkça belirtiyoruz.',[a for a in ARTICLES if a['kind']=='uygulama'])
