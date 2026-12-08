@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:01:01+03:00",
+  "updatedAt": "2026-12-08T18:28:00+03:00",
   "items": [
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -20,7 +20,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
-      "excerpt": "Chrome Görev Yöneticisi, arka plan sekmeleri ve uzantılar üzerinden bellek tüketiminin nedenini araştırmak için adım adım kontroller.",
+      "excerpt": "Chrome’un Bellek Tasarrufu, bekleyen sekmeleri devre dışı bırakabiliyor. Yazı, etkin işleri ve uzantıları ayrı ayrı deneyerek bellek tüketiminin kaynağını bulmayı anlatıyor.",
       "image": "/assets/magazine/chrome-ram-guide.webp"
     },
     {
@@ -42,7 +42,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
-      "excerpt": "Depolama dağılımı, geçici dosyalar, indirilenler ve bulut dosyalarını kontrol ederek hangi verilerin yer kapladığını belirleme rehberi.",
+      "excerpt": "Windows’un Depolama ekranından geçici dosyaları, indirilenleri ve bulut dosyalarını ayırmak mümkün. Temizlik önerileri ve Depolama Algısı kullanılırken korunması gereken dosyalar açıklanıyor.",
       "image": "/assets/magazine/windows-storage-guide.webp"
     },
     {
@@ -86,7 +86,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-07-29",
       "iso": "2026-07-29T12:00:00+03:00",
-      "excerpt": "Avrupa Komisyonunun yapay zekâ ve siber güvenlik konulu planında ele alınan riskler ile şirketlerin hazırlık sürecine ilişkin başlıklar.",
+      "excerpt": "Avrupa Komisyonunun planı; yapay zekâ modellerinin güvenlik testlerini, kritik altyapıların dayanıklılığını ve açık kaynak yazılımlardaki açıkların tespitini birlikte ele alıyor.",
       "image": "/wp-content/uploads/2026/07/ab-ai-siber-guvenlik-eylem-plani.png"
     },
     {
@@ -97,7 +97,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-07-21",
       "iso": "2026-07-21T12:00:00+03:00",
-      "excerpt": "ChatGPT agent’ın araştırma ve işlem adımlarını bir araya getiren çalışma biçimi; kullanıcı onayı ve sonuç kontrolünün önemi.",
+      "excerpt": "ChatGPT agent, web araştırması ve çok adımlı işleri aynı akışta yürütebiliyor. Hesap erişimi, veri paylaşımı ve dış sistemlerdeki işlemlerde kullanıcı kontrolü öne çıkıyor.",
       "image": "/wp-content/uploads/2026/06/chatgpt-openai-yapay-zeka-asistani.png"
     },
     {
@@ -108,7 +108,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-07-21",
       "iso": "2026-07-21T12:00:00+03:00",
-      "excerpt": "Yeni Xbox oyunlarını platform desteği, çıkış tarihi, depolama ihtiyacı ve oynama süresine göre değerlendirme rehberi.",
+      "excerpt": "Xbox Wire’ın 20–24 Temmuz listesi Xbox konsolları, PC ve Game Pass oyunlarını bir araya getiriyor. Yazıda cihaz desteği, satın alma ve abonelik erişimi arasındaki farklar açıklanıyor.",
       "image": "/wp-content/uploads/2026/07/xbox-next-week-july-20-24-2026.jpg"
     },
     {
@@ -141,7 +141,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-07-13",
       "iso": "2026-07-13T12:00:00+03:00",
-      "excerpt": "Copilot Cowork’ün kurumsal görevlerdeki kullanımını, veri erişimi ve çalışanların süreçleri kontrol etmesi açısından ele alıyoruz.",
+      "excerpt": "Microsoft Copilot Cowork; dosya karşılaştırma, tablo düzenleme ve rapor hazırlama gibi işleri bulutta sürdürüyor. Kurum yöneticileri erişimi ve kullanım harcamalarını denetleyebiliyor.",
       "image": "/wp-content/uploads/2026/07/microsoft-copilot-cowork-genel-kullanim.webp"
     },
     {
@@ -207,7 +207,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-07-10",
       "iso": "2026-07-10T12:00:00+03:00",
-      "excerpt": "Abonelik katmanı, desteklenen cihazlar ve katalogdan ayrılma tarihleri, Game Pass oyunlarını seçerken dikkate alınması gereken başlıklar arasında.",
+      "excerpt": "Temmuz Game Pass yazısında Gears of War: Reloaded, The Planet Crafter, Tony Hawk’s Pro Skater 1+2 ve Palworld 1.0 ele alınıyor. Oyunların türü, seans süresi ve abonelik kapsamı karşılaştırılıyor.",
       "image": "/wp-content/uploads/2026/07/xbox-game-pass-temmuz-2026.jpg"
     },
     {
@@ -273,7 +273,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-07-04",
       "iso": "2026-07-04T12:00:00+03:00",
-      "excerpt": "Xbox’ın bağımsız oyun seçkisini tür, demo, oyun süresi ve erişim seçenekleri üzerinden değerlendirmek için temel bilgiler.",
+      "excerpt": "Xbox’ın temmuz Indie Selects seçkisi bağımsız yapımları öne çıkarıyor. Yazı; demo, erken erişim, oyun türü ve oynama süresinin seçimdeki etkisini açıklıyor.",
       "image": "/wp-content/uploads/2026/07/IndieSelects_July2026_Laurel_Wire-95ba9d698f0d81336d6b.jpg"
     },
     {
@@ -328,7 +328,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-07-02",
       "iso": "2026-07-02T12:00:00+03:00",
-      "excerpt": "IMEI kayıt işlemlerini değerlendirirken cihaz bilgisi, başvuru koşulları ve güncel resmî ücretin kontrol edilmesi gereken noktalar.",
+      "excerpt": "Yolcu beraberinde getirilen telefonların IMEI kaydı e-Devlet üzerinden yapılıyor. Başvuruda cihaz numarası, kayıt sahibi ve ödeme bilgilerinin eşleşmesi; ücret ve sürelerin kontrolü gerekiyor.",
       "image": "/wp-content/uploads/2026/07/imei-edvlet-2026-cover-1.jpg"
     },
     {
@@ -339,7 +339,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-30",
       "iso": "2026-06-30T12:00:00+03:00",
-      "excerpt": "Kullanıcı adıyla iletişim kurma, hesap görünürlüğü ve telefon numarasının paylaşılmasıyla ilgili ayarlara genel bakış.",
+      "excerpt": "WhatsApp kullanıcı adı rezervasyonu, ilk iletişimde telefon numarası paylaşımını azaltmayı hedefliyor. Tam kullanıcı adı ve isteğe bağlı anahtar kullanımı, hesap görünürlüğüyle birlikte anlatılıyor.",
       "image": "/wp-content/uploads/2026/06/whatsapp-kullanici-adi-rezervasyonu.jpg"
     },
     {
@@ -350,7 +350,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-29",
       "iso": "2026-06-29T12:00:00+03:00",
-      "excerpt": "Android’in resmî geliştirici duyurularını sürüm kanalı, cihaz desteği ve projeye etkisi açısından değerlendirme rehberi.",
+      "excerpt": "Android Developers duyuruları Studio ve SDK, Play politikaları ve cihaz güvenliği olarak ayrılıyor. Yazı, önizleme sürümleriyle kararlı sürümlerin farklı takvimlerde ilerlediğini açıklıyor.",
       "image": "/wp-content/uploads/2026/06/android-developers-2.png"
     },
     {
@@ -361,7 +361,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-29",
       "iso": "2026-06-29T12:00:00+03:00",
-      "excerpt": "Ayrı çalışma dizinleriyle birden fazla dal üzerinde çalışmanın mantığı ve grafik arayüz ile komut satırı arasındaki iş bölümü.",
+      "excerpt": "GitHub Desktop 3.6’daki worktree desteği aynı deponun farklı dallarını ayrı dizinlerde açıyor. Copilot entegrasyonu, commit taslakları ve paralel çalışmanın disk ihtiyacı da yazıda yer alıyor.",
       "image": "/wp-content/uploads/2026/06/Worktrees_Social_Unfurl_Centered.jpg"
     },
     {
@@ -372,7 +372,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-29",
       "iso": "2026-06-29T12:00:00+03:00",
-      "excerpt": "Portföy görünümü, fiyat grafikleri ve veri güncelliği üzerinden Google Finance’ın takip amaçlı kullanımını ele alıyoruz.",
+      "excerpt": "Google Finance güncellemesi izleme listesi, haber ve portföy verilerini bir araya getiriyor. Yazı, fiyat takibiyle işlem yapmanın farkını ve hesap güvenliğinde dikkat edilecek ayarları açıklıyor.",
       "image": "/wp-content/uploads/2026/06/Google_Finance_blog_image_June_2026.width-1300.png"
     },
     {
@@ -383,7 +383,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Geliştirici kimliği, uygulama paketleri ve dağıtım kapsamıyla ilgili doğrulama adımlarını anlamak için temel noktalar.",
+      "excerpt": "Android geliştirici doğrulamasında kimlik ve paket sahipliği kontrolü öne çıkıyor. Makale, sınırlı dağıtımla geniş uygulama dağıtımının farklı doğrulama ihtiyaçlarını ele alıyor.",
       "image": "/wp-content/uploads/2026/06/android-developers.png"
     },
     {
@@ -394,7 +394,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Birden fazla adımdan oluşan iş akışlarında hata sonrası telafi mantığı; sipariş ve ödeme süreçlerinde dikkat edilecek noktalar.",
+      "excerpt": "Cloudflare Workflows’ta saga desteği, başarısız bir adımın ardından önceki işlemleri telafi etmeye dayanıyor. Stok, ödeme ve kargo örneğinde iade, yeniden deneme ve işlem kayıtları açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/How_we_built_saga_rollbacks_for_Cloudflare_Workflows-OG.png"
     },
     {
@@ -405,7 +405,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Yapımın fragmanını, yaş sınıflandırmasını ve bölgesel erişimini kontrol ederek aile için uygunluğunu değerlendirme rehberi.",
+      "excerpt": "Disney Plus’ın The Doomies fragmanı ve yayın duyurusu ele alınıyor. Yazı, yapımın dil seçenekleri ve yaş sınıflandırmasıyla fragmanın verdiği izlenimi ayrı değerlendirmek gerektiğini belirtiyor.",
       "image": "/wp-content/uploads/2026/06/177556_101_432_215e4f16.jpeg"
     },
     {
@@ -416,7 +416,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Uzatılmış güvenlik güncellemelerinin kapsamı, cihaz uyumluluğu ve işletim sistemi geçişine hazırlanırken yapılacak kontroller.",
+      "excerpt": "Windows 10 ESU, yeni özelliklerden çok güvenlik güncellemelerine odaklanıyor. Makale, mevcut cihazların Windows 11 uyumluluğunu ve geçiş öncesi yazılım, yedekleme kontrollerini anlatıyor.",
       "image": "/wp-content/uploads/2026/06/windows-10-eos-image.png"
     },
     {
@@ -427,7 +427,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Yeni film ve dizileri tür, bölüm süresi, yaş sınıflandırması ve bölgesel erişim bilgileriyle birlikte inceleme rehberi.",
+      "excerpt": "Netflix’in 19–25 Haziran seçkisinde Color Book, The American Experiment, Voicemails for Isabelle ve Avatar: The Last Airbender yer alıyor. Haftalık yayın önerilerinin Top 10 sıralamasından farkı açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/AAAAQZsT0y7zQ9zJlg1yfEZHzGnkNcN7zfj7ByJG-gMAODjOjPQ23Qt3SqLWIkmOLkTZBkB3qtYEPAFzJACkQ-bFfE0ux2vsTleg0qqfea0IrwfVMv9jLYnNyeCKwv9d8UVgO_a7FX13Ty2OiWF9JK2MOYSYGHw.jpg"
     },
     {
@@ -438,7 +438,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Yapay zekâ ajanlarının görev üstlenmesi, kurumsal verilere erişimi ve sonuçların çalışanlar tarafından kontrol edilmesi üzerine bir değerlendirme.",
+      "excerpt": "OpenAI’nin iş dünyasında ajan kullanımına ilişkin araştırması, yazılım ve bilgi işlerinde tekrarlanan görevlere odaklanıyor. Yazı, taslak süresi ile revizyon ihtiyacının birlikte ölçülmesini öneriyor.",
       "image": "/wp-content/uploads/2026/06/OG_Share_2024-2025-2026__40_-1.png"
     },
     {
@@ -449,7 +449,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-26",
       "iso": "2026-06-26T12:00:00+03:00",
-      "excerpt": "Model, depolama kapasitesi, garanti ve toplam kullanım maliyeti üzerinden konsol seçeneklerini karşılaştırma rehberi.",
+      "excerpt": "Xbox’ın fiyat düzenlemesi yazısında 512 GB ve 1 TB modeller ile 2 TB seçeneğinin durumu ele alınıyor. Depolama kapasitesinin genişletme maliyetine ve satın alma kararına etkisi açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/Bootup_Wire-9c068aa206c9a72d2b1f.png"
     },
     {
@@ -460,7 +460,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Güvenlik, fotoğraf ve dosya paylaşımı özelliklerini değerlendirirken cihaz uyumluluğu ile kademeli dağıtımı kontrol etmek gerekiyor.",
+      "excerpt": "Haziran Android Drop duyurusunda sahte arama uyarıları, Google Photos’ta kıyafet planlama ve iPhone ile fotoğraf paylaşımı öne çıkıyor. Özelliklerin dağıtımı cihaz ve bölgeye göre değişiyor.",
       "image": "/wp-content/uploads/2026/06/1920_x_1080.width-1300.png"
     },
     {
@@ -471,7 +471,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Hata açıklamalarını yorumlama, önerilen kod değişikliklerini inceleme ve düzeltmeleri test ederek doğrulama adımları.",
+      "excerpt": "Android Studio Quail 1, App Quality Insights üzerinden çökme verilerini kodla birlikte inceleyen yapay zekâ desteği sunuyor. Önerilen düzeltmelerin kod incelemesi ve testten geçirilmesi vurgulanıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3501-android-studio-quail-1-yapay-zeka-destekli-hata-analizini-gucl.jpg"
     },
     {
@@ -482,7 +482,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Apple’ın yapay zekâ özelliklerini cihaz modeli, dil, bölge ve kullanılabilirlik bilgileriyle birlikte değerlendirmek için temel noktalar.",
+      "excerpt": "WWDC26 yazısında Siri ve Apple Intelligence’ın uygulamalarla ilişkisi, model ve dil desteği ele alınıyor. Cihazda işlenen verilerle Private Cloud Compute’a aktarılan işlemler arasındaki ayrım açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3502-apple-wwdc26da-siri-ai-ve-yeni-apple-intelligence-donemini-tan.jpg"
     },
     {
@@ -493,7 +493,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Geliştiriciler için fiyat, teklif ve kampanya seçeneklerini planlarken bölgesel kurallar ile uygulama inceleme sürecinin önemi.",
+      "excerpt": "Apple’ın App Store araçları fiyatlandırma, abonelik denemeleri ve kullanıcı edinme çalışmalarına odaklanıyor. Yazıda kampanyaların bölgesel erişimi ve uygulama inceleme koşulları da ele alınıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3503-apple-yeni-app-store-araclariyla-gelistiricilere-daha-fazla-es.jpg"
     },
     {
@@ -504,7 +504,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Sağlıkla ilgili yapay zekâ yanıtlarının sınırları, hassas verilerin korunması ve bilgilerin güvenilir kaynaklarla kontrol edilmesi.",
+      "excerpt": "ChatGPT’nin sağlık yanıtlarında hekim destekli değerlendirme ve model iyileştirmeleri anlatılıyor. Sağlık bilgisini anlamaya yardımcı kullanım ile tanı ve tedavi kararı arasındaki sınır vurgulanıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3496-chatgpt-icin-yeni-saglik-zekasi-guncellemesi-duyuruldu.jpg"
     },
     {
@@ -515,7 +515,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "OAuth kapsamları, erişim belirteçleri ve üçüncü taraf uygulama izinlerini yönetirken dikkat edilecek geliştirme noktaları.",
+      "excerpt": "Cloudflare’ın self-managed OAuth desteği, uygulamaların kullanıcıdan sınırlı izin almasını sağlıyor. Yetki kapsamı, erişimi iptal etme ve istemci sırlarının korunması yazının ana başlıkları.",
       "image": "/wp-content/uploads/2026/06/OG_Share_2024-2025-2026__40_.png"
     },
     {
@@ -526,7 +526,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yeni yapımları ve sezonları bölgesel erişim, yaş sınıflandırması ve izleme süresi bilgileriyle değerlendirme rehberi.",
+      "excerpt": "Disney Plus’ın haziran yazısında Avatar: Fire and Ash prömiyeri öne çıkıyor. Yapımın süresi, yaş sınıflandırması, indirme hakkı ve abonelik seçiminin izleme planına etkisi ele alınıyor.",
       "image": "/wp-content/uploads/2026/06/disney_logo_march_2024_050fef2e.jpg"
     },
     {
@@ -537,7 +537,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Otomatik model seçiminin çalışma biçimi, plan kotaları ve kod paylaşımında kontrol edilmesi gereken hesap ayarları.",
+      "excerpt": "GitHub Copilot’un ücretsiz ve öğrenci planlarında otomatik model seçimine geçiş anlatılıyor. Kullanım kotası, model değişiklikleri ve okul hesabıyla iş kodunun ayrılması öne çıkan konular.",
       "image": "/wp-content/uploads/2026/06/social-v3-improvements.jpg"
     },
     {
@@ -548,7 +548,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yapay zekâ destekli arama yanıtlarını kaynak bağlantıları, yayın tarihi ve asıl belgenin içeriği üzerinden doğrulama adımları.",
+      "excerpt": "Google AI Mode’un Gemini 3.5 Flash’a geçişi, yanıt hızı ve kaynak bağlantıları üzerinden ele alınıyor. Özetlerdeki bilgilerin asıl sayfada tarih ve belgeyle kontrol edilmesi gerektiği belirtiliyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3498-google-arama-ai-mode-icin-gemini-3-5-flash-donemine-gecti.jpg"
     },
     {
@@ -559,7 +559,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Pixel güncellemelerini değerlendirirken desteklenen modelleri, dil seçeneklerini ve özelliklerin dağıtım durumunu kontrol etme rehberi.",
+      "excerpt": "Haziran Pixel Drop; Gemini, ekran kaydı, yapay zekâ video ve müzik araçları, uygulama baloncukları ve ses çevirisini kapsıyor. Model, bölge ve kademeli dağıtım farkları da açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/Month_PD_Thumnail_16_9.width-1300.png"
     },
     {
@@ -570,7 +570,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Oyunun platform, sürüm ve erişim bilgilerini karşılaştırırken resmî çıkış takvimi ile hesap desteğine bakılması gereken noktalar.",
+      "excerpt": "Halo Campaign Evolved yazısında standart ve Premium erişim takvimi, platformlar ve çapraz ilerleme desteği ele alınıyor. Kampanya odaklı yapının farklı oyuncular için ne sunduğu açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3507-halo-campaign-evolved-temmuzda-oyuncularla-bulusmaya-hazirlani.jpg"
     },
     {
@@ -581,7 +581,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Kurumsal yapay zekâ ajanlarının envanteri, erişim yetkileri ve işlem kayıtları üzerinden yönetim ihtiyaçlarını ele alıyoruz.",
+      "excerpt": "Microsoft Agent 365, farklı kaynaklardan gelen kurumsal ajanları tek yerden izlemeye odaklanıyor. Ajan kimlikleri, veri erişimi, işlem kayıtları ve insan onayı yazının temel başlıkları.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3513-microsoft-agent-365-ile-kurumsal-yapay-zeka-ajanlarini-yonetme.jpg"
     },
     {
@@ -592,7 +592,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "İzlenme sıralamalarını tür, bölüm süresi ve kişisel tercihlerle birlikte değerlendirerek izleme listesi oluşturma rehberi.",
+      "excerpt": "Netflix’in 15 Haziran Top 10 yazısında I Will Find You, Maternal Instinct ve Voicemails for Isabelle anılıyor. İzlenme sıralamasıyla kişisel izleme tercihlerinin farkı ele alınıyor.",
       "image": "/wp-content/uploads/2026/06/AAAAQaliRLGP9EBQVK4J_p-WEJag8-KAQgi2p-mTc6kBKcWsARTXYPG-AGm_WJorVPCZ1C9gCEfZvqWGAhyzH3nhgwLYI7KpG03oZeDJK1JeM1W9NMkAvA1TlUaBStomoZxvn6snlvPzmMKsNGTuJkyDaYjeR9U.jpg"
     },
     {
@@ -603,7 +603,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yeni sezon ve filmleri yayın tarihi, bölgesel erişim ve izlemeye ayırabileceğiniz süreye göre takip etmek için öneriler.",
+      "excerpt": "Netflix’in haziran takviminde Voicemails for Isabelle, Office Romance, Sweet Magnolias ve Avatar öne çıkıyor. Aylık yayın takvimi ile Top 10 listesinin farklı bilgiler sunduğu açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/netflix-haziran-2026-guvenli-kapak.jpg"
     },
     {
@@ -614,7 +614,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yeni oyun duyurularını çıkış tarihi, desteklenen konsol ve sürüm bilgileri üzerinden karşılaştırma rehberi.",
+      "excerpt": "Nintendo Direct duyuruları çıkış yılı ve desteklenen konsola göre ayrılıyor. Makale; yeniden yapım, görsel yenileme ve yeniden yayın arasındaki farkları, kayıt aktarımıyla birlikte açıklıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3509-nintendo-direct-switch-2-icin-yeni-oyunlari-ve-klasik-donusler.jpg"
     },
     {
@@ -625,7 +625,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yapay zekâ ajanlarının yayın öncesi senaryolarla değerlendirilmesi ve simülasyon sonuçlarının sınırları üzerine bir açıklama.",
+      "excerpt": "OpenAI Deployment Simulation, araç kullanan ajanları gerçek kullanıma yakın senaryolarda sınamayı amaçlıyor. Yetki aşımı ve istenmeyen davranış testlerinin neden gerekli olduğu anlatılıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3497-openai-model-davranislarini-yayin-oncesi-simule-eden-yeni-yont.jpg"
     },
     {
@@ -636,7 +636,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yapay zekâ entegrasyonu için iş ortağı seçerken veri erişimi, hizmet kapsamı, destek ve sistemden ayrılma koşullarını değerlendirme rehberi.",
+      "excerpt": "OpenAI Partner Network, ChatGPT ve API projelerine danışmanlık ve uygulama desteği sunuyor. Yazı, iş ortağı seçiminde veri bölgesi, ücret, gerçek dosyalarla deneme ve veri iadesine odaklanıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3495-openai-partner-network-ile-yapay-zeka-projelerinde-is-ortagi-d.jpg"
     },
     {
@@ -647,7 +647,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yapay zekâ destekli açık araştırmalarında bulgunun doğrulanması, düzeltmenin hazırlanması ve bağımlılıkların güncellenmesi aşamaları.",
+      "excerpt": "Patch the Planet, açık kaynak güvenliğinde yapay zekâ araştırmasını insan uzman incelemesiyle birleştiriyor. Bulgu doğrulama, sorumlu bildirim ve bağımlılık takibi süreçleri açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/Art_Card__6_.webp"
     },
     {
@@ -658,7 +658,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Özel amaçlı yapay zekâ çiplerini değerlendirirken çıkarım iş yükü, enerji tüketimi ve hizmet maliyeti arasındaki ilişki.",
+      "excerpt": "Jalapeno yazısı, yapay zekâ modellerini eğitmekle yanıt üretmek arasındaki donanım farkını açıklıyor. OpenAI ve Broadcom’un özel çip yaklaşımı enerji, bellek ve çıkarım maliyetiyle ele alınıyor.",
       "image": "/wp-content/uploads/2026/06/openai-broadcom-jalapeno-inference-chip-image.webp"
     },
     {
@@ -669,7 +669,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Katalog oyunlarını desteklenen cihazlar, Extra ve Premium kapsamı, depolama ihtiyacı ve erişim süresi üzerinden değerlendirme rehberi.",
+      "excerpt": "PlayStation Plus’ın haziran yazısında Final Fantasy XVI, Sonic X Shadow Generations, Kingdom Come ve Life is Strange öne çıkıyor. Extra/Premium erişimi ile oyunların farklı oynanış süreleri açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/17e388f35e19282ef852a9221ffd1b75764eb79d.jpg"
     },
     {
@@ -680,7 +680,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Yeni yapımları önceki sezon bilgisi, bölüm süresi ve bölgesel erişim üzerinden değerlendirerek izleme planı oluşturma rehberi.",
+      "excerpt": "Prime Video’nun haziran takviminde The Legend of Vox Machina’nın dördüncü sezonu ve Every Year After anılıyor. Önceki sezonlar, yaş sınıflandırması ve indirme seçenekleri yazıda ele alınıyor.",
       "image": "/wp-content/uploads/2026/06/maxresdefault.jpg"
     },
     {
@@ -691,7 +691,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Saatin sunduğu ölçüm ve eğilim bilgilerini değerlendirirken kullanım koşulları, pil tüketimi ve sağlık özelliklerinin sınırları.",
+      "excerpt": "Galaxy Watch’ın yapay zekâ özellikleri uyku, stres ve sağlık eğilimlerine odaklanıyor. Ölçüm koşulları, düzenli kullanım ve sağlık verisinin gizliliği; tanı koyma sınırından ayrı anlatılıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3504-samsung-galaxy-watch-icin-yapay-zeka-destekli-saglik-ozellikle.jpg"
     },
     {
@@ -702,7 +702,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Telefon, saat ve ev cihazları arasında veri paylaşımı, kullanıcı izinleri ve farklı cihazların birlikte çalışması üzerine bir değerlendirme.",
+      "excerpt": "Samsung’un VivaTech 2026’daki connected care yaklaşımı saat, telefon ve ev cihazlarını birbirine bağlıyor. Sağlık verisinin hangi amaçla saklandığı ve paylaşımın nasıl iptal edildiği ele alınıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3505-samsung-vivatech-2026da-baglantili-bakim-vizyonunu-sergiledi.jpg"
     },
     {
@@ -713,7 +713,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Haftalık çıkış listelerini cihaz desteği, oyun türü ve depolama gereksinimleri üzerinden değerlendirmek için temel kontroller.",
+      "excerpt": "Xbox’ın 22–26 Haziran çıkışları konsol ve PC için aynı listede toplanıyor. Yazı, platform satırını, Game Pass kapsamını ve ayrı satın alma gerektiren oyunları ayırmanın önemini açıklıyor.",
       "image": "/wp-content/uploads/2026/06/nwox-hero-b33ddfe24e03736ef3d7.jpg"
     },
     {
@@ -724,7 +724,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Oyun sunumlarından sonra çıkış aralığı, platform ve abonelik kapsamına ilişkin resmî bilgileri kontrol etme rehberi.",
+      "excerpt": "Xbox Games Showcase duyuruları kesin tarihli oyunlar, geliştirme aşamasındaki projeler ve donanım vaatleri olarak ayrılıyor. Fragmanla tamamlanmış sürümün neden aynı bilgi olmadığı anlatılıyor.",
       "image": "/wp-content/uploads/2026/06/acartechs-web-cover-v2-3506-xbox-games-showcase-2026-oyun-dunyasinda-yeni-duyurularla-tama.jpg"
     },
     {
@@ -735,7 +735,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-24",
       "iso": "2026-06-24T12:00:00+03:00",
-      "excerpt": "Insider programındaki yenilikleri değerlendirirken test kanalı, hesap uygunluğu ve genel sürüme geçiş durumuna bakılması gereken noktalar.",
+      "excerpt": "Xbox Insider’da gamertag, Game Hubs ve istek listesi arayüzleri deneniyor. Değişikliklerin bütün kullanıcılara değil, belirli test grupları ve cihazlara açıldığı açıklanıyor.",
       "image": "/wp-content/uploads/2026/06/0.-Hero-ceb40e54016f914fe2bd-1024x576-1.png"
     },
     {
@@ -746,7 +746,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-23",
       "iso": "2026-06-23T12:00:00+03:00",
-      "excerpt": "ChatGPT’nin metin hazırlama, araştırma, kodlama ve dosya analizi gibi kullanım alanları; özelliklerin erişim koşulları ve yanıtları kontrol etmenin önemi.",
+      "excerpt": "ChatGPT; metin, kod, görsel ve dosyalarla çalışabiliyor. Makale; Canvas, Projects, Deep Research, sesli görüşme ve agent özelliklerinin kullanımını, erişim sınırlarıyla birlikte açıklıyor.",
       "image": "/wp-content/uploads/2026/06/chatgpt-openai-yapay-zeka-asistani.png"
     },
     {
@@ -768,7 +768,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Bir açık kaynak projesini ekibe almadan önce lisansını, bakım durumunu, bağımlılıklarını ve güvenlik bildirimlerini değerlendirme adımları.",
+      "excerpt": "Açık kaynak paketi seçerken LICENSE dosyası, son güncellemeler ve bakım ekibi inceleniyor. Makale, kilit dosyası ve bağımlılık envanterinin ekip içindeki rolünü de açıklıyor.",
       "image": ""
     },
     {
@@ -779,7 +779,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Akıllı ev ürünlerini seçerken Matter desteği, köprü gereksinimi, mevcut cihazlarla uyumluluk ve toplam kurulum maliyeti.",
+      "excerpt": "Matter ve Thread desteği tek başına bütün akıllı ev cihazlarını uyumlu hâle getirmiyor. Makale; köprü ihtiyacı, mevcut Wi-Fi ağı ve internet kesildiğinde cihazların çalışmasını ele alıyor.",
       "image": ""
     },
     {
@@ -790,7 +790,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Yakındaki cihazlarla paylaşım, USB bağlantısı ve bulut bağlantılarını dosya boyutu, izinler ve bağlantı koşulları açısından karşılaştırıyoruz.",
+      "excerpt": "Quick Share’da Wi-Fi, Bluetooth ve görünürlük ayarları dosya aktarımını etkiliyor. Makale, kısa dosyaların yakındaki paylaşımını büyük dosyalarda kablo kullanımıyla karşılaştırıyor.",
       "image": ""
     },
     {
@@ -801,7 +801,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Bir API hizmetini ortalama yanıt süresinin yanında yoğun yük, hata oranı, kullanım kotası ve maliyet üzerinden değerlendirme rehberi.",
+      "excerpt": "API hizmetlerinde p95 gecikmesi, kota ve hata oranı birlikte değerlendiriliyor. 429/5xx hataları, yeniden deneme, webhook imzaları ve aynı işlemin iki kez yürütülmesini önleme yazının başlıkları.",
       "image": ""
     },
     {
@@ -812,7 +812,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Bağımsız oyunları oyun mekaniği, demo, sistem gereksinimleri ve ayırabileceğiniz süreye göre değerlendirmek için öneriler.",
+      "excerpt": "Bağımsız oyunlarda demo, erken erişim ve oyun süresi seçimde belirleyici olabiliyor. Yazı, kısa anlatı ve bulmaca oyunlarını uzun simülasyonlarla karşılaştırıp güncelleme takibine değiniyor.",
       "image": ""
     },
     {
@@ -823,7 +823,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Belgeselleri konu, anlatım biçimi, kaynak kullanımı, bölüm süresi ve erişilebilirlik bilgileri üzerinden değerlendirme rehberi.",
+      "excerpt": "Belgesel seçiminde bölüm süresi, anlatıcı dili ve bölümlerin bağımsız izlenebilmesi ele alınıyor. Teknoloji yapımlarındaki şirket etkisiyle doğa belgesellerindeki yaş sınıflandırması da açıklanıyor.",
       "image": ""
     },
     {
@@ -834,7 +834,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Toz birikimi, hava akışı ve çalışma sıcaklıklarını kontrol ederek bilgisayar bakımını planlamak için temel adımlar.",
+      "excerpt": "Bilgisayarda filtre, fan ve hava girişlerinde biriken toz soğutmayı etkileyebiliyor. Makale, dizüstünün kullanıldığı zemin ile temizlik ve servis öncesi hazırlığı ele alıyor.",
       "image": ""
     },
     {
@@ -845,7 +845,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Bir fragmanın hikâye, görsel tasarım ve atmosfer hakkında sunduğu ipuçlarını değerlendirirken kurgu ve tanıtımın sınırları.",
+      "excerpt": "Bilim kurgu fragmanları ton, görsel anlatım ve açıklanan tarih üzerinden inceleniyor. İlk görüntülerdeki renk, ses ve kurgunun son filmden farklı olabileceği açıklanıyor.",
       "image": ""
     },
     {
@@ -856,7 +856,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Fotoğraf arşivi, dosya yedekleme ve ekip paylaşımı için kapasite, erişim izinleri, geri yükleme seçenekleri ve maliyet karşılaştırması.",
+      "excerpt": "Bulut depolamada fotoğraf yükleme, bilgisayar yedeği ve klasör paylaşımı farklı ihtiyaçlar oluşturuyor. Otomatik yüklenen klasörler, aile üyelerinin silme yetkisi ve dosyaları geri indirme ele alınıyor.",
       "image": ""
     },
     {
@@ -867,7 +867,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Ortak dosya düzenleme, kullanıcı izinleri, çevrimdışı erişim ve yedekleme ihtiyaçlarını birlikte değerlendirmek için bir kontrol listesi.",
+      "excerpt": "Bulut ofise geçişte ortak dosyanın konumu, misafir bağlantıları ve sürüm takibi önem kazanıyor. Çevrimdışı açma, paylaşım süresi ve silinen dosyaları geri getirme kontrolleri açıklanıyor.",
       "image": ""
     },
     {
@@ -878,7 +878,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Kullanılmayan abonelikleri belirlemek, yenileme tarihlerini takip etmek ve paketlerin toplam maliyetini karşılaştırmak için pratik adımlar.",
+      "excerpt": "Dijital abonelikleri düzenlemek için banka ekstresindeki tekrarlayan ödemeler ile gerçek kullanım karşılaştırılıyor. Deneme bitişleri, yıllık ödeme ve aile planlarının toplam maliyeti ele alınıyor.",
       "image": ""
     },
     {
@@ -889,7 +889,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Donanım seçeneklerini kullanım amacı, güç ihtiyacı, garanti ve yükseltme imkânıyla birlikte değerlendirme rehberi.",
+      "excerpt": "Donanım bütçesi monitör çözünürlüğü, hedef kare hızı, güç kaynağı ve kasa hava akışıyla birlikte ele alınıyor. İkinci el ürünlerde fatura ve garanti kontrolünün önemi de açıklanıyor.",
       "image": ""
     },
     {
@@ -900,7 +900,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Turnuva formatı, maç takvimi, saat dilimi ve resmî canlı yayın ya da tekrar bağlantılarını kontrol etmek için temel bilgiler.",
+      "excerpt": "E-spor finallerinde bo3/bo5 formatı, üst-alt tablo ve resmî yayın bağlantıları açıklanıyor. Maç tekrarlarına erişim ve sahte yayın adreslerinden kaçınma yazının diğer başlıkları.",
       "image": ""
     },
     {
@@ -911,7 +911,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Konu açıklaması, alıştırma ve dil pratiğinde yapay zekâ kullanımı; kaynak doğrulama ve okulun kullanım kurallarına dikkat edilecek noktalar.",
+      "excerpt": "Yapay zekâyla kavram açıklaması, alıştırma sorusu ve dil pratiği yapılabiliyor. Yazı, ödevi doğrudan yazdırmak yerine öğrenmeyi destekleyen kullanım ile kaynak kontrolünü örneklerle anlatıyor.",
       "image": ""
     },
     {
@@ -922,7 +922,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Parlaklık değerlerini izleme ortamı, HDR desteği ve enerji tüketimiyle birlikte değerlendirerek ekran seçeneklerini karşılaştırma rehberi.",
+      "excerpt": "Ekran parlaklığı oda ışığı, yansıma ve HDR içerikle birlikte değerlendiriliyor. OLED ve Mini-LED’in farklı kullanım koşulları ile film ve oyun görüntü profilleri karşılaştırılıyor.",
       "image": ""
     },
     {
@@ -933,7 +933,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Şarj seçeneklerini ev, iş yeri ve uzun yol ihtiyacına göre değerlendirirken bağlantı, güç ve kullanım maliyetine bakılması gereken noktalar.",
+      "excerpt": "Elektrikli araçta şarj ihtiyacı ev, iş yeri ve uzun yol olarak ayrılıyor. Apartman erişimi, istasyon yoğunluğu, ödeme uygulamaları ve batarya durumunun günlük kullanıma etkisi ele alınıyor.",
       "image": ""
     },
     {
@@ -944,7 +944,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Bağlantıyı değerlendirirken indirme hızının yanında gecikme, kablosuz kapsama ve yoğun saatlerdeki performansı ölçmek için temel adımlar.",
+      "excerpt": "Yavaş internetin nedeni hat, modem veya Wi-Fi olabilir. Makale, akşam saatinde kablolu ölçüm yaparak bu katmanları ayırmayı; yükleme hızı, kanal ve modem konumunu kontrol etmeyi anlatıyor.",
       "image": ""
     },
     {
@@ -955,7 +955,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Akıllı saat verilerini kullanım koşulları, ölçüm tutarlılığı ve desteklenen özellikler açısından değerlendirirken bilinmesi gerekenler.",
+      "excerpt": "Akıllı saatlerde uyku, nabız ve stres verileri kullanım koşullarından etkilenebiliyor. Makale, tek ölçüm yerine zaman içindeki eğilimlere, pil düzenine ve sağlık verisinin gizliliğine odaklanıyor.",
       "image": ""
     },
     {
@@ -966,7 +966,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Fikir taslağı ve kapak hazırlamada yapay zekâ araçlarının kullanımı; görsel tutarlılık, tipografi ve yayın öncesi kontrol adımları.",
+      "excerpt": "Görsel üretme araçları fikir panosu ve kapak taslağı hazırlamada kullanılıyor. Makale; yüz tutarlılığı, tipografi, ürün fotoğrafı ve yayın öncesi insan onayını tasarım akışı içinde açıklıyor.",
       "image": ""
     },
     {
@@ -977,7 +977,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Yapay zekâ araçları, mobil cihazlar, oyunlar ve dijital servislerle ilgili arşivde yer alan başlıkları bir araya getiren teknoloji özeti.",
+      "excerpt": "Haftalık özet; yapay zekâ ile içerik üretimi, telefonlarda pil ve kamera, oyun indirimleri ve dijital abonelikleri bir araya getiriyor. Kaynak kontrolü, servis desteği ve kullanım maliyeti öne çıkıyor.",
       "image": ""
     },
     {
@@ -988,7 +988,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Telefon seçerken güncelleme desteği, uygulamalar, yedekleme, cihazlar arası uyum ve servis seçeneklerini karşılaştırma rehberi.",
+      "excerpt": "iOS ve Android; uygulama yükleme, yedekleme ve diğer cihazlarla birlikte kullanım açısından karşılaştırılıyor. Family Link, Ekran Süresi, USB ile dosya aktarımı ve servis seçenekleri de ele alınıyor.",
       "image": ""
     },
     {
@@ -999,7 +999,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Kulaklıkları ofis, yolculuk ve dış mekân kullanımı için gürültü engelleme, mikrofon, konfor ve pil süresi üzerinden değerlendirme rehberi.",
+      "excerpt": "ANC kulaklıklar uçak motoru, konuşma ve rüzgârda aynı sonucu vermeyebiliyor. Yazı; doğru kulak ucu, şeffaf mod, uzun kullanım konforu ve iki cihaz arasında geçişi açıklıyor.",
       "image": ""
     },
     {
@@ -1010,7 +1010,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Fotoğraf ve video kalitesini çözünürlüğün yanında ışık koşulları, sabitleme, ses kaydı ve paylaşım sonrası görüntü üzerinden değerlendirme rehberi.",
+      "excerpt": "Telefon kamerasında megapikselin yanında ön kamera, düşük ışık, optik yakınlaştırma ve video ayarları inceleniyor. Sosyal medya filtreleri, dosya boyutu ve depolama ihtiyacı da ele alınıyor.",
       "image": ""
     },
     {
@@ -1021,7 +1021,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Katlanabilir modelleri ekran kullanımı, uygulama uyumu, dayanıklılık bilgileri ve onarım seçenekleri üzerinden karşılaştırmak için temel noktalar.",
+      "excerpt": "Katlanabilir telefonlarda iç ekran, menteşe ve açık-kapalı uygulama düzeni kullanım deneyimini etkiliyor. İç ekran onarımı, garanti kapsamı ve PDF okuma gibi kullanım örnekleri açıklanıyor.",
       "image": ""
     },
     {
@@ -1032,7 +1032,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Sık sorulan sorular, randevu ve sipariş süreçlerinde otomasyon fırsatlarını maliyet, veri gizliliği ve çalışan onayıyla birlikte değerlendirme rehberi.",
+      "excerpt": "Küçük işletmelerde sık sorulan fiyat, randevu ve kargo soruları otomasyona örnek gösteriliyor. Makale, yanıt taslağından form toplamaya geçişi; maliyet ve müşteri verisiyle birlikte anlatıyor.",
       "image": ""
     },
     {
@@ -1043,7 +1043,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Proje geliştirme, çekim ve gösterim aşamalarını ayırarak devam filmi haberlerinde resmî olarak açıklanan bilgileri değerlendirme rehberi.",
+      "excerpt": "Devam filmi haberlerinde geliştirme, çekim ve vizyon aşamaları ayrı bilgiler sunuyor. Kadro söylentilerinin anlaşma sayılmadığı ve ön satış için kesin tarihin önemi açıklanıyor.",
       "image": ""
     },
     {
@@ -1054,7 +1054,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Yapay zekâ işlem birimini desteklenen uygulamalar, bellek, pil süresi ve günlük kullanım ihtiyacıyla birlikte değerlendirmek için temel bilgiler.",
+      "excerpt": "NPU’lu dizüstülerde arka plan bulanıklaştırma ve canlı altyazı gibi işler ile büyük yerel modellerin ihtiyaçları ayrılıyor. Bellek, GPU, soğutma ve veri ayarlarının rolü açıklanıyor.",
       "image": ""
     },
     {
@@ -1065,7 +1065,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Mini bilgisayarları işlemci, bağlantılar, yükseltme seçenekleri, soğutma ve kullanım amacı üzerinden karşılaştırma rehberi.",
+      "excerpt": "Mini PC’ler ofis, medya ve hafif işler üzerinden değerlendiriliyor. RAM’in değiştirilebilmesi, NVMe yuvası, monitör çıkışları, fan sesi ve boşta güç tüketimi yazının somut kontrol noktaları.",
       "image": ""
     },
     {
@@ -1076,7 +1076,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "İlk açılış, ağ istekleri, bellek tüketimi ve arayüz akıcılığını ölçerek mobil uygulamadaki performans sorunlarını belirleme adımları.",
+      "excerpt": "Mobil uygulamada soğuk açılış, kare süresi ve ağ istekleri performansı etkiliyor. SDK’ları erteleme, doğru boyutlu görseller ve gerçek orta segment cihazla ölçüm örnekleri anlatılıyor.",
       "image": ""
     },
     {
@@ -1087,7 +1087,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Yapay zekâ özelliklerinin nerede çalıştığını; veri paylaşımı, internet bağlantısı ve cihaz kaynaklarına etkisi üzerinden değerlendirme rehberi.",
+      "excerpt": "Telefondaki fotoğraf düzenleme, özetleme ve çeviri özelliklerinde verinin cihazdan çıkıp çıkmadığı inceleniyor. Çevrimdışı dil paketleri, bulut ayarları ve arka planda albüm taraması ele alınıyor.",
       "image": ""
     },
     {
@@ -1098,7 +1098,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Ofis yazılımları, çoklu ekran, bağlantı noktaları, çalışma sesi ve servis ihtiyaçlarına göre bilgisayar seçmek için kontrol listesi.",
+      "excerpt": "Ofis bilgisayarında çift ekran bağlantısı, sessizlik, güvenlik özellikleri ve servis desteği öne çıkıyor. Toplu alımda aynı model ve sistem imajı kullanmanın bakım üzerindeki etkisi açıklanıyor.",
       "image": ""
     },
     {
@@ -1109,7 +1109,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Orta segment modelleri ekran, kamera, pil, güncelleme desteği ve servis seçenekleriyle birlikte değerlendirerek bütçeye uygun seçim yapma rehberi.",
+      "excerpt": "Orta segment telefonlar güncelleme süresi, depolama, telefoto kamera ve servis ağı üzerinden karşılaştırılıyor. Ekran titreşimi hassasiyeti ile mağazada kullanım denemesine de değiniliyor.",
       "image": ""
     },
     {
@@ -1120,7 +1120,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Ekran kartını monitör çözünürlüğü, yenileme hızı, oynanan oyunlar, güç kaynağı ve kasa uyumluluğuna göre değerlendirme rehberi.",
+      "excerpt": "Ekran kartı seçimi 1080p, 1440p ve 4K hedeflerine göre ele alınıyor. VRAM, güç kaynağı, kasa boyutu ve kare üretiminin gecikmeyle ilişkisi açıklanıyor.",
       "image": ""
     },
     {
@@ -1131,7 +1131,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Robot süpürge seçerken evin yerleşimi, zemin yapısı, engeller, haritalama özellikleri ve sarf malzemesi maliyetlerine bakılması gereken noktalar.",
+      "excerpt": "Robot süpürgede eşik geçişi, saç dolanması ve haftalık bakım günlük sonucu belirliyor. LIDAR haritalama, filtre-fırça maliyeti, istasyon sesi ve ev haritasının buluta aktarımı ele alınıyor.",
       "image": ""
     },
     {
@@ -1142,7 +1142,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Güvenlik yamalarını önceliklendirme, yedek alma, cihazları güncelleme ve işlem sonrası kontrolleri planlama rehberi.",
+      "excerpt": "Makale, işletim sistemiyle birlikte tarayıcı, VPN ve yönlendirici güncellemelerini de takip etmeyi öneriyor. Yedek alma, önce tek cihazda deneme ve ağdan bağımsız yedek kopyası üzerinde duruluyor.",
       "image": ""
     },
     {
@@ -1153,7 +1153,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Müşteri sorularına yanıt hazırlama, güncel bilgilere erişim ve gerektiğinde insan temsilciye geçiş için dikkat edilmesi gereken noktalar.",
+      "excerpt": "Müşteri hizmeti botları için sık sorulan sorular ve kargo takibi örnek gösteriliyor. Onaylı yanıtlar, canlı fiyat-stok bilgisi ve insan temsilciye geçişin görünür olması gerektiği açıklanıyor.",
       "image": ""
     },
     {
@@ -1164,7 +1164,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Hesap görünürlüğü, uygulama izinleri, oturumlar ve ek doğrulama seçeneklerini gözden geçirmek için pratik bir kontrol listesi.",
+      "excerpt": "Sosyal medya güvenliğinde eski oturumlar, tekrar kullanılan şifreler ve konum paylaşımı ele alınıyor. Uygulamayla iki aşamalı doğrulama, kurtarma adresi ve bağlı uygulamaları kontrol etme anlatılıyor.",
       "image": ""
     },
     {
@@ -1175,7 +1175,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "SSD modellerini kapasite, bağlantı standardı, dayanıklılık bilgisi, uzun aktarım performansı ve yedekleme ihtiyacı üzerinden değerlendirme rehberi.",
+      "excerpt": "SSD’lerde sistem diski ile arşiv diskinin ihtiyaçları ayrılıyor. TBW, DRAM/HMB, soğutma ve garanti açıklanırken tek büyük diskin bağımsız yedek kopyasının yerini tutmadığı vurgulanıyor.",
       "image": ""
     },
     {
@@ -1186,7 +1186,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Satıcı, garanti kapsamı, servis ağı ve iade koşullarını kontrol ederek ürünün satış sonrası desteğini değerlendirmek için temel adımlar.",
+      "excerpt": "Teknoloji alışverişinde faturadaki satıcı unvanı, seri numarası ve yetkili servis ağı kontrol ediliyor. Distribütör ve ithalatçı garantisi ile yerinde servis ve kargoyla onarım farkları ele alınıyor.",
       "image": ""
     },
     {
@@ -1197,7 +1197,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "İndirimleri fiyat geçmişi, satıcı bilgisi, ürün modeli ve toplam ödeme tutarı üzerinden karşılaştırmak için alışveriş kontrol listesi.",
+      "excerpt": "Kampanyalarda fiyat geçmişi, satıcı, kargo ve iade koşulları birlikte inceleniyor. Sepeti kargo eşiği için büyütmek ve stok sayaçlarıyla acele karar vermek gibi alışveriş örnekleri anlatılıyor.",
       "image": ""
     },
     {
@@ -1208,7 +1208,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Haberleri konu, kaynak ve yayın tarihine göre ayırarak önemli gelişmeleri takip etmek ve tekrarları elemek için bir okuma yöntemi.",
+      "excerpt": "Teknoloji haberleri cihazı veya faturayı etkileyen, resmî kaynağı bulunan ve karar gerektiren gelişmeler olarak ayrılıyor. Geliştirici, tüketici ve yönetici için aynı haberin farklı anlamı açıklanıyor.",
       "image": ""
     },
     {
@@ -1219,7 +1219,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Telefon seçeneklerini günlük kullanım, ekran, kamera, pil, yazılım desteği ve servis ihtiyacına göre karşılaştırmak için temel kriterler.",
+      "excerpt": "Telefon seçerken güvenlik güncellemesi, batarya, ekran okunabilirliği ve servis desteği öne çıkarılıyor. İkinci el alımda IMEI, hesap kilidi ve faturanın neden birlikte kontrol edildiği açıklanıyor.",
       "image": ""
     },
     {
@@ -1230,7 +1230,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Yapılacak işleri düzenlemek için hatırlatıcı, takvim, senkronizasyon ve kullanım kolaylığı özelliklerini karşılaştırma rehberi.",
+      "excerpt": "Görevleri tek listede tutmak, ekipte yapılacak–yapılıyor–bitti durumlarını kullanmak ve biten işleri arşivlemek anlatılıyor. Bildirim yoğunluğu ile kişisel ve iş listelerinin ayrılması ele alınıyor.",
       "image": ""
     },
     {
@@ -1241,7 +1241,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Video üretme araçlarını sahne taslağı ve kısa içeriklerde kullanırken görüntü tutarlılığı, metin, ses ve son kurgu kontrolleri.",
+      "excerpt": "Yapay zekâ videosunda yüz sürekliliği, el ayrıntıları ve görüntü içindeki yazılar sorun oluşturabiliyor. Makale, kısa sahne taslağı ve arka plan görüntüsünü son kurgu, ses ve metin eklemeden ayırıyor.",
       "image": ""
     },
     {
@@ -1252,7 +1252,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Başlangıç uygulamaları, depolama kullanımı ve çalışma sıcaklıklarını kontrol ederek Windows performans sorunlarını araştırma rehberi.",
+      "excerpt": "Windows’ta yavaşlama başlangıç uygulamaları, dolu disk ve ısınma üzerinden inceleniyor. Görev Yöneticisi, güç planı, üretici sürücüleri ve zararlı yazılım taraması yazının somut adımları.",
       "image": ""
     },
     {
@@ -1263,7 +1263,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "E-posta taslağı, toplantı özeti ve benzeri görevlerde yapay zekâyı değerlendirirken veri erişimi, sonuç kontrolü ve çalışan onayının önemi.",
+      "excerpt": "E-posta taslağı, toplantı özeti ve kod iskeleti iş yerinde yapay zekâ kullanımına örnek veriliyor. Taslak süresiyle revizyon sayısını birlikte ölçmek, veri erişimi ve insan onayı ele alınıyor.",
       "image": ""
     },
     {
@@ -1274,7 +1274,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Arama özetindeki iddiaları kaynak sayfaları, yayın tarihleri ve bağımsız belgelerle karşılaştırarak kontrol etmek için temel adımlar.",
+      "excerpt": "Yapay zekâ destekli arama, bağlantı listesinin yanında yanıt özeti üretiyor. Makale, tarihleri ve kaynak bağlantılarını açarak kontrol etmeyi; çelişkili bilgilerde asıl belgeye dönmeyi anlatıyor.",
       "image": ""
     },
     {
@@ -1285,7 +1285,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Üretilen metinlerdeki sayı, tarih ve alıntıları birincil kaynaklara dönerek kontrol etme ve doğrulanamayan bilgileri ayırma rehberi.",
+      "excerpt": "Yapay zekâ metinlerindeki sayı, tarih ve alıntılar birincil kaynakla kontrol ediliyor. Google Scholar ve resmî belgelerde iddiayı arama, ardından bağımsız ikinci kaynakla karşılaştırma adımları anlatılıyor.",
       "image": ""
     },
     {
@@ -1296,7 +1296,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Platform kataloglarını izlemek istediğiniz yapımlar, bölgesel erişim, yayın tarihleri ve abonelik maliyeti üzerinden karşılaştırma rehberi.",
+      "excerpt": "Yaz aylarında yayın abonelikleri izlenecek dizi ve filmlere göre planlanıyor. Çocuk içerikleri, spor paketleri, çevrimdışı indirme hakkı ve yıllık taahhüdün kullanım süresiyle ilişkisi ele alınıyor.",
       "image": ""
     },
     {
@@ -1307,7 +1307,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Kod tamamlama ve değişiklik önerilerini kullanırken veri gizliliği, kod incelemesi, test ve ekip kurallarına dikkat edilmesi gereken noktalar.",
+      "excerpt": "Kod asistanlarında .env ve API anahtarlarının bağlama alınmaması, önerilen değişikliklerin satır satır incelenmesi anlatılıyor. Test iskeleti üretimiyle ödeme ve yetki kodunun farklı riskleri açıklanıyor.",
       "image": ""
     },
     {
@@ -1318,7 +1318,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Yeni film ve sezonları yayın tarihi, platform, bölüm süresi ve izleme tercihlerinize göre düzenlemek için pratik öneriler.",
+      "excerpt": "Film ve dizi takvimi izleme süresi, tür ve yaş sınıflandırmasına göre sadeleştiriliyor. Platformların aylık takvimi ile Top 10 sıralaması ayrılıyor; abonelik açma ve kapama zamanına değiniliyor.",
       "image": ""
     },
     {
@@ -1329,7 +1329,7 @@
       "categoryLabel": "Bilgisayar",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Taşınabilir bilgisayarları kullanım amacı, ekran, pil, bağlantılar, yükseltme imkânı ve adaptör dâhil taşıma yükü üzerinden değerlendirme rehberi.",
+      "excerpt": "İnce dizüstülerde kısa süreli işlemci gücüyle uzun kullanımda oluşan ısı ayrılıyor. Lehimli RAM, SSD yuvası, ekran oranı, adaptör ağırlığı ve menteşe onarımı seçimde ele alınan ayrıntılar.",
       "image": ""
     },
     {
@@ -1351,7 +1351,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-04",
       "iso": "2026-06-04T12:00:00+03:00",
-      "excerpt": "Bir yapay zekâ hizmetini veri işleme yeri, erişim izinleri, destek, maliyet ve hizmetten ayrılma koşulları açısından değerlendirme rehberi.",
+      "excerpt": "Yapay zekâ hizmeti alırken verinin nerede saklandığı, hatayı kimin onayladığı ve iptalde verinin geri alınıp alınamadığı soruluyor. Gerçek dosyayla demo ve CSV/JSON dışa aktarımı da açıklanıyor.",
       "image": ""
     },
     {
@@ -1362,7 +1362,7 @@
       "categoryLabel": "Mobil",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Telefonlar arasında dosya gönderirken uyumluluk, görünürlük izinleri ve bağlantı ayarlarını kontrol etmek için temel adımlar.",
+      "excerpt": "Android’de yakındaki paylaşım için hesap, Bluetooth ve görünürlük ayarları ele alınıyor. iPhone’a fotoğraf veya belge aktarırken bulut, kablo ve mesaj gibi farklı yolların kullanılabileceği anlatılıyor.",
       "image": "/wp-content/uploads/2026/06/airdrop-destekleyen-android-cihazlari-listesi206363_0.jpg"
     },
     {
@@ -1373,7 +1373,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Yeni animasyon projelerini değerlendirirken yapımcı stüdyo, hedef yaş grubu, yayın platformu ve açıklanmış tarih bilgilerine bakma rehberi.",
+      "excerpt": "Animasyon duyurularında stüdyo geçmişi, hedef yaş ve yayın platformu öne çıkarılıyor. Türkçe dublajın orijinal tarihten ayrılabileceği; hayran görselleriyle resmî kadro bilgisinin farkı açıklanıyor.",
       "image": ""
     },
     {
@@ -1384,7 +1384,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Yeni bir aracı mevcut iş akışına almadan önce uyumluluk, lisans, veri erişimi, bakım ve ekip eğitimi ihtiyaçlarını değerlendirme adımları.",
+      "excerpt": "Yeni kodlama araçları tek ekip ve tek depoda denenerek PR süresi, geri dönüşler ve güvenlik uyarılarıyla ölçülüyor. Lisans bedeli, CI uyumu ve bulut ajanının depo yetkileri de ele alınıyor.",
       "image": ""
     },
     {
@@ -1395,7 +1395,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Oyun fırsatlarını mağaza, kampanya süresi, hesap koşulları ve edinilen erişimin kapsamı üzerinden kontrol etmek için temel bilgiler.",
+      "excerpt": "Ücretsiz oyunu kalıcı olarak kütüphaneye eklemekle yalnızca hafta sonu oynamak farklı haklar sunuyor. Makale, resmî mağaza adresi, kampanya süresi, bölge ve çocuk hesabı koşullarını açıklıyor.",
       "image": ""
     },
     {
@@ -1406,7 +1406,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Kampanyalı ürünlerde kupon koşulları, satıcı güvenilirliği, garanti ve iade seçeneklerini birlikte incelemek için alışveriş kontrol listesi.",
+      "excerpt": "Teknoloji fırsatlarında aynı ürün farklı satıcı ve ithalatçı koşullarıyla sunulabiliyor. Makale, kupon ve fiyatın yanında fatura, kargo süresi, iade ve yetkili servis kontrolüne odaklanıyor.",
       "image": ""
     },
     {
@@ -1417,7 +1417,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Sezon geçişinde karakter ilerlemesi, sunucu sıfırlaması ve eşya durumunu anlamak için resmî yama notlarında kontrol edilecek başlıklar.",
+      "excerpt": "Hayatta kalma oyunlarında yeni sezon; ilerlemeyi, üsleri ve sunucuları farklı biçimde etkileyebiliyor. Hesapta kalan kozmetikler, sıfırlanan içerikler ve arkadaş grubunun aynı sunucuda kalması ele alınıyor.",
       "image": ""
     },
     {
@@ -1428,7 +1428,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Güncelleme öncesi depolama ve bağlantı kontrolü, işlem sonrası hesap ve oyun erişimini gözden geçirmek için temel adımlar.",
+      "excerpt": "Konsol güncellemesinden önce boş alan ve kayıt senkronizasyonu, sonrasında ağ ve mağaza oturumu kontrol ediliyor. Sistem yamasıyla oyun yamasını ayırmak ve çocuk profili gizliliğine bakmak anlatılıyor.",
       "image": ""
     },
     {
@@ -1439,7 +1439,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Grafik ayarlarını kare hızı, çalışma sıcaklığı ve pil tüketimiyle birlikte değerlendirerek mobil oyun deneyimini düzenleme rehberi.",
+      "excerpt": "Mobil oyunda kare süresi, çözünürlük ve parlaklık ısıyla pil tüketimini etkiliyor. Gölge ayrıntısı, sabit kare hedefi, dokunmatik tuş ölçeği ve büyük grafik paketlerinin indirilmesi ele alınıyor.",
       "image": ""
     },
     {
@@ -1450,7 +1450,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Oyun aboneliklerini kullanılan cihaz, katalog kapsamı, abonelik katmanı ve oynama alışkanlıklarına göre değerlendirmek için temel kriterler.",
+      "excerpt": "Game Pass ve PlayStation Plus; kullanılan konsol, PC, katalog katmanları ve oynama süresi üzerinden karşılaştırılıyor. Bulut oynatmada internet ve gecikme, aile paylaşımında resmî kurallar öne çıkıyor.",
       "image": ""
     },
     {
@@ -1461,7 +1461,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Fare, klavye ve kulaklıkları tutuş, ergonomi, bağlantı türü, dayanıklılık ve bütçe üzerinden karşılaştırma rehberi.",
+      "excerpt": "Oyuncu faresinde tutuş, kulaklıkta kafa bandı ve mikrofon, klavyede anahtar sesi ve değiştirilebilir parçalar ele alınıyor. Uzun oturum konforu ve yedek parça bulunabilirliği fiyatla birlikte değerlendiriliyor.",
       "image": ""
     },
     {
@@ -1472,7 +1472,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Yeni bir diziyi oyuncu kadrosunun yanında yaratıcı ekip, hikâye, bölüm süresi ve yayın biçimiyle değerlendirme rehberi.",
+      "excerpt": "Dram dizilerinde oyuncu kadrosunun yanında yaratıcı ekip, bölüm süresi ve yayın ritmi ele alınıyor. Haftalık yayınla günlük yayın, orijinal gösterimle dublaj tarihinin farklı olabileceği açıklanıyor.",
       "image": ""
     },
     {
@@ -1483,7 +1483,7 @@
       "categoryLabel": "Sinema-Dizi",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Kesin yayın tarihi ile tahmini yayın aralığını ayırmak; platform, bölge ve resmî duyuruları kontrol etmek için temel noktalar.",
+      "excerpt": "Dizi sezonları önce yıl veya mevsim aralığıyla, ardından kesin günle duyurulabiliyor. Makale; Türkiye yayınındaki bölge farkı, haftalık bölüm düzeni ve yeni sezonun yaş sınıflandırmasını ele alıyor.",
       "image": ""
     },
     {
@@ -1494,7 +1494,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Bir uygulama yenilendiğinde taşınan menüleri, değişen izinleri ve hesap ayarlarını kontrol etmek için pratik adımlar.",
+      "excerpt": "Arayüz yenilenince bildirim, gizlilik, bağlı cihazlar ve yazı boyutu ayarları yeniden kontrol ediliyor. Taşınan menüler, bozulan widget’lar ve kurumsal iş profilleriyle ilgili örnekler veriliyor.",
       "image": ""
     },
     {
@@ -1505,7 +1505,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Robotik sistemlerde görev uygunluğu, entegrasyon, bakım ve güvenlik doğrulaması hakkında değerlendirilmesi gereken temel başlıklar.",
+      "excerpt": "Yapay zekâ destekli robotlarda görüntü modeli hata verdiğinde sistemin davranışı ve acil durdurma ele alınıyor. Üretime geçmeden doğrulama, entegratör desteği ve insanla ortak çalışma alanı vurgulanıyor.",
       "image": ""
     },
     {
@@ -1516,7 +1516,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Şarj donanımını seçerken cihazın desteklediği standartları, adaptör ve kablo uyumunu ve kullanım koşullarını kontrol etme rehberi.",
+      "excerpt": "Şarjda USB-PD uyumu, adaptör ve kablonun niteliği ile hava alan kullanım ortamı ele alınıyor. Hasarlı kablo, kapalı alan ve güneşte kullanım gibi ısınmayı etkileyen durumlar açıklanıyor.",
       "image": ""
     },
     {
@@ -1527,7 +1527,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Sentetik seslerin kullanımında izin, kişisel kayıtların paylaşımı ve ses taklidine dayalı dolandırıcılık girişimlerine karşı doğrulama yöntemleri.",
+      "excerpt": "Ses klonlama, tanıdık bir sesi taklit eden dolandırıcılık aramalarını ayırt etmeyi zorlaştırabiliyor. Makale, aile içi doğrulama sorusu ile kayıt paylaşımı ve ticari kullanımda izin konularını ele alıyor.",
       "image": ""
     },
     {
@@ -1538,7 +1538,7 @@
       "categoryLabel": "Yapay Zeka",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Yapay zekâ ile üretilen içeriği belirten etiketlerin amacı, kullanıcıya sunduğu bilgi ve içerik doğrulamasındaki sınırları.",
+      "excerpt": "Yapay zekâ etiketi, görüntü veya sesin sentetik olarak üretildiğini belirtirken doğruluğunu garanti etmiyor. Kullanıcı verisinin modele gönderilmesini açıklama ve sentetik reklamı işaretleme ele alınıyor.",
       "image": ""
     },
     {
@@ -1549,7 +1549,7 @@
       "categoryLabel": "Yazılım",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Tekrarlanan kontrolleri otomatikleştirirken bakım maliyeti, test güvenilirliği ve elle inceleme gerektiren senaryoları değerlendirme rehberi.",
+      "excerpt": "Test otomasyonunda giriş, şifre sıfırlama, ödeme ve yetkisiz sayfa senaryoları öne çıkarılıyor. Kararsız testlerin CI uyarılarına güveni azaltması ve görsel incelemelerin elle yapılması açıklanıyor.",
       "image": ""
     },
     {
@@ -1560,7 +1560,7 @@
       "categoryLabel": "Oyun",
       "date": "2026-06-03",
       "iso": "2026-06-03T12:00:00+03:00",
-      "excerpt": "Oyun görüntülerini arayüz, kamera, kesintisiz oynanış ve gösterilen sürüm bilgisi üzerinden değerlendirerek tanıtımı yorumlama rehberi.",
+      "excerpt": "Oynanış videosunda kesintisiz bölüm, HUD, kamera ve düşman davranışı inceleniyor. Can, mermi, beceri bekleme süresi ve harita okunabilirliğinin kısa montajlardan neden farklı bilgi verdiği anlatılıyor.",
       "image": ""
     },
     {
@@ -1571,7 +1571,7 @@
       "categoryLabel": "Teknoloji",
       "date": "2026-04-30",
       "iso": "2026-04-30T12:00:00+03:00",
-      "excerpt": "Cumhurbaşkanı Erdoğan’ın konuşmasında yapay zekâ, teknolojik dönüşüm ve iş gücü piyasasına ilişkin değerlendirmeler yer alıyor.",
+      "excerpt": "Cumhurbaşkanı Erdoğan, yapay zekâ ve robotların üretimi değiştirmesini iş gücünün dönüşümüyle ilişkilendiriyor. Konuşmada insan katılımı olmadan çalışan fabrikaların yönetimine dair belirsizlikler vurgulanıyor.",
       "image": "/wp-content/uploads/2026/04/cumhurbaskani-erdogandan-yapay-zeka-aciklamasi.webp"
     }
   ]

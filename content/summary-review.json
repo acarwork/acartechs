@@ -7,7 +7,9 @@
       "oldTitle": "OpenAI, ChatGPT agent ile görevleri tek akışta topluyor",
       "oldSummary": "OpenAI tarafından geliştirilen ChatGPT; metin hazırlama, internet araştırması, kodlama, dosya analizi, görsel üretme ve çok aşamalı görevleri yürütme gibi farklı işlemlerde kullanılabiliyor. Yapay zekâ araçlarının kullanım alanı genişlerken",
       "title": "ChatGPT agent ile çok adımlı görevler nasıl yürütülür?",
-      "summary": "ChatGPT agent’ın araştırma ve işlem adımlarını bir araya getiren çalışma biçimi; kullanıcı onayı ve sonuç kontrolünün önemi."
+      "summary": "ChatGPT agent, web araştırması ve çok adımlı işleri aynı akışta yürütebiliyor. Hesap erişimi, veri paylaşımı ve dış sistemlerdeki işlemlerde kullanıcı kontrolü öne çıkıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "42c6c30e1b77ca3d13fb2ef13c719473d8f67052f9895b807fe965720a438cf8"
     },
     {
       "id": "xbox-wire-20-24-temmuz-haftasinin-yeni-oyunlarini-duyurdu",
@@ -15,7 +17,9 @@
       "oldTitle": "Haftalık Xbox çıkış listesi nasıl kullanılır?",
       "oldSummary": "Haftalık listeler alışveriş fişi değildir; cihaz, depolama ve oynama penceresine göre elenir.",
       "title": "Xbox’ın haftalık oyun çıkış listesi nasıl takip edilir?",
-      "summary": "Yeni Xbox oyunlarını platform desteği, çıkış tarihi, depolama ihtiyacı ve oynama süresine göre değerlendirme rehberi."
+      "summary": "Xbox Wire’ın 20–24 Temmuz listesi Xbox konsolları, PC ve Game Pass oyunlarını bir araya getiriyor. Yazıda cihaz desteği, satın alma ve abonelik erişimi arasındaki farklar açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "2719ec8cfa95fe084b276b6c3841c4e5257e34cfcb4e06c60ad0d132c97ccb83"
     },
     {
       "id": "xbox-game-pass-temmuz-listesine-yeni-oyunlar-ekleniyor",
@@ -23,7 +27,9 @@
       "oldTitle": "Game Pass temmuz listesi: katalogdan nasıl seçilir?",
       "oldSummary": "Gears of War: Reloaded, Planet Crafter ve Palworld 1.0 aynı ayda gelebilir; hepsi aynı oyuncu için zorunlu değildir.",
       "title": "Game Pass kataloğundan oyun seçerken nelere bakılmalı?",
-      "summary": "Abonelik katmanı, desteklenen cihazlar ve katalogdan ayrılma tarihleri, Game Pass oyunlarını seçerken dikkate alınması gereken başlıklar arasında."
+      "summary": "Temmuz Game Pass yazısında Gears of War: Reloaded, The Planet Crafter, Tony Hawk’s Pro Skater 1+2 ve Palworld 1.0 ele alınıyor. Oyunların türü, seans süresi ve abonelik kapsamı karşılaştırılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "a12404256a552041790546b84110cb20df7ac5fd6d20b527ef386fe8585a2af5"
     },
     {
       "id": "xbox-wire-temmuz-ayi-indie-selects-listesini-yayimladi",
@@ -31,7 +37,9 @@
       "oldTitle": "Xbox Indie Selects temmuz seçkisi: bağımsız oyunu nasıl okumalı?",
       "oldSummary": "Resmi seçki bir keşif listesidir; satın alma kararı için tür, seans süresi ve erişim modeline bakmak gerekir.",
       "title": "Xbox Indie Selects: bağımsız oyunları keşfetme rehberi",
-      "summary": "Xbox’ın bağımsız oyun seçkisini tür, demo, oyun süresi ve erişim seçenekleri üzerinden değerlendirmek için temel bilgiler."
+      "summary": "Xbox’ın temmuz Indie Selects seçkisi bağımsız yapımları öne çıkarıyor. Yazı; demo, erken erişim, oyun türü ve oynama süresinin seçimdeki etkisini açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "7ea0ca4b1ea6260c0b3b2b7ced459a7b376c34fffd552bcc855f067e0a733d5a"
     },
     {
       "id": "whatsapp-kullanici-adi-rezervasyonunu-baslatti",
@@ -39,7 +47,9 @@
       "oldTitle": "WhatsApp kullanıcı adı: rezervasyon, anahtar, numara gizleme",
       "oldSummary": "Kullanıcı adı herkese açık rehber değildir.",
       "title": "WhatsApp kullanıcı adları ve numara gizliliği",
-      "summary": "Kullanıcı adıyla iletişim kurma, hesap görünürlüğü ve telefon numarasının paylaşılmasıyla ilgili ayarlara genel bakış."
+      "summary": "WhatsApp kullanıcı adı rezervasyonu, ilk iletişimde telefon numarası paylaşımını azaltmayı hedefliyor. Tam kullanıcı adı ve isteğe bağlı anahtar kullanımı, hesap görünürlüğüyle birlikte anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "cd4390ffd6a03678565a29958283868fa4707a26960bce03fedffca57c78419a"
     },
     {
       "id": "android-developers-sayfasinda-yeni-gelistirici-duyurulari-yayimlandi",
@@ -47,7 +57,9 @@
       "oldTitle": "Android geliştirici duyurusu nasıl takip edilir?",
       "oldSummary": "Haber sayfası her duyuruyu sizin sprint’inize yazmak zorunda değildir.",
       "title": "Android geliştirici duyuruları nasıl takip edilir?",
-      "summary": "Android’in resmî geliştirici duyurularını sürüm kanalı, cihaz desteği ve projeye etkisi açısından değerlendirme rehberi."
+      "summary": "Android Developers duyuruları Studio ve SDK, Play politikaları ve cihaz güvenliği olarak ayrılıyor. Yazı, önizleme sürümleriyle kararlı sürümlerin farklı takvimlerde ilerlediğini açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "536ed57a8a605166c7d1e37af121f9f712052e731256b72b727ab1680386664a"
     },
     {
       "id": "github-desktop-3-6-worktree-ve-copilot-entegrasyonunu-genisletti",
@@ -55,7 +67,9 @@
       "oldTitle": "GitHub Desktop 3.6: worktree, Copilot, ne zaman CLI?",
       "oldSummary": "Worktree, diski iki repo sanarak doldurur.",
       "title": "GitHub Desktop’ta worktree ve Copilot kullanımı",
-      "summary": "Ayrı çalışma dizinleriyle birden fazla dal üzerinde çalışmanın mantığı ve grafik arayüz ile komut satırı arasındaki iş bölümü."
+      "summary": "GitHub Desktop 3.6’daki worktree desteği aynı deponun farklı dallarını ayrı dizinlerde açıyor. Copilot entegrasyonu, commit taslakları ve paralel çalışmanın disk ihtiyacı da yazıda yer alıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "8d6237732fe5c1eb7257970ef0f9ea25f5b0cd01f9cd63a1854eaa99b644cbd2"
     },
     {
       "id": "google-finance-yeni-uygulama-ve-portfolyo-ozellikleriyle-guncellendi",
@@ -63,7 +77,9 @@
       "oldTitle": "Google Finance: portföy, uygulama, yatırım tavsiyesi değil",
       "oldSummary": "Grafik güzelleşmesi, al-sat emri değildir.",
       "title": "Google Finance’ta portföy ve piyasa takibi",
-      "summary": "Portföy görünümü, fiyat grafikleri ve veri güncelliği üzerinden Google Finance’ın takip amaçlı kullanımını ele alıyoruz."
+      "summary": "Google Finance güncellemesi izleme listesi, haber ve portföy verilerini bir araya getiriyor. Yazı, fiyat takibiyle işlem yapmanın farkını ve hesap güvenliğinde dikkat edilecek ayarları açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "7568145b6a45ad77bac83bf185a371c882eecb6fbb1167a0aa37966d3e7e7efa"
     },
     {
       "id": "android-gelistirici-dogrulamasi-uygulama-dagitiminda-yeni-donem-baslatiyor",
@@ -71,7 +87,9 @@
       "oldTitle": "Android geliştirici doğrulaması: kimlik, paket, hobi sınırı",
       "oldSummary": "Geniş dağıtım, hobi hesabının varsayılanı değildir.",
       "title": "Android geliştirici doğrulaması ne anlama geliyor?",
-      "summary": "Geliştirici kimliği, uygulama paketleri ve dağıtım kapsamıyla ilgili doğrulama adımlarını anlamak için temel noktalar."
+      "summary": "Android geliştirici doğrulamasında kimlik ve paket sahipliği kontrolü öne çıkıyor. Makale, sınırlı dağıtımla geniş uygulama dağıtımının farklı doğrulama ihtiyaçlarını ele alıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "4661a483ab765788896e6c4a80789b8dcbbe7901425c11e2edca66ee4a9b721f"
     },
     {
       "id": "cloudflare-workflows-icin-saga-rollback-destegi-geldi",
@@ -79,7 +97,9 @@
       "oldTitle": "Cloudflare Workflows saga rollback: ödeme, sipariş, telafi",
       "oldSummary": "Rollback, adımın telafisi yazılmadıysa çalışmaz.",
       "title": "Cloudflare Workflows’ta saga ve telafi işlemleri",
-      "summary": "Birden fazla adımdan oluşan iş akışlarında hata sonrası telafi mantığı; sipariş ve ödeme süreçlerinde dikkat edilecek noktalar."
+      "summary": "Cloudflare Workflows’ta saga desteği, başarısız bir adımın ardından önceki işlemleri telafi etmeye dayanıyor. Stok, ödeme ve kargo örneğinde iade, yeniden deneme ve işlem kayıtları açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "1f6c62cf5cd9fc301e7a11fb78ecca998fc3f7999fde3ba7a9035dae6460eda4"
     },
     {
       "id": "disney-plus-the-doomies-icin-resmi-fragman-ve-yayin-tarihini-paylasti",
@@ -87,7 +107,9 @@
       "oldTitle": "The Doomies: fragman, tarih, çocuk profili",
       "oldSummary": "Fragman neşesi, filmin korku eşiği olmayabilir.",
       "title": "The Doomies’i izleme listesine eklemeden önce",
-      "summary": "Yapımın fragmanını, yaş sınıflandırmasını ve bölgesel erişimini kontrol ederek aile için uygunluğunu değerlendirme rehberi."
+      "summary": "Disney Plus’ın The Doomies fragmanı ve yayın duyurusu ele alınıyor. Yazı, yapımın dil seçenekleri ve yaş sınıflandırmasıyla fragmanın verdiği izlenimi ayrı değerlendirmek gerektiğini belirtiyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "ccad02d3de94a9bb31a5fbac5037d5e0c0788b6f2a4689c51f9398fb0edf75fa"
     },
     {
       "id": "microsoft-windows-10-esu-suresini-kullanicilar-icin-uzatti",
@@ -95,7 +117,9 @@
       "oldTitle": "Windows 10 ESU: ek süre, yenileme, ne zaman 11?",
       "oldSummary": "Ek süre, TPM’siz kutuyu ömür boyu güvenceye almaz.",
       "title": "Windows 10 ESU ve Windows 11’e geçiş seçenekleri",
-      "summary": "Uzatılmış güvenlik güncellemelerinin kapsamı, cihaz uyumluluğu ve işletim sistemi geçişine hazırlanırken yapılacak kontroller."
+      "summary": "Windows 10 ESU, yeni özelliklerden çok güvenlik güncellemelerine odaklanıyor. Makale, mevcut cihazların Windows 11 uyumluluğunu ve geçiş öncesi yazılım, yedekleme kontrollerini anlatıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "5bfe2c24fc2fb850c23c1cc57651238ec4daecf7a794b911afb5b88c695df2f1"
     },
     {
       "id": "netflix-haftanin-izlenecek-yapimlarini-yeni-listeyle-paylasti",
@@ -103,7 +127,9 @@
       "oldTitle": "Netflix 19–25 Haziran: Color Book, süzgeç, 2 başlık",
       "oldSummary": "Color Book ve Avatar aynı gece bitmez.",
       "title": "Netflix’in haftalık yayın listesi nasıl değerlendirilir?",
-      "summary": "Yeni film ve dizileri tür, bölüm süresi, yaş sınıflandırması ve bölgesel erişim bilgileriyle birlikte inceleme rehberi."
+      "summary": "Netflix’in 19–25 Haziran seçkisinde Color Book, The American Experiment, Voicemails for Isabelle ve Avatar: The Last Airbender yer alıyor. Haftalık yayın önerilerinin Top 10 sıralamasından farkı açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "6829057bf7c62210accf640a2157285f5808fc973b1a31aafc049dedad3000d2"
     },
     {
       "id": "openai-ajanlarin-is-dunyasindaki-etkisini-yeni-arastirmayla-anlatti",
@@ -111,7 +137,9 @@
       "oldTitle": "OpenAI ajan araştırması: yazılım, bilgi işi, onay",
       "oldSummary": "Hızlanan taslak, hızlanan hukuki onay değildir.",
       "title": "İş dünyasında yapay zekâ ajanları ve insan onayı",
-      "summary": "Yapay zekâ ajanlarının görev üstlenmesi, kurumsal verilere erişimi ve sonuçların çalışanlar tarafından kontrol edilmesi üzerine bir değerlendirme."
+      "summary": "OpenAI’nin iş dünyasında ajan kullanımına ilişkin araştırması, yazılım ve bilgi işlerinde tekrarlanan görevlere odaklanıyor. Yazı, taslak süresi ile revizyon ihtiyacının birlikte ölçülmesini öneriyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "0b24c0fdff382740aecb1a7689f310344d385f3867d3c79d339de8e9da9b683a"
     },
     {
       "id": "xbox-konsol-fiyatlarinda-agustos-itibariyla-yeni-donem-basliyor",
@@ -119,7 +147,9 @@
       "oldTitle": "Xbox konsol fiyatı değişince ne yapılmalı?",
       "oldSummary": "512 GB ve 1 TB modellerde fiyat artışı, 2 TB modelin sonlanması: donanım kararı artık takvim işidir.",
       "title": "Xbox konsol fiyatlarını karşılaştırırken nelere bakılmalı?",
-      "summary": "Model, depolama kapasitesi, garanti ve toplam kullanım maliyeti üzerinden konsol seçeneklerini karşılaştırma rehberi."
+      "summary": "Xbox’ın fiyat düzenlemesi yazısında 512 GB ve 1 TB modeller ile 2 TB seçeneğinin durumu ele alınıyor. Depolama kapasitesinin genişletme maliyetine ve satın alma kararına etkisi açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "c581620786b3d6307d130775d88d2f8234b46a9a78897ba8f700ef7242523209"
     },
     {
       "id": "android-haziran-drop-guvenlik-ve-kisisellestirme-ozelliklerini-buyuttu",
@@ -127,7 +157,9 @@
       "oldTitle": "Android Haziran Drop: sahte arama, Photos, iPhone paylaşımı",
       "oldSummary": "Fake call uyarısı, kılık planı ve iPhone paylaşımı aynı günde her cihaza inmez.",
       "title": "Android’in haziran güncellemelerinde güvenlik ve paylaşım",
-      "summary": "Güvenlik, fotoğraf ve dosya paylaşımı özelliklerini değerlendirirken cihaz uyumluluğu ile kademeli dağıtımı kontrol etmek gerekiyor."
+      "summary": "Haziran Android Drop duyurusunda sahte arama uyarıları, Google Photos’ta kıyafet planlama ve iPhone ile fotoğraf paylaşımı öne çıkıyor. Özelliklerin dağıtımı cihaz ve bölgeye göre değişiyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "184c1eeda9879ea1c51143caae86db5c5e61c6d0f36092671c796c1be7064856"
     },
     {
       "id": "android-studio-quail-1-yapay-zeka-destekli-hata-analizini-guclendirdi",
@@ -135,7 +167,9 @@
       "oldTitle": "Android Studio Quail 1: çöküş analizi, öneri, test şartı",
       "oldSummary": "Crash açıklaması, merge emri değildir.",
       "title": "Android Studio’da yapay zekâ destekli hata analizi",
-      "summary": "Hata açıklamalarını yorumlama, önerilen kod değişikliklerini inceleme ve düzeltmeleri test ederek doğrulama adımları."
+      "summary": "Android Studio Quail 1, App Quality Insights üzerinden çökme verilerini kodla birlikte inceleyen yapay zekâ desteği sunuyor. Önerilen düzeltmelerin kod incelemesi ve testten geçirilmesi vurgulanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "65219309ca825cd4d32f5467d5087ce5e6ee6b07ba376654e89b794100554b7d"
     },
     {
       "id": "apple-wwdc26da-siri-ai-ve-yeni-apple-intelligence-donemini-tanitti",
@@ -143,7 +177,9 @@
       "oldTitle": "WWDC26 Siri AI: ekosistem, gizlilik, ne zaman elde?",
       "oldSummary": "Sahne demosu, sizin iPhone modelinizin takvimi değildir.",
       "title": "Siri ve Apple Intelligence özelliklerinde uyumluluk",
-      "summary": "Apple’ın yapay zekâ özelliklerini cihaz modeli, dil, bölge ve kullanılabilirlik bilgileriyle birlikte değerlendirmek için temel noktalar."
+      "summary": "WWDC26 yazısında Siri ve Apple Intelligence’ın uygulamalarla ilişkisi, model ve dil desteği ele alınıyor. Cihazda işlenen verilerle Private Cloud Compute’a aktarılan işlemler arasındaki ayrım açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "851bbfe5346555055d96ca4dc4d6926a2fef3a49d46e98dc411bbaea72336504"
     },
     {
       "id": "apple-yeni-app-store-araclariyla-gelistiricilere-daha-fazla-esneklik-sunuyor",
@@ -151,7 +187,9 @@
       "oldTitle": "App Store büyüme araçları: fiyat, kampanya, küçük ekip",
       "oldSummary": "Yeni araç, inceleme kuyruğunu ve bölge kuralını silmez.",
       "title": "App Store’da fiyatlandırma ve kampanya araçları",
-      "summary": "Geliştiriciler için fiyat, teklif ve kampanya seçeneklerini planlarken bölgesel kurallar ile uygulama inceleme sürecinin önemi."
+      "summary": "Apple’ın App Store araçları fiyatlandırma, abonelik denemeleri ve kullanıcı edinme çalışmalarına odaklanıyor. Yazıda kampanyaların bölgesel erişimi ve uygulama inceleme koşulları da ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "2ca2f6a211629cf1a31ababef7944f87388435e1b779aec97caba0a1f150e4b9"
     },
     {
       "id": "chatgpt-icin-yeni-saglik-zekasi-guncellemesi-duyuruldu",
@@ -159,7 +197,9 @@
       "oldTitle": "ChatGPT sağlık zekâsı: hekim değil, triyaj değil",
       "oldSummary": "Daha yararlı cevap, reçete değildir.",
       "title": "Yapay zekâ ile sağlık bilgisi ararken dikkat edilecekler",
-      "summary": "Sağlıkla ilgili yapay zekâ yanıtlarının sınırları, hassas verilerin korunması ve bilgilerin güvenilir kaynaklarla kontrol edilmesi."
+      "summary": "ChatGPT’nin sağlık yanıtlarında hekim destekli değerlendirme ve model iyileştirmeleri anlatılıyor. Sağlık bilgisini anlamaya yardımcı kullanım ile tanı ve tedavi kararı arasındaki sınır vurgulanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "e2f2697e742e8d1151a8fc9dab6ebe32bfe1f812bf0ff0eb9b64861d4312bac8"
     },
     {
       "id": "cloudflare-oauth-akisini-tum-gelistiricilere-acti",
@@ -167,7 +207,9 @@
       "oldTitle": "Cloudflare OAuth: kapsam, ajan, SaaS izni",
       "oldSummary": "Standart izin akışı, anahtarı koda gömmeyi meşrulaştırmaz.",
       "title": "Cloudflare OAuth akışında izin ve erişim yönetimi",
-      "summary": "OAuth kapsamları, erişim belirteçleri ve üçüncü taraf uygulama izinlerini yönetirken dikkat edilecek geliştirme noktaları."
+      "summary": "Cloudflare’ın self-managed OAuth desteği, uygulamaların kullanıcıdan sınırlı izin almasını sağlıyor. Yetki kapsamı, erişimi iptal etme ve istemci sırlarının korunması yazının ana başlıkları.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "87cbe97ca7060559571655d0e28c7982ce7f43ad0d9f40b958584f4033fd4e1e"
     },
     {
       "id": "disney-plus-haziran-listesinde-avatar-fire-and-ash-promiyeri-one-cikiyor",
@@ -175,7 +217,9 @@
       "oldTitle": "Disney Plus haziran: Avatar prömiyeri ve 2 başlık kuralı",
       "oldSummary": "Prömiyer, listenin tamamını bu hafta izleme emri değildir.",
       "title": "Disney Plus yayın takvimi nasıl takip edilir?",
-      "summary": "Yeni yapımları ve sezonları bölgesel erişim, yaş sınıflandırması ve izleme süresi bilgileriyle değerlendirme rehberi."
+      "summary": "Disney Plus’ın haziran yazısında Avatar: Fire and Ash prömiyeri öne çıkıyor. Yapımın süresi, yaş sınıflandırması, indirme hakkı ve abonelik seçiminin izleme planına etkisi ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "83c4cc0cbea7b08ded834f46091fb2df14e62d32352683a137bcd0c2eb7f02a3"
     },
     {
       "id": "github-copilot-ucretsiz-ve-ogrenci-planlarinda-otomatik-model-secimine-geciyor",
@@ -183,7 +227,9 @@
       "oldTitle": "Copilot ücretsiz/öğrenci: otomatik model, kota, sır",
       "oldSummary": "Model adı gizlenince hangi verinin nereye gittiği silinmez.",
       "title": "Copilot’ta otomatik model seçimi ve kullanım sınırları",
-      "summary": "Otomatik model seçiminin çalışma biçimi, plan kotaları ve kod paylaşımında kontrol edilmesi gereken hesap ayarları."
+      "summary": "GitHub Copilot’un ücretsiz ve öğrenci planlarında otomatik model seçimine geçiş anlatılıyor. Kullanım kotası, model değişiklikleri ve okul hesabıyla iş kodunun ayrılması öne çıkan konular.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "bbb76a103baa44ee5b9b8890009c44089c45543bfe3c6c466a3bdaaa53e9b9d3"
     },
     {
       "id": "google-arama-ai-mode-icin-gemini-3-5-flash-donemine-gecti",
@@ -191,7 +237,9 @@
       "oldTitle": "Google AI Mode: Gemini 3.5 Flash, kaynak, tarih",
       "oldSummary": "Flash, dipnotu silmez.",
       "title": "Google AI Mode yanıtlarında kaynak ve tarih kontrolü",
-      "summary": "Yapay zekâ destekli arama yanıtlarını kaynak bağlantıları, yayın tarihi ve asıl belgenin içeriği üzerinden doğrulama adımları."
+      "summary": "Google AI Mode’un Gemini 3.5 Flash’a geçişi, yanıt hızı ve kaynak bağlantıları üzerinden ele alınıyor. Özetlerdeki bilgilerin asıl sayfada tarih ve belgeyle kontrol edilmesi gerektiği belirtiliyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "6da801cb47eadf77c9e58f3fc5f6f22a8e4d374de533143f763dd8e4bcd55255"
     },
     {
       "id": "google-haziran-pixel-drop-ile-gemini-ve-yaratici-araclari-genisletti",
@@ -199,7 +247,9 @@
       "oldTitle": "Pixel Drop haziran: Gemini, ekran kaydı, çeviri, kademe",
       "oldSummary": "AI video ve müzik, kılıf içinde ısınır.",
       "title": "Pixel Drop özelliklerinde Gemini, çeviri ve ekran kaydı",
-      "summary": "Pixel güncellemelerini değerlendirirken desteklenen modelleri, dil seçeneklerini ve özelliklerin dağıtım durumunu kontrol etme rehberi."
+      "summary": "Haziran Pixel Drop; Gemini, ekran kaydı, yapay zekâ video ve müzik araçları, uygulama baloncukları ve ses çevirisini kapsıyor. Model, bölge ve kademeli dağıtım farkları da açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "ad4989a60962c2c12b711e21c3632ea0d8882d0d070e28b993a5ef43197d00d2"
     },
     {
       "id": "halo-campaign-evolved-temmuzda-oyuncularla-bulusmaya-hazirlaniyor",
@@ -207,7 +257,9 @@
       "oldTitle": "Halo Campaign Evolved: tarih, platform ve kim için mantıklı?",
       "oldSummary": "28 Temmuz küresel çıkış, 23 Temmuz Premium erken erişim; asıl kırılım PlayStation 5 ve çapraz ilerleme.",
       "title": "Halo Campaign Evolved için platform ve sürüm kontrolü",
-      "summary": "Oyunun platform, sürüm ve erişim bilgilerini karşılaştırırken resmî çıkış takvimi ile hesap desteğine bakılması gereken noktalar."
+      "summary": "Halo Campaign Evolved yazısında standart ve Premium erişim takvimi, platformlar ve çapraz ilerleme desteği ele alınıyor. Kampanya odaklı yapının farklı oyuncular için ne sunduğu açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "323d67ba4d4bb9b37c8692a513531069a387a6990c0df5a6c6b1989c2f2614e0"
     },
     {
       "id": "microsoft-agent-365-ile-kurumsal-yapay-zeka-ajanlarini-yonetmek-istiyor",
@@ -215,7 +267,9 @@
       "oldTitle": "Microsoft Agent 365: ajan envanteri, yetki, denetim",
       "oldSummary": "Sorun ajan üretmek değil, izinsiz ajanın çoğalmasıdır.",
       "title": "Microsoft Agent 365 ile kurumsal ajan yönetimi",
-      "summary": "Kurumsal yapay zekâ ajanlarının envanteri, erişim yetkileri ve işlem kayıtları üzerinden yönetim ihtiyaçlarını ele alıyoruz."
+      "summary": "Microsoft Agent 365, farklı kaynaklardan gelen kurumsal ajanları tek yerden izlemeye odaklanıyor. Ajan kimlikleri, veri erişimi, işlem kayıtları ve insan onayı yazının temel başlıkları.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "5aac092667a7bef47d3aaa4ac83d97aca9d4959c0a1236526faa6b5884883475"
     },
     {
       "id": "netflix-haftalik-top-10-listesinde-i-will-find-you-zirveye-yerlesti",
@@ -223,7 +277,9 @@
       "oldTitle": "Netflix Top 10 (15 Haziran): I Will Find You ve süzgeç",
       "oldSummary": "Zirve, sizin 6 saatinizi o diziye mahkûm etmez.",
       "title": "Netflix Top 10 listeleri nasıl okunmalı?",
-      "summary": "İzlenme sıralamalarını tür, bölüm süresi ve kişisel tercihlerle birlikte değerlendirerek izleme listesi oluşturma rehberi."
+      "summary": "Netflix’in 15 Haziran Top 10 yazısında I Will Find You, Maternal Instinct ve Voicemails for Isabelle anılıyor. İzlenme sıralamasıyla kişisel izleme tercihlerinin farkı ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "c8bb3532d63f6cf4fbcb49e05b5f44bf582b0b4ab0a7119b9eb72699e2eb5efe"
     },
     {
       "id": "netflix-haziran-2026-takviminde-yeni-diziler-ve-filmler-one-cikiyor",
@@ -231,7 +287,9 @@
       "oldTitle": "Netflix haziran takvimi: Voicemails, süzgeç, abonelik ayı",
       "oldSummary": "Aylık takvim, üç aboneliği birden tutma gerekçesi değildir.",
       "title": "Netflix’in aylık yayın takvimini planlama rehberi",
-      "summary": "Yeni sezon ve filmleri yayın tarihi, bölgesel erişim ve izlemeye ayırabileceğiniz süreye göre takip etmek için öneriler."
+      "summary": "Netflix’in haziran takviminde Voicemails for Isabelle, Office Romance, Sweet Magnolias ve Avatar öne çıkıyor. Aylık yayın takvimi ile Top 10 listesinin farklı bilgiler sunduğu açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "71462fcdcec58151eddc5d268e5549938e12f9b860149f1a8b11271d2b9e7711"
     },
     {
       "id": "nintendo-direct-switch-2-icin-yeni-oyunlari-ve-klasik-donusleri-duyurdu",
@@ -239,7 +297,9 @@
       "oldTitle": "Nintendo Direct sonrası alışveriş listesi nasıl sadeleştirilir?",
       "oldSummary": "Direct gecesi her duyuru eşit değildir; cihaz, tarih ve ilk parti destek ayrılmadan bütçe yazılmaz.",
       "title": "Nintendo Direct duyurularında oyun ve cihaz desteği",
-      "summary": "Yeni oyun duyurularını çıkış tarihi, desteklenen konsol ve sürüm bilgileri üzerinden karşılaştırma rehberi."
+      "summary": "Nintendo Direct duyuruları çıkış yılı ve desteklenen konsola göre ayrılıyor. Makale; yeniden yapım, görsel yenileme ve yeniden yayın arasındaki farkları, kayıt aktarımıyla birlikte açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "baa658aea7d28e73e1bab39dddd11d728265576f74e7d91103c81993f11ea935"
     },
     {
       "id": "openai-model-davranislarini-yayin-oncesi-simule-eden-yeni-yontemini-anlatti",
@@ -247,7 +307,9 @@
       "oldTitle": "OpenAI Deployment Simulation: ajan riski, kullanıcı vaadi değil",
       "oldSummary": "Simülasyon, sizin sohbetinizdeki uydurmayı sıfırlamaz.",
       "title": "OpenAI Deployment Simulation ve ajan davranışı testleri",
-      "summary": "Yapay zekâ ajanlarının yayın öncesi senaryolarla değerlendirilmesi ve simülasyon sonuçlarının sınırları üzerine bir açıklama."
+      "summary": "OpenAI Deployment Simulation, araç kullanan ajanları gerçek kullanıma yakın senaryolarda sınamayı amaçlıyor. Yetki aşımı ve istenmeyen davranış testlerinin neden gerekli olduğu anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "1714064dfaf596bda86cd1ca068c6d02fc40ae9d788476143bb15b8864134a95"
     },
     {
       "id": "openai-partner-network-ile-yapay-zeka-projelerinde-is-ortagi-donemi-basladi",
@@ -255,7 +317,9 @@
       "oldTitle": "OpenAI Partner Network: entegrasyon, veri, çıkış kapısı",
       "oldSummary": "Partner rozeti, verinin nerede durduğunu yazmaz.",
       "title": "OpenAI Partner Network: entegrasyonda dikkat edilecekler",
-      "summary": "Yapay zekâ entegrasyonu için iş ortağı seçerken veri erişimi, hizmet kapsamı, destek ve sistemden ayrılma koşullarını değerlendirme rehberi."
+      "summary": "OpenAI Partner Network, ChatGPT ve API projelerine danışmanlık ve uygulama desteği sunuyor. Yazı, iş ortağı seçiminde veri bölgesi, ücret, gerçek dosyalarla deneme ve veri iadesine odaklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "e2662bfc5bd482f0e6ce2adc3ddac5daec2c37ed68b808622b763a9f45f9d44b"
     },
     {
       "id": "openai-patch-the-planet-ile-acik-kaynak-guvenligine-ai-destegi-veriyor",
@@ -263,7 +327,9 @@
       "oldTitle": "Patch the Planet: AI araştırma, insan yaması, lockfile",
       "oldSummary": "Bulunan açık, yama yayınlanmadan tweet’lenmez.",
       "title": "Patch the Planet ve açık kaynak güvenliği",
-      "summary": "Yapay zekâ destekli açık araştırmalarında bulgunun doğrulanması, düzeltmenin hazırlanması ve bağımlılıkların güncellenmesi aşamaları."
+      "summary": "Patch the Planet, açık kaynak güvenliğinde yapay zekâ araştırmasını insan uzman incelemesiyle birleştiriyor. Bulgu doğrulama, sorumlu bildirim ve bağımlılık takibi süreçleri açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "f5112b6a2d83f545634026355dd5223032c84c27464918d47559d687f3bf392b"
     },
     {
       "id": "openai-ve-broadcom-yapay-zeka-icin-jalapeno-inference-cipini-tanitti",
@@ -271,7 +337,9 @@
       "oldTitle": "Jalapeno inference çipi: maliyet, hız, sizin ChatGPT faturanız",
       "oldSummary": "Özel silikon, bu gece telefonunuza inmez.",
       "title": "Yapay zekâ çıkarım çiplerinde hız ve maliyet",
-      "summary": "Özel amaçlı yapay zekâ çiplerini değerlendirirken çıkarım iş yükü, enerji tüketimi ve hizmet maliyeti arasındaki ilişki."
+      "summary": "Jalapeno yazısı, yapay zekâ modellerini eğitmekle yanıt üretmek arasındaki donanım farkını açıklıyor. OpenAI ve Broadcom’un özel çip yaklaşımı enerji, bellek ve çıkarım maliyetiyle ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "6bae7a589a5909700080a5fc2677a4d555bbb33fa311d13fc25972e7e1427f9d"
     },
     {
       "id": "playstation-plus-haziran-katalogunda-final-fantasy-xvi-one-cikti",
@@ -279,7 +347,9 @@
       "oldTitle": "PlayStation Plus haziran kataloğu: Extra/Premium kime yeter?",
       "oldSummary": "Büyük isim görmek yeterli değil; katman, depolama ve bitirme süresi katalog değerini belirler.",
       "title": "PlayStation Plus kataloğunda abonelik katmanı seçimi",
-      "summary": "Katalog oyunlarını desteklenen cihazlar, Extra ve Premium kapsamı, depolama ihtiyacı ve erişim süresi üzerinden değerlendirme rehberi."
+      "summary": "PlayStation Plus’ın haziran yazısında Final Fantasy XVI, Sonic X Shadow Generations, Kingdom Come ve Life is Strange öne çıkıyor. Extra/Premium erişimi ile oyunların farklı oynanış süreleri açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "d7b852f74c12d8f429943938d99fe6fc6103f7a1f0bd398f88de4e75fe1d30f0"
     },
     {
       "id": "prime-video-haziran-2026-takviminde-vox-machina-ve-yeni-orijinaller-var",
@@ -287,7 +357,9 @@
       "oldTitle": "Prime Video haziran: Vox Machina 4 ve 2 başlık",
       "oldSummary": "Season 4, önceki sezonu bitirme borcudur.",
       "title": "Prime Video’da yeni sezon ve yapımlar nasıl takip edilir?",
-      "summary": "Yeni yapımları önceki sezon bilgisi, bölüm süresi ve bölgesel erişim üzerinden değerlendirerek izleme planı oluşturma rehberi."
+      "summary": "Prime Video’nun haziran takviminde The Legend of Vox Machina’nın dördüncü sezonu ve Every Year After anılıyor. Önceki sezonlar, yaş sınıflandırması ve indirme seçenekleri yazıda ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "31c433f376ab35ef9ce293da1f9e7a8f626cc5250c53493fbd3ff0180360c6af"
     },
     {
       "id": "samsung-galaxy-watch-icin-yapay-zeka-destekli-saglik-ozelliklerini-duyurdu",
@@ -295,7 +367,9 @@
       "oldTitle": "Galaxy Watch AI sağlık: eğilim, teşhis değil, pil",
       "oldSummary": "Proaktif rehber, kırmızı uyarıda hekim cümlesini silmez.",
       "title": "Galaxy Watch’ta yapay zekâ destekli sağlık takibi",
-      "summary": "Saatin sunduğu ölçüm ve eğilim bilgilerini değerlendirirken kullanım koşulları, pil tüketimi ve sağlık özelliklerinin sınırları."
+      "summary": "Galaxy Watch’ın yapay zekâ özellikleri uyku, stres ve sağlık eğilimlerine odaklanıyor. Ölçüm koşulları, düzenli kullanım ve sağlık verisinin gizliliği; tanı koyma sınırından ayrı anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "9a3c2c92d25ad44e37ca54fe48bf80eb6880adc8604f5466ee52fc1ba769629c"
     },
     {
       "id": "samsung-vivatech-2026da-baglantili-bakim-vizyonunu-sergiledi",
@@ -303,7 +377,9 @@
       "oldTitle": "Samsung VivaTech: connected care, izin, cihaz ağı",
       "oldSummary": "Telefon, saat ve ev cihazı aynı rıza kutusunu varsaymaz.",
       "title": "Samsung’un bağlantılı bakım yaklaşımında veri paylaşımı",
-      "summary": "Telefon, saat ve ev cihazları arasında veri paylaşımı, kullanıcı izinleri ve farklı cihazların birlikte çalışması üzerine bir değerlendirme."
+      "summary": "Samsung’un VivaTech 2026’daki connected care yaklaşımı saat, telefon ve ev cihazlarını birbirine bağlıyor. Sağlık verisinin hangi amaçla saklandığı ve paylaşımın nasıl iptal edildiği ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "5c7f0c394b6fc9a319206a251032481e45bddcd7382b4bf47447c7ecda780301"
     },
     {
       "id": "xbox-22-26-haziran-haftasinda-cikacak-yeni-oyunlari-listeledi",
@@ -311,7 +387,9 @@
       "oldTitle": "Haziran sonu Xbox takvimi: kısa pencere, seçici indirme",
       "oldSummary": "Haftanın bütün oyunlarını indirmek yerine cihaz ve süreye göre iki başlık seçmek daha işe yarar.",
       "title": "Xbox’ın haziran sonu oyun çıkışlarını takip etme rehberi",
-      "summary": "Haftalık çıkış listelerini cihaz desteği, oyun türü ve depolama gereksinimleri üzerinden değerlendirmek için temel kontroller."
+      "summary": "Xbox’ın 22–26 Haziran çıkışları konsol ve PC için aynı listede toplanıyor. Yazı, platform satırını, Game Pass kapsamını ve ayrı satın alma gerektiren oyunları ayırmanın önemini açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "51ad2ab962e943e28bdd96f8f763ebb9043db6b67b777de13f819c062071415c"
     },
     {
       "id": "xbox-games-showcase-2026-oyun-dunyasinda-yeni-duyurularla-tamamlandi",
@@ -319,7 +397,9 @@
       "oldTitle": "Xbox Games Showcase 2026: duyurudan sonra ne takip edilmeli?",
       "oldSummary": "Sahne gösterisi heyecan üretir; satın alma kararı çıkış penceresi, cihaz ve Game Pass notu netleşince verilir.",
       "title": "Xbox Games Showcase 2026 duyuruları nasıl takip edilir?",
-      "summary": "Oyun sunumlarından sonra çıkış aralığı, platform ve abonelik kapsamına ilişkin resmî bilgileri kontrol etme rehberi."
+      "summary": "Xbox Games Showcase duyuruları kesin tarihli oyunlar, geliştirme aşamasındaki projeler ve donanım vaatleri olarak ayrılıyor. Fragmanla tamamlanmış sürümün neden aynı bilgi olmadığı anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "50dedc0fdc23c013ade71c8d47aef3b28b4bc562adf2b8b217ecdd4a0869d6e7"
     },
     {
       "id": "xbox-insiders-icin-gamertag-oyun-merkezi-ve-istek-listesi-guncellemeleri-geldi",
@@ -327,7 +407,9 @@
       "oldTitle": "Xbox Insider güncellemesi: test özelliğini ne zaman ciddiye almalı?",
       "oldSummary": "Insider duyurusu ürün vaadi değildir; halka açık sürüme geçmeden satın alma kararına temel olmaz.",
       "title": "Xbox Insider özellikleri ve test sürümleri",
-      "summary": "Insider programındaki yenilikleri değerlendirirken test kanalı, hesap uygunluğu ve genel sürüme geçiş durumuna bakılması gereken noktalar."
+      "summary": "Xbox Insider’da gamertag, Game Hubs ve istek listesi arayüzleri deneniyor. Değişikliklerin bütün kullanıcılara değil, belirli test grupları ve cihazlara açıldığı açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "80d0e6c17791b01b7b20e70b39b7baa4af9c65fd92dcc61b9dac0e4bf06c732c"
     },
     {
       "id": "chatgpt-nedir-openaiin-yapay-zeka-asistani-neler-yapabiliyor",
@@ -335,7 +417,9 @@
       "oldTitle": "ChatGPT Nedir? OpenAI’ın Yapay Zekâ Asistanı Neler Yapabiliyor?",
       "oldSummary": "OpenAI tarafından geliştirilen ChatGPT; metin hazırlama, internet araştırması, kodlama, dosya analizi, görsel üretme ve çok aşamalı görevleri yürütme gibi farklı işlemlerde kullanılabiliyor. Yapay zekâ araçlarının kullanım alanı genişlerken",
       "title": "ChatGPT nedir, hangi işlerde kullanılabilir?",
-      "summary": "ChatGPT’nin metin hazırlama, araştırma, kodlama ve dosya analizi gibi kullanım alanları; özelliklerin erişim koşulları ve yanıtları kontrol etmenin önemi."
+      "summary": "ChatGPT; metin, kod, görsel ve dosyalarla çalışabiliyor. Makale; Canvas, Projects, Deep Research, sesli görüşme ve agent özelliklerinin kullanımını, erişim sınırlarıyla birlikte açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "da745da33e471b0bd025724ee12586210b7e3a9ead1501f9af72ba34cbc0f09c"
     },
     {
       "id": "acik-kaynak-projeler-teknoloji-dunyasinda-etkisini-artiriyor",
@@ -343,7 +427,9 @@
       "oldTitle": "Açık kaynağı işte kullanmak: lisans, bakım, çatal",
       "oldSummary": "GitHub yıldızı, güvenlik denetimi değildir.",
       "title": "Açık kaynak projeleri işte kullanma rehberi",
-      "summary": "Bir açık kaynak projesini ekibe almadan önce lisansını, bakım durumunu, bağımlılıklarını ve güvenlik bildirimlerini değerlendirme adımları."
+      "summary": "Açık kaynak paketi seçerken LICENSE dosyası, son güncellemeler ve bakım ekibi inceleniyor. Makale, kilit dosyası ve bağımlılık envanterinin ekip içindeki rolünü de açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "1f5fcba66305b5465d367550a4b9710131f0f974f2c2cd1e00605294f41befba"
     },
     {
       "id": "akilli-ev-cihazlari-daha-uyumlu-hale-geliyor",
@@ -351,7 +437,9 @@
       "oldTitle": "Akıllı evde uyumluluk: Matter, köprü ve gerçek maliyet",
       "oldSummary": "Yeni standartlar işe yarar; ancak evdeki eski priz ve ampul köprü ister.",
       "title": "Akıllı evde Matter ve cihaz uyumluluğu",
-      "summary": "Akıllı ev ürünlerini seçerken Matter desteği, köprü gereksinimi, mevcut cihazlarla uyumluluk ve toplam kurulum maliyeti."
+      "summary": "Matter ve Thread desteği tek başına bütün akıllı ev cihazlarını uyumlu hâle getirmiyor. Makale; köprü ihtiyacı, mevcut Wi-Fi ağı ve internet kesildiğinde cihazların çalışmasını ele alıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "2cb6f013c7dfc57821d34c4323dae1c7e1252d58c5d74dccab9f6eacfec1e5e3"
     },
     {
       "id": "android-telefonlarda-dosya-paylasimi-daha-kolay-hale-geliyor",
@@ -359,7 +447,9 @@
       "oldTitle": "Android’de dosya gönderme: Nearby, USB, bulut",
       "oldSummary": "Yakındaki cihaz, iki marka ve iki hesapta bazen birbirini görmez.",
       "title": "Android telefonlarda dosya paylaşma yöntemleri",
-      "summary": "Yakındaki cihazlarla paylaşım, USB bağlantısı ve bulut bağlantılarını dosya boyutu, izinler ve bağlantı koşulları açısından karşılaştırıyoruz."
+      "summary": "Quick Share’da Wi-Fi, Bluetooth ve görünürlük ayarları dosya aktarımını etkiliyor. Makale, kısa dosyaların yakındaki paylaşımını büyük dosyalarda kablo kullanımıyla karşılaştırıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "5b7360e0a7375f59241ca92fde6eea3daeeaadcae5224b69fb55c074275aa393"
     },
     {
       "id": "api-kullaniminda-hiz-ve-guvenilirlik-neden-onemli",
@@ -367,7 +457,9 @@
       "oldTitle": "API seçimi: gecikme, kota ve hata bütçesi",
       "oldSummary": "Demo milisaniyesi, fatura günündeki p95 değildir.",
       "title": "API seçerken gecikme, kota ve güvenilirlik",
-      "summary": "Bir API hizmetini ortalama yanıt süresinin yanında yoğun yük, hata oranı, kullanım kotası ve maliyet üzerinden değerlendirme rehberi."
+      "summary": "API hizmetlerinde p95 gecikmesi, kota ve hata oranı birlikte değerlendiriliyor. 429/5xx hataları, yeniden deneme, webhook imzaları ve aynı işlemin iki kez yürütülmesini önleme yazının başlıkları.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "07dff45f5959da5dfdf0716dac4e9145ddeb803a12c66fa9649a634d1e4cb86d"
     },
     {
       "id": "bagimsiz-oyunlar-yaratici-fikirleriyle-one-cikiyor",
@@ -375,7 +467,9 @@
       "oldTitle": "Bağımsız oyun seçme rehberi: kısa seans, niş tür, düşük pişmanlık",
       "oldSummary": "Indie vitrinleri ilham verir; iyi seçim, süreyi ve demoyu okumaktan geçer.",
       "title": "Bağımsız oyun seçerken tür, demo ve oyun süresi",
-      "summary": "Bağımsız oyunları oyun mekaniği, demo, sistem gereksinimleri ve ayırabileceğiniz süreye göre değerlendirmek için öneriler."
+      "summary": "Bağımsız oyunlarda demo, erken erişim ve oyun süresi seçimde belirleyici olabiliyor. Yazı, kısa anlatı ve bulmaca oyunlarını uzun simülasyonlarla karşılaştırıp güncelleme takibine değiniyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "22865b4a7cbb78d2207e6601b8f0017dfd08e013cdfbdf011407911601fbb184"
     },
     {
       "id": "belgesel-onerileri-teknoloji-ve-doga-meraklilarini-hedefliyor",
@@ -383,7 +477,9 @@
       "oldTitle": "Teknoloji ve doğa belgeseli nasıl seçilir?",
       "oldSummary": "Haftalık ‘öneri’ başlığı, sizin 50 dakikanızı doldurmaz; süzgeç doldurur.",
       "title": "Teknoloji ve doğa belgeseli seçme rehberi",
-      "summary": "Belgeselleri konu, anlatım biçimi, kaynak kullanımı, bölüm süresi ve erişilebilirlik bilgileri üzerinden değerlendirme rehberi."
+      "summary": "Belgesel seçiminde bölüm süresi, anlatıcı dili ve bölümlerin bağımsız izlenebilmesi ele alınıyor. Teknoloji yapımlarındaki şirket etkisiyle doğa belgesellerindeki yaş sınıflandırması da açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "192a4603d58f41bfc82ae49858350c95d7ec69609facb79bf01d04fa12c21df1"
     },
     {
       "id": "bilgisayar-bakimi-performansi-nasil-etkiler",
@@ -391,7 +487,9 @@
       "oldTitle": "Bilgisayar bakımı: toz, termal macun, kablo",
       "oldSummary": "Tozlu filtre, yeni RAM’den daha çok FPS yer.",
       "title": "Bilgisayar bakımında temizlik ve sıcaklık kontrolü",
-      "summary": "Toz birikimi, hava akışı ve çalışma sıcaklıklarını kontrol ederek bilgisayar bakımını planlamak için temel adımlar."
+      "summary": "Bilgisayarda filtre, fan ve hava girişlerinde biriken toz soğutmayı etkileyebiliyor. Makale, dizüstünün kullanıldığı zemin ile temizlik ve servis öncesi hazırlığı ele alıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "fa1390f431009436b0c15c2ad6244a1733cab2fc8d7008353e36bf28cbcd016d"
     },
     {
       "id": "bilim-kurgu-filmi-ilk-fragmaniyla-dikkat-cekti",
@@ -399,7 +497,9 @@
       "oldTitle": "Fragman nasıl okunur: bilim kurgu vaadi ve montaj hilesi",
       "oldSummary": "90 saniyelik kesit, 130 dakikalık ritmi kanıtlamaz.",
       "title": "Bilim kurgu fragmanları izlerken nelere bakılmalı?",
-      "summary": "Bir fragmanın hikâye, görsel tasarım ve atmosfer hakkında sunduğu ipuçlarını değerlendirirken kurgu ve tanıtımın sınırları."
+      "summary": "Bilim kurgu fragmanları ton, görsel anlatım ve açıklanan tarih üzerinden inceleniyor. İlk görüntülerdeki renk, ses ve kurgunun son filmden farklı olabileceği açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "c77e8ebea0dc68e2c23af38a814a532078718fa9506cf635651f0e1deec2c98e"
     },
     {
       "id": "bulut-depolama-servisleri-kapasite-paketlerini-guncelliyor",
@@ -407,7 +507,9 @@
       "oldTitle": "Bulut depolama paketi seçimi: fotoğraf, yedek, paylaşım",
       "oldSummary": "GB sayısı, aile fotoğrafı ile iş yedeğini aynı kutuya koymaz.",
       "title": "Bulut depolama paketi seçerken nelere bakılmalı?",
-      "summary": "Fotoğraf arşivi, dosya yedekleme ve ekip paylaşımı için kapasite, erişim izinleri, geri yükleme seçenekleri ve maliyet karşılaştırması."
+      "summary": "Bulut depolamada fotoğraf yükleme, bilgisayar yedeği ve klasör paylaşımı farklı ihtiyaçlar oluşturuyor. Otomatik yüklenen klasörler, aile üyelerinin silme yetkisi ve dosyaları geri indirme ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "8c3970fb763c4321bf254575445e3362eff66be59e2d01dfc7548f33e7b09a78"
     },
     {
       "id": "bulut-tabanli-calisma-araclari-ekiplerin-is-akisini-degistiriyor",
@@ -415,7 +517,9 @@
       "oldTitle": "Ekip için bulut ofis: ne zaman geçilir, ne zaman yerelde kalınır?",
       "oldSummary": "‘Herkes aynı dosyada’ cümlesi, izin dağınıklığını gizler.",
       "title": "Ekipler için bulut ofis araçlarına geçiş rehberi",
-      "summary": "Ortak dosya düzenleme, kullanıcı izinleri, çevrimdışı erişim ve yedekleme ihtiyaçlarını birlikte değerlendirmek için bir kontrol listesi."
+      "summary": "Bulut ofise geçişte ortak dosyanın konumu, misafir bağlantıları ve sürüm takibi önem kazanıyor. Çevrimdışı açma, paylaşım süresi ve silinen dosyaları geri getirme kontrolleri açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "ace1d6052c603bcd14b2517f9ce350499923e9c7789890507380fbc94f3c5893"
     },
     {
       "id": "dijital-servislerde-yeni-abonelik-paketleri-gundemde",
@@ -423,7 +527,9 @@
       "oldTitle": "Dijital abonelik budama rehberi: hangisi durur, hangisi iner?",
       "oldSummary": "Yeni paket, kullanılmayan eski paketi otomatik iptal etmez.",
       "title": "Dijital abonelikleri düzenleme ve iptal kontrolü",
-      "summary": "Kullanılmayan abonelikleri belirlemek, yenileme tarihlerini takip etmek ve paketlerin toplam maliyetini karşılaştırmak için pratik adımlar."
+      "summary": "Dijital abonelikleri düzenlemek için banka ekstresindeki tekrarlayan ödemeler ile gerçek kullanım karşılaştırılıyor. Deneme bitişleri, yıllık ödeme ve aile planlarının toplam maliyeti ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "ab1325fbf9693f8fdfbc3f8bfe583e897d1686228d4b5248bb6f5303b36db297"
     },
     {
       "id": "donanim-pazarinda-fiyat-ve-performans-dengesi-degisiyor",
@@ -431,7 +537,9 @@
       "oldTitle": "Donanım alırken fiyat/performans: watt, garanti, ikinci el",
       "oldSummary": "Vitrindeki FPS, 650W eski PSU’da gelmez.",
       "title": "Bilgisayar donanımında fiyat ve performans dengesi",
-      "summary": "Donanım seçeneklerini kullanım amacı, güç ihtiyacı, garanti ve yükseltme imkânıyla birlikte değerlendirme rehberi."
+      "summary": "Donanım bütçesi monitör çözünürlüğü, hedef kare hızı, güç kaynağı ve kasa hava akışıyla birlikte ele alınıyor. İkinci el ürünlerde fatura ve garanti kontrolünün önemi de açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "d9d65e3a80f60aed6093601123428b292275ed44101f48221bc6bb42fba1766a"
     },
     {
       "id": "e-spor-turnuvalarinda-final-haftasi-heyecani-basladi",
@@ -439,7 +547,9 @@
       "oldTitle": "E-spor final haftasını izlerken bilinmesi gerekenler",
       "oldSummary": "Final haftası içerik üretir; izleyici için format, VOD ve resmi yayın adresi yeterlidir.",
       "title": "E-spor turnuvalarını takip etme rehberi",
-      "summary": "Turnuva formatı, maç takvimi, saat dilimi ve resmî canlı yayın ya da tekrar bağlantılarını kontrol etmek için temel bilgiler."
+      "summary": "E-spor finallerinde bo3/bo5 formatı, üst-alt tablo ve resmî yayın bağlantıları açıklanıyor. Maç tekrarlarına erişim ve sahte yayın adreslerinden kaçınma yazının diğer başlıkları.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "47c07e812e880f15dead40b7da08405bc933b88173db8812ed43bbffefb02c2b"
     },
     {
       "id": "egitimde-yapay-zeka-destekli-calisma-araclari-yayginlasiyor",
@@ -447,7 +557,9 @@
       "oldTitle": "Öğrenci için yapay zekâ: açıklama evet, ödev hayır",
       "oldSummary": "Cevabı yapıştırmak, öğrenmeyi kısaltmaz; yakalanma riskini kısaltır.",
       "title": "Öğrenciler için yapay zekâ destekli çalışma araçları",
-      "summary": "Konu açıklaması, alıştırma ve dil pratiğinde yapay zekâ kullanımı; kaynak doğrulama ve okulun kullanım kurallarına dikkat edilecek noktalar."
+      "summary": "Yapay zekâyla kavram açıklaması, alıştırma sorusu ve dil pratiği yapılabiliyor. Yazı, ödevi doğrudan yazdırmak yerine öğrenmeyi destekleyen kullanım ile kaynak kontrolünü örneklerle anlatıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "7264082c713a54ff766d1fcde62593f01d365679492353e635874901b40028aa"
     },
     {
       "id": "ekran-teknolojilerinde-parlaklik-ve-enerji-verimliligi-yarisi",
@@ -455,7 +567,9 @@
       "oldTitle": "Ekran parlaklığı: nit, HDR ve elektrik faturası",
       "oldSummary": "2000 nit, perdeli odada göz yorar; güneşli salonda işe yarar.",
       "title": "Ekran seçiminde parlaklık, HDR ve enerji tüketimi",
-      "summary": "Parlaklık değerlerini izleme ortamı, HDR desteği ve enerji tüketimiyle birlikte değerlendirerek ekran seçeneklerini karşılaştırma rehberi."
+      "summary": "Ekran parlaklığı oda ışığı, yansıma ve HDR içerikle birlikte değerlendiriliyor. OLED ve Mini-LED’in farklı kullanım koşulları ile film ve oyun görüntü profilleri karşılaştırılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "0b305283da2dc9febd6eea04ddde22042dc9c0a4ad406f82f8ee9d2cccbe1e50"
     },
     {
       "id": "elektrikli-araclarda-sarj-altyapisi-rekabeti-hizlandi",
@@ -463,7 +577,9 @@
       "oldTitle": "Elektrikli araç şarjı: ev, iş, yol üçgeni",
       "oldSummary": "Yoldaki 350 kW pano, sizin binanızdaki 11 kW kadar günlük değildir.",
       "title": "Elektrikli araçlarda ev ve yol şarjını planlama",
-      "summary": "Şarj seçeneklerini ev, iş yeri ve uzun yol ihtiyacına göre değerlendirirken bağlantı, güç ve kullanım maliyetine bakılması gereken noktalar."
+      "summary": "Elektrikli araçta şarj ihtiyacı ev, iş yeri ve uzun yol olarak ayrılıyor. Apartman erişimi, istasyon yoğunluğu, ödeme uygulamaları ve batarya durumunun günlük kullanıma etkisi ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "d21c97816b280ffb5cc576abb56e60e7113f4e9285cd1063ddf47a846ea4fe48"
     },
     {
       "id": "ev-internetinde-hiz-ve-gecikme-degerleri-daha-fazla-onem-kazaniyor",
@@ -471,7 +587,9 @@
       "oldTitle": "Ev interneti: Mbps değil, gecikme ve akşam saati",
       "oldSummary": "1000 Mbps yazısı, 12 ms gecikmeli oyunu garanti etmez.",
       "title": "Ev internetinde hız, gecikme ve bağlantı kararlılığı",
-      "summary": "Bağlantıyı değerlendirirken indirme hızının yanında gecikme, kablosuz kapsama ve yoğun saatlerdeki performansı ölçmek için temel adımlar."
+      "summary": "Yavaş internetin nedeni hat, modem veya Wi-Fi olabilir. Makale, akşam saatinde kablolu ölçüm yaparak bu katmanları ayırmayı; yükleme hızı, kanal ve modem konumunu kontrol etmeyi anlatıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "66046295298b5e6e7d5a8b4d9b09450bbf96194bfc2df818117b942b892bdb7b"
     },
     {
       "id": "giyilebilir-teknolojiler-saglik-takibinde-daha-iddiali",
@@ -479,7 +597,9 @@
       "oldTitle": "Akıllı saat sağlık vaadi: ne ölçülür, ne teşhis değildir?",
       "oldSummary": "Yeni sensör, doktor yerine geçmez; tutarsız kullanım ise sayıyı çöpe çevirir.",
       "title": "Akıllı saatlerde sağlık takibi ve ölçüm sınırları",
-      "summary": "Akıllı saat verilerini kullanım koşulları, ölçüm tutarlılığı ve desteklenen özellikler açısından değerlendirirken bilinmesi gerekenler."
+      "summary": "Akıllı saatlerde uyku, nabız ve stres verileri kullanım koşullarından etkilenebiliyor. Makale, tek ölçüm yerine zaman içindeki eğilimlere, pil düzenine ve sağlık verisinin gizliliğine odaklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "980696452d525acd8cfa7165b71710c85ed7e0e3c1a173f245d666c9bcce0e16"
     },
     {
       "id": "gorsel-uretme-araclari-tasarim-surecini-degistiriyor",
@@ -487,7 +607,9 @@
       "oldTitle": "Görsel üretici: taslak, kapak, yasak bölge",
       "oldSummary": "İyi prompt, marka kılavuzunun yerine geçmez.",
       "title": "Görsel üretme araçları tasarım sürecinde nasıl kullanılır?",
-      "summary": "Fikir taslağı ve kapak hazırlamada yapay zekâ araçlarının kullanımı; görsel tutarlılık, tipografi ve yayın öncesi kontrol adımları."
+      "summary": "Görsel üretme araçları fikir panosu ve kapak taslağı hazırlamada kullanılıyor. Makale; yüz tutarlılığı, tipografi, ürün fotoğrafı ve yayın öncesi insan onayını tasarım akışı içinde açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "030580925efdcb40ac38493415fefe9cbac4734edd41c350a30dae68466a2bdf"
     },
     {
       "id": "haftanin-kisa-teknoloji-ozeti-yayinda",
@@ -495,7 +617,9 @@
       "oldTitle": "Haftanin kısa teknoloji özeti: Yapay zekâ, mobil ve oyun dünyasında one cikanlar",
       "oldSummary": "Bu hafta teknoloji gundeminde yapay zekâ araclari, mobil cihazlardaki yenilikler, oyun indirimleri ve dijital servislerdeki degisimler one cikti.",
       "title": "Haftanın teknoloji özeti: yapay zekâ, mobil ve oyun",
-      "summary": "Yapay zekâ araçları, mobil cihazlar, oyunlar ve dijital servislerle ilgili arşivde yer alan başlıkları bir araya getiren teknoloji özeti."
+      "summary": "Haftalık özet; yapay zekâ ile içerik üretimi, telefonlarda pil ve kamera, oyun indirimleri ve dijital abonelikleri bir araya getiriyor. Kaynak kontrolü, servis desteği ve kullanım maliyeti öne çıkıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "9e9bb54261410759dbe02d92676c190ef9c388189591f0c4ad1fbf4cb32c1a86"
     },
     {
       "id": "ios-ve-android-arasindaki-farklar-kullanici-deneyiminde-belirginlesiyor",
@@ -503,7 +627,9 @@
       "oldTitle": "iOS mu Android mi? 2026’da gerçek farklar",
       "oldSummary": "İkisi de ‘daha akıcı’ iddiasındadır; sizin kırılım yedek ve uygulama mağazasıdır.",
       "title": "iOS ve Android karşılaştırması: hangi özellikler önemli?",
-      "summary": "Telefon seçerken güncelleme desteği, uygulamalar, yedekleme, cihazlar arası uyum ve servis seçeneklerini karşılaştırma rehberi."
+      "summary": "iOS ve Android; uygulama yükleme, yedekleme ve diğer cihazlarla birlikte kullanım açısından karşılaştırılıyor. Family Link, Ekran Süresi, USB ile dosya aktarımı ve servis seçenekleri de ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "d2b3c80c909830f03ada2e4ad928145582cc60d4a7444e652f62accc97236cd3"
     },
     {
       "id": "kablosuz-kulakliklarda-gurultu-engelleme-ozellikleri-gelisiyor",
@@ -511,7 +637,9 @@
       "oldTitle": "ANC kulaklık: ofis, uçak, sokak için ayrı seçim",
       "oldSummary": "ANC, her gürültüyü silmez; motor ve klima ile konuşma farklıdır.",
       "title": "Gürültü engellemeli kulaklık seçme rehberi",
-      "summary": "Kulaklıkları ofis, yolculuk ve dış mekân kullanımı için gürültü engelleme, mikrofon, konfor ve pil süresi üzerinden değerlendirme rehberi."
+      "summary": "ANC kulaklıklar uçak motoru, konuşma ve rüzgârda aynı sonucu vermeyebiliyor. Yazı; doğru kulak ucu, şeffaf mod, uzun kullanım konforu ve iki cihaz arasında geçişi açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "3e9dc394dd897646a6b653b712db0cc506ffbea3f07d7603b1a2d9b3bd7759cd"
     },
     {
       "id": "kamera-odakli-akilli-telefonlar-sosyal-medya-kullanicilarini-hedefliyor",
@@ -519,7 +647,9 @@
       "oldTitle": "Sosyal medya için telefon kamerası: ışık, renk, dosya",
       "oldSummary": "200 MP, 1080p Reels’te görünmez; gürültü görünür.",
       "title": "Sosyal medya için telefon kamerası nasıl seçilir?",
-      "summary": "Fotoğraf ve video kalitesini çözünürlüğün yanında ışık koşulları, sabitleme, ses kaydı ve paylaşım sonrası görüntü üzerinden değerlendirme rehberi."
+      "summary": "Telefon kamerasında megapikselin yanında ön kamera, düşük ışık, optik yakınlaştırma ve video ayarları inceleniyor. Sosyal medya filtreleri, dosya boyutu ve depolama ihtiyacı da ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "1a68e9ba1f2b45e4567f15fae429faea8b970d5852e8a5b1f30b4152729c76f9"
     },
     {
       "id": "katlanabilir-telefonlarda-2026-rekabeti-hizlandi",
@@ -527,7 +657,9 @@
       "oldTitle": "Katlanabilir telefon: menteşe, yazılım, tamir faturası",
       "oldSummary": "Açık ekran büyüktür; kapalı dış ekran küçük ve yazılım yarım kalabilir.",
       "title": "Katlanabilir telefon alırken ekran, menteşe ve servis",
-      "summary": "Katlanabilir modelleri ekran kullanımı, uygulama uyumu, dayanıklılık bilgileri ve onarım seçenekleri üzerinden karşılaştırmak için temel noktalar."
+      "summary": "Katlanabilir telefonlarda iç ekran, menteşe ve açık-kapalı uygulama düzeni kullanım deneyimini etkiliyor. İç ekran onarımı, garanti kapsamı ve PDF okuma gibi kullanım örnekleri açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "c7c0202a688f875ce9fe474cbfe79d8a5f9eaa4448aa90a4c5adba976701580d"
     },
     {
       "id": "kucuk-isletmeler-yapay-zeka-ile-otomasyon-firsatlarini-arastiriyor",
@@ -535,7 +667,9 @@
       "oldTitle": "Küçük işletmede yapay zekâ: hangi iş otomatikleşir?",
       "oldSummary": "İlk bot, muhasebeyi değil, tekrarlayan mesajı hedeflemelidir.",
       "title": "Küçük işletmelerde yapay zekâ ile otomasyon",
-      "summary": "Sık sorulan sorular, randevu ve sipariş süreçlerinde otomasyon fırsatlarını maliyet, veri gizliliği ve çalışan onayıyla birlikte değerlendirme rehberi."
+      "summary": "Küçük işletmelerde sık sorulan fiyat, randevu ve kargo soruları otomasyona örnek gösteriliyor. Makale, yanıt taslağından form toplamaya geçişi; maliyet ve müşteri verisiyle birlikte anlatıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "417babd13f17bbba2aca0b82f4e005d78303fbfa303c695e5c7b95b0bc1725fd"
     },
     {
       "id": "kult-serinin-devam-filmi-icin-hazirliklar-basladi",
@@ -543,7 +677,9 @@
       "oldTitle": "Devam filmi haberi: ne zaman heyecan, ne zaman bekleyiş?",
       "oldSummary": "Geliştirme, çekim değildir; çekim, vizyon tarihi değildir.",
       "title": "Devam filmi duyurularında hangi bilgiler kesinleşmiş olur?",
-      "summary": "Proje geliştirme, çekim ve gösterim aşamalarını ayırarak devam filmi haberlerinde resmî olarak açıklanan bilgileri değerlendirme rehberi."
+      "summary": "Devam filmi haberlerinde geliştirme, çekim ve vizyon aşamaları ayrı bilgiler sunuyor. Kadro söylentilerinin anlaşma sayılmadığı ve ön satış için kesin tarihin önemi açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "a9c42d2048dabb1c3049cde3e566dff76ff74295b05b000379865bb4c92ec2e7"
     },
     {
       "id": "laptoplarda-yapay-zeka-islemcileri-daha-fazla-kullanilacak",
@@ -551,7 +687,9 @@
       "oldTitle": "Yapay zekâ işlemcili dizüstü: NPU kime lazım?",
       "oldSummary": "NPU rozeti, 16 GB RAM tavanını kaldırmaz.",
       "title": "NPU’lu dizüstü bilgisayar kimler için uygun?",
-      "summary": "Yapay zekâ işlem birimini desteklenen uygulamalar, bellek, pil süresi ve günlük kullanım ihtiyacıyla birlikte değerlendirmek için temel bilgiler."
+      "summary": "NPU’lu dizüstülerde arka plan bulanıklaştırma ve canlı altyazı gibi işler ile büyük yerel modellerin ihtiyaçları ayrılıyor. Bellek, GPU, soğutma ve veri ayarlarının rolü açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "730387b7f80bf910547fb6c36b111d85edd426085665e45f32b2cd9e701df880"
     },
     {
       "id": "mini-pc-modelleri-ev-ve-ofis-kullanimi-icin-yayginlasiyor",
@@ -559,7 +697,9 @@
       "oldTitle": "Mini PC: ev ofisi, medya, sessizlik",
       "oldSummary": "Cep boyu kasa, oyun kulesinin watt’ını ve soğutmasını taşımaz.",
       "title": "Ev ve ofis için mini PC seçme rehberi",
-      "summary": "Mini bilgisayarları işlemci, bağlantılar, yükseltme seçenekleri, soğutma ve kullanım amacı üzerinden karşılaştırma rehberi."
+      "summary": "Mini PC’ler ofis, medya ve hafif işler üzerinden değerlendiriliyor. RAM’in değiştirilebilmesi, NVMe yuvası, monitör çıkışları, fan sesi ve boşta güç tüketimi yazının somut kontrol noktaları.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "26ec3c71a16736f7c32b7fd29d51b2e7f6568d4bf9d23120154c55437cbf6af9"
     },
     {
       "id": "mobil-uygulama-gelistirmede-performans-odakli-yeni-yaklasimlar",
@@ -567,7 +707,9 @@
       "oldTitle": "Mobil uygulamada performans: ilk açılış, ısınma, ağ",
       "oldSummary": "Yeni framework, soğuk açılışı tek başına düzeltmez.",
       "title": "Mobil uygulamalarda açılış ve çalışma performansı",
-      "summary": "İlk açılış, ağ istekleri, bellek tüketimi ve arayüz akıcılığını ölçerek mobil uygulamadaki performans sorunlarını belirleme adımları."
+      "summary": "Mobil uygulamada soğuk açılış, kare süresi ve ağ istekleri performansı etkiliyor. SDK’ları erteleme, doğru boyutlu görseller ve gerçek orta segment cihazla ölçüm örnekleri anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "8d36263952c21f736eb034c09b73327ed8b50784a33f4031b4c3e0a3487b49de"
     },
     {
       "id": "mobil-uygulamalarda-yapay-zeka-destekli-yeni-donem-basladi",
@@ -575,7 +717,9 @@
       "oldTitle": "Telefondaki yapay zekâ: hangi özellik yerelde kalır?",
       "oldSummary": "‘Cihazda çalışır’ yazısı, her fotoğrafın buluta gitmediği anlamına gelmeyebilir.",
       "title": "Mobil uygulamalarda cihaz içi ve bulut tabanlı yapay zekâ",
-      "summary": "Yapay zekâ özelliklerinin nerede çalıştığını; veri paylaşımı, internet bağlantısı ve cihaz kaynaklarına etkisi üzerinden değerlendirme rehberi."
+      "summary": "Telefondaki fotoğraf düzenleme, özetleme ve çeviri özelliklerinde verinin cihazdan çıkıp çıkmadığı inceleniyor. Çevrimdışı dil paketleri, bulut ayarları ve arka planda albüm taraması ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "f4a6cb23c1424380a81dd39f8b2261eb9557a3e5ab4ddb25a3d30506e3acb877"
     },
     {
       "id": "ofis-bilgisayari-alirken-nelere-dikkat-edilmeli",
@@ -583,7 +727,9 @@
       "oldTitle": "Ofis bilgisayarı: sessizlik, port, yönetim, gürültü",
       "oldSummary": "RGB kasa, muhasebe masasında gürültü ve toz üretir.",
       "title": "Ofis bilgisayarı seçerken performans ve bağlantılar",
-      "summary": "Ofis yazılımları, çoklu ekran, bağlantı noktaları, çalışma sesi ve servis ihtiyaçlarına göre bilgisayar seçmek için kontrol listesi."
+      "summary": "Ofis bilgisayarında çift ekran bağlantısı, sessizlik, güvenlik özellikleri ve servis desteği öne çıkıyor. Toplu alımda aynı model ve sistem imajı kullanmanın bakım üzerindeki etkisi açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "c22cefdf86f46638b6e8ad23bdae1cb558eb4694ba43c0011fb6745b5a923485"
     },
     {
       "id": "orta-segment-telefonlarda-fiyat-performans-yarisi-buyuyor",
@@ -591,7 +737,9 @@
       "oldTitle": "Orta segment telefon: nerede para, nerede ödün?",
       "oldSummary": "Flagship kamerasının slaytı, orta segmentin gece fotoğrafı değildir.",
       "title": "Orta segment telefonlarda fiyat ve özellik karşılaştırması",
-      "summary": "Orta segment modelleri ekran, kamera, pil, güncelleme desteği ve servis seçenekleriyle birlikte değerlendirerek bütçeye uygun seçim yapma rehberi."
+      "summary": "Orta segment telefonlar güncelleme süresi, depolama, telefoto kamera ve servis ağı üzerinden karşılaştırılıyor. Ekran titreşimi hassasiyeti ile mağazada kullanım denemesine de değiniliyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "7961289c36411fabcfbb135bc8c50fa4dcee0af64f7c6f8265284cbbe3cf6acf"
     },
     {
       "id": "oyuncu-bilgisayarlarinda-ekran-karti-secimi-yeniden-gundemde",
@@ -599,7 +747,9 @@
       "oldTitle": "Oyuncu PC’sinde ekran kartı seçimi: 1080p, 1440p, 4K gerçeği",
       "oldSummary": "Kartın vitrin modeli değil, monitörünüzün hertz’i ve kasanın güç bütçesi karar verir.",
       "title": "Oyun bilgisayarında ekran kartı nasıl seçilir?",
-      "summary": "Ekran kartını monitör çözünürlüğü, yenileme hızı, oynanan oyunlar, güç kaynağı ve kasa uyumluluğuna göre değerlendirme rehberi."
+      "summary": "Ekran kartı seçimi 1080p, 1440p ve 4K hedeflerine göre ele alınıyor. VRAM, güç kaynağı, kasa boyutu ve kare üretiminin gecikmeyle ilişkisi açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "06986a7ad5a8314a126ccddd7eed9a957e659d2f92865887ceae820e42397832"
     },
     {
       "id": "robot-supurge-modellerinde-haritalama-teknolojisi-gelisiyor",
@@ -607,7 +757,9 @@
       "oldTitle": "Robot süpürge: harita, eşik, bakım maliyeti",
       "oldSummary": "Güzel harita, 2 cm eşiği çıkamayan tekerleği kurtarmaz.",
       "title": "Robot süpürgede haritalama, eşikler ve bakım",
-      "summary": "Robot süpürge seçerken evin yerleşimi, zemin yapısı, engeller, haritalama özellikleri ve sarf malzemesi maliyetlerine bakılması gereken noktalar."
+      "summary": "Robot süpürgede eşik geçişi, saç dolanması ve haftalık bakım günlük sonucu belirliyor. LIDAR haritalama, filtre-fırça maliyeti, istasyon sesi ve ev haritasının buluta aktarımı ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "c18e2cd3eaee2e310763ef1ab637be3202fdbfff81b7bfe55e1f94753094b01a"
     },
     {
       "id": "siber-guvenlik-yamalarini-geciktirmek-buyuk-risk-olusturuyor",
@@ -615,7 +767,9 @@
       "oldTitle": "Yama disiplini: ev ve küçük ofis için 48 saat kuralı",
       "oldSummary": "‘Sonra bakarım’ , botnet’in en sevdiği cümledir.",
       "title": "Ev ve küçük ofiste güvenlik güncellemelerini yönetme",
-      "summary": "Güvenlik yamalarını önceliklendirme, yedek alma, cihazları güncelleme ve işlem sonrası kontrolleri planlama rehberi."
+      "summary": "Makale, işletim sistemiyle birlikte tarayıcı, VPN ve yönlendirici güncellemelerini de takip etmeyi öneriyor. Yedek alma, önce tek cihazda deneme ve ağdan bağımsız yedek kopyası üzerinde duruluyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "30bb15093a11e43c0e1c2849951afaf9c95f53b356e1d2021b52469589c27c74"
     },
     {
       "id": "sirketler-musteri-hizmetlerinde-yapay-zeka-asistanlarini-deniyor",
@@ -623,7 +777,9 @@
       "oldTitle": "Müşteri hizmeti botu: ne zaman insan, ne zaman taslak?",
       "oldSummary": "Bot, iade ve öfke hattında espri yapmamalıdır.",
       "title": "Müşteri hizmetlerinde yapay zekâ asistanları",
-      "summary": "Müşteri sorularına yanıt hazırlama, güncel bilgilere erişim ve gerektiğinde insan temsilciye geçiş için dikkat edilmesi gereken noktalar."
+      "summary": "Müşteri hizmeti botları için sık sorulan sorular ve kargo takibi örnek gösteriliyor. Onaylı yanıtlar, canlı fiyat-stok bilgisi ve insan temsilciye geçişin görünür olması gerektiği açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "a54ad574f0353583b63def8c6137a2e657178e0e6c9d2985d465d27000545a4c"
     },
     {
       "id": "sosyal-medya-uygulamalarinda-guvenlik-ozellikleri-artiyor",
@@ -631,7 +787,9 @@
       "oldTitle": "Sosyal medya güvenliği: varsayılanı kapatmak bir özelliktir",
       "oldSummary": "Uygulama ‘güvenlik güncellendi’ der; varsayılan hâlâ herkese açıktır.",
       "title": "Sosyal medya hesaplarında gizlilik ve güvenlik ayarları",
-      "summary": "Hesap görünürlüğü, uygulama izinleri, oturumlar ve ek doğrulama seçeneklerini gözden geçirmek için pratik bir kontrol listesi."
+      "summary": "Sosyal medya güvenliğinde eski oturumlar, tekrar kullanılan şifreler ve konum paylaşımı ele alınıyor. Uygulamayla iki aşamalı doğrulama, kurtarma adresi ve bağlı uygulamaları kontrol etme anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "309b6f558bb082900516b60e89252872f047465844ae3f69a444188e59650bd1"
     },
     {
       "id": "ssd-fiyatlarindaki-degisim-bilgisayar-toplamayi-etkiliyor",
@@ -639,7 +797,9 @@
       "oldTitle": "SSD alırken: TBW, DRAM, yedek, fiyat dalgası",
       "oldSummary": "7000 MB/s yazısı, kopyalanan 200 GB’lık arşivde ısınır ve düşer.",
       "title": "SSD seçerken kapasite, dayanıklılık ve hız",
-      "summary": "SSD modellerini kapasite, bağlantı standardı, dayanıklılık bilgisi, uzun aktarım performansı ve yedekleme ihtiyacı üzerinden değerlendirme rehberi."
+      "summary": "SSD’lerde sistem diski ile arşiv diskinin ihtiyaçları ayrılıyor. TBW, DRAM/HMB, soğutma ve garanti açıklanırken tek büyük diskin bağımsız yedek kopyasının yerini tutmadığı vurgulanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "3d649098f3aa10d758bb0ea1a5cdf4a717739ec30bddac1f906dcc28fdba2e3e"
     },
     {
       "id": "teknoloji-alisverisinde-garanti-ve-servis-destegi-neden-onemli",
@@ -647,7 +807,9 @@
       "oldTitle": "Teknoloji alışverişinde garanti: kutu fiyatından önce",
       "oldSummary": "İki yıl garanti yazısı, kapıdaki yetkili servis yoksa kâğıttır.",
       "title": "Teknoloji alışverişinde garanti ve servis kontrolü",
-      "summary": "Satıcı, garanti kapsamı, servis ağı ve iade koşullarını kontrol ederek ürünün satış sonrası desteğini değerlendirmek için temel adımlar."
+      "summary": "Teknoloji alışverişinde faturadaki satıcı unvanı, seri numarası ve yetkili servis ağı kontrol ediliyor. Distribütör ve ithalatçı garantisi ile yerinde servis ve kargoyla onarım farkları ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "9418ebe711fb9bcc5c768424aa6d598eb0e87ec5ddf3349aee496035e4e1fefc"
     },
     {
       "id": "teknoloji-alisverisinde-kampanya-donemi-basladi",
@@ -655,7 +817,9 @@
       "oldTitle": "Kampanya dönemi: sepet, fiyat geçmişi, stok tuzağı",
       "oldSummary": "Kırmızı etiket, dünün şişirme listesinden inmiş olabilir.",
       "title": "Teknoloji kampanyalarında fiyat ve satıcı kontrolü",
-      "summary": "İndirimleri fiyat geçmişi, satıcı bilgisi, ürün modeli ve toplam ödeme tutarı üzerinden karşılaştırmak için alışveriş kontrol listesi."
+      "summary": "Kampanyalarda fiyat geçmişi, satıcı, kargo ve iade koşulları birlikte inceleniyor. Sepeti kargo eşiği için büyütmek ve stok sayaçlarıyla acele karar vermek gibi alışveriş örnekleri anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "11fea80190ca693b30190e671f9f85972f6fdeaeb4a27aa65d67e7a9d5ab5bfc"
     },
     {
       "id": "teknoloji-gundeminde-bugun-one-cikan-basliklar",
@@ -663,7 +827,9 @@
       "oldTitle": "Teknoloji gündemini süzme: üç başlık kuralı",
       "oldSummary": "20 maddelik özet, hiçbiri okunmayan özetdir.",
       "title": "Teknoloji gündemini düzenli takip etme rehberi",
-      "summary": "Haberleri konu, kaynak ve yayın tarihine göre ayırarak önemli gelişmeleri takip etmek ve tekrarları elemek için bir okuma yöntemi."
+      "summary": "Teknoloji haberleri cihazı veya faturayı etkileyen, resmî kaynağı bulunan ve karar gerektiren gelişmeler olarak ayrılıyor. Geliştirici, tüketici ve yönetici için aynı haberin farklı anlamı açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "39eba6e572097aeb11bc51ee944185912324c60c1581950bc83077c9cc9840a7"
     },
     {
       "id": "telefon-alirken-dikkat-edilmesi-gereken-en-onemli-ozellikler",
@@ -671,7 +837,9 @@
       "oldTitle": "Telefon alırken: ekran, batarya, güncelleme, servis",
       "oldSummary": "Vitrin karesi, 24. aydaki yazılımı göstermez.",
       "title": "Telefon alırken ekran, pil ve güncelleme desteği",
-      "summary": "Telefon seçeneklerini günlük kullanım, ekran, kamera, pil, yazılım desteği ve servis ihtiyacına göre karşılaştırmak için temel kriterler."
+      "summary": "Telefon seçerken güvenlik güncellemesi, batarya, ekran okunabilirliği ve servis desteği öne çıkarılıyor. İkinci el alımda IMEI, hesap kilidi ve faturanın neden birlikte kontrol edildiği açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "49decb237a0c4536b4b71cae686012bced7519c8ef5e8b7e4d00d03e8bd3eb40"
     },
     {
       "id": "verimlilik-uygulamalari-gunluk-planlamayi-kolaylastiriyor",
@@ -679,7 +847,9 @@
       "oldTitle": "Görev uygulaması: bir tane seçin, gerisini kapatın",
       "oldSummary": "Beş uygulama, hiçbiri güncellenmeyen listedir.",
       "title": "Görev ve planlama uygulaması seçme rehberi",
-      "summary": "Yapılacak işleri düzenlemek için hatırlatıcı, takvim, senkronizasyon ve kullanım kolaylığı özelliklerini karşılaştırma rehberi."
+      "summary": "Görevleri tek listede tutmak, ekipte yapılacak–yapılıyor–bitti durumlarını kullanmak ve biten işleri arşivlemek anlatılıyor. Bildirim yoğunluğu ile kişisel ve iş listelerinin ayrılması ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "a4ecb6f30b85fe74afc254e90d09ce64f4cea2de32106dba22f66ac08bec2286"
     },
     {
       "id": "video-uretme-yapay-zekalari-icerik-ureticilerin-radarinda",
@@ -687,7 +857,9 @@
       "oldTitle": "Yapay zekâ video: ne zaman işe yarar, ne zaman izleyiciyi kaybeder?",
       "oldSummary": "5 saniyelik vitrin karesi, 40 saniyelik yayın ritmini kanıtlamaz.",
       "title": "Yapay zekâ ile video üretiminde taslak ve yayın kontrolü",
-      "summary": "Video üretme araçlarını sahne taslağı ve kısa içeriklerde kullanırken görüntü tutarlılığı, metin, ses ve son kurgu kontrolleri."
+      "summary": "Yapay zekâ videosunda yüz sürekliliği, el ayrıntıları ve görüntü içindeki yazılar sorun oluşturabiliyor. Makale, kısa sahne taslağı ve arka plan görüntüsünü son kurgu, ses ve metin eklemeden ayırıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "9776b30f5bd0c899574a643b2d31190980529542e65988b93f3da454273c920f"
     },
     {
       "id": "windows-pc-kullanicilari-icin-performans-ipuclari",
@@ -695,7 +867,9 @@
       "oldTitle": "Windows’ta yavaşlık: başlangıç, disk, ısınma",
       "oldSummary": "Tema ve ‘oyun modu’, dolu diski ve tozlu fanı düzeltmez.",
       "title": "Windows bilgisayarda yavaşlama nedenleri nasıl bulunur?",
-      "summary": "Başlangıç uygulamaları, depolama kullanımı ve çalışma sıcaklıklarını kontrol ederek Windows performans sorunlarını araştırma rehberi."
+      "summary": "Windows’ta yavaşlama başlangıç uygulamaları, dolu disk ve ısınma üzerinden inceleniyor. Görev Yöneticisi, güç planı, üretici sürücüleri ve zararlı yazılım taraması yazının somut adımları.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "58c5d28efc9d0224054ee28edb089d91d89c600e490e3c45ccfc47e7fb07e56a"
     },
     {
       "id": "yapay-zeka-araclari-is-dunyasinda-yeni-verimlilik-donemi-baslatti",
@@ -703,7 +877,9 @@
       "oldTitle": "İşyerinde yapay zekâ: taslak hızı, onay yavaşlığı",
       "oldSummary": "İlk taslak 10 dakikaya iner; hukuki onay hâlâ 10 gündür.",
       "title": "İş yerinde yapay zekâ kullanımı ve onay süreçleri",
-      "summary": "E-posta taslağı, toplantı özeti ve benzeri görevlerde yapay zekâyı değerlendirirken veri erişimi, sonuç kontrolü ve çalışan onayının önemi."
+      "summary": "E-posta taslağı, toplantı özeti ve kod iskeleti iş yerinde yapay zekâ kullanımına örnek veriliyor. Taslak süresiyle revizyon sayısını birlikte ölçmek, veri erişimi ve insan onayı ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "ce9e72f66169231094c8e4150380928555cf23508b00298238d8320475bd0729"
     },
     {
       "id": "yapay-zeka-destekli-arama-motorlari-klasik-aramayi-zorluyor",
@@ -711,7 +887,9 @@
       "oldTitle": "Yapay zekâ arama: ne zaman kaynak, ne zaman özet?",
       "oldSummary": "Akıcı cevap, doğrulanmış cevap değildir.",
       "title": "Yapay zekâ destekli aramada yanıtlar nasıl doğrulanır?",
-      "summary": "Arama özetindeki iddiaları kaynak sayfaları, yayın tarihleri ve bağımsız belgelerle karşılaştırarak kontrol etmek için temel adımlar."
+      "summary": "Yapay zekâ destekli arama, bağlantı listesinin yanında yanıt özeti üretiyor. Makale, tarihleri ve kaynak bağlantılarını açarak kontrol etmeyi; çelişkili bilgilerde asıl belgeye dönmeyi anlatıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "447b2c2545ab7fd4602fffe06cb508ace57c162ad378060091e67b066c737f78"
     },
     {
       "id": "yapay-zeka-iceriklerinde-guven-ve-dogrulama-daha-onemli-hale-geldi",
@@ -719,7 +897,9 @@
       "oldTitle": "Yapay zekâ metnini doğrulama: üç kaynak kuralı",
       "oldSummary": "Akıcı Türkçe, doğru Türkçe değildir.",
       "title": "Yapay zekâ metinlerinde bilgi ve kaynak doğrulama",
-      "summary": "Üretilen metinlerdeki sayı, tarih ve alıntıları birincil kaynaklara dönerek kontrol etme ve doğrulanamayan bilgileri ayırma rehberi."
+      "summary": "Yapay zekâ metinlerindeki sayı, tarih ve alıntılar birincil kaynakla kontrol ediliyor. Google Scholar ve resmî belgelerde iddiayı arama, ardından bağımsız ikinci kaynakla karşılaştırma adımları anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "dc62d4d59886dd008c03df613d7b62042207005506cefdc28f26fa05f4fddb13"
     },
     {
       "id": "yayin-platformlari-yaz-kataloglarini-guncelliyor",
@@ -727,7 +907,9 @@
       "oldTitle": "Yaz katalogları: hangi abonelik bu ay açılır?",
       "oldSummary": "Aynı yaz, üç platformun ‘en iyi yazı’ olamaz.",
       "title": "Dijital yayın aboneliklerinde katalog karşılaştırması",
-      "summary": "Platform kataloglarını izlemek istediğiniz yapımlar, bölgesel erişim, yayın tarihleri ve abonelik maliyeti üzerinden karşılaştırma rehberi."
+      "summary": "Yaz aylarında yayın abonelikleri izlenecek dizi ve filmlere göre planlanıyor. Çocuk içerikleri, spor paketleri, çevrimdışı indirme hakkı ve yıllık taahhüdün kullanım süresiyle ilişkisi ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "98fd8dab49f570bad2d08b0058d0a952a65fc9309fcd422734adce7acda0b676"
     },
     {
       "id": "yazilim-gelistiriciler-icin-yapay-zeka-destekli-araclar-yayginlasiyor",
@@ -735,7 +917,9 @@
       "oldTitle": "Geliştirici yapay zekâsı: otomatik tamamlama, PR, sır",
       "oldSummary": "Asistan, derlenen kod üretir; anlaşılan kod üretmeyebilir.",
       "title": "Yazılım geliştirmede yapay zekâ araçlarını değerlendirme",
-      "summary": "Kod tamamlama ve değişiklik önerilerini kullanırken veri gizliliği, kod incelemesi, test ve ekip kurallarına dikkat edilmesi gereken noktalar."
+      "summary": "Kod asistanlarında .env ve API anahtarlarının bağlama alınmaması, önerilen değişikliklerin satır satır incelenmesi anlatılıyor. Test iskeleti üretimiyle ödeme ve yetki kodunun farklı riskleri açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "1c9adb6fa9d54587031cbed217a0871777c16d0c0cd609204ab2699195117eb2"
     },
     {
       "id": "yeni-film-ve-dizi-takvimi-izleyiciler-icin-hareketli-geciyor",
@@ -743,7 +927,9 @@
       "oldTitle": "Yayın takvimini sadeleştirme: bu ay ne izlenir?",
       "oldSummary": "Aynı hafta 12 prömiyer, sizin 6 saatinizi 12’ye bölmez.",
       "title": "Film ve dizi yayın takvimini planlama rehberi",
-      "summary": "Yeni film ve sezonları yayın tarihi, platform, bölüm süresi ve izleme tercihlerinize göre düzenlemek için pratik öneriler."
+      "summary": "Film ve dizi takvimi izleme süresi, tür ve yaş sınıflandırmasına göre sadeleştiriliyor. Platformların aylık takvimi ile Top 10 sıralaması ayrılıyor; abonelik açma ve kapama zamanına değiniliyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "2c50aac8259528047d20cf465adb00e1766e642c6ee268faeacdbeaa4e3469ab"
     },
     {
       "id": "yeni-nesil-dizustu-bilgisayarlar-daha-hafif-ve-guclu-geliyor",
@@ -751,7 +937,9 @@
       "oldTitle": "Dizüstü seçimi: watt, ekran, tamir, ağırlık",
       "oldSummary": "1.1 kg gövde, 400 gram tuğla adaptörle çantada 1.5 kg’dır.",
       "title": "Dizüstü bilgisayar seçerken ekran, ağırlık ve pil",
-      "summary": "Taşınabilir bilgisayarları kullanım amacı, ekran, pil, bağlantılar, yükseltme imkânı ve adaptör dâhil taşıma yükü üzerinden değerlendirme rehberi."
+      "summary": "İnce dizüstülerde kısa süreli işlemci gücüyle uzun kullanımda oluşan ısı ayrılıyor. Lehimli RAM, SSD yuvası, ekran oranı, adaptör ağırlığı ve menteşe onarımı seçimde ele alınan ayrıntılar.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "fc2e31494f353542383d395cec699f63c9f8509f02cd0df5a1686ac2dfdc48f4"
     },
     {
       "id": "yerli-girisimler-yapay-zeka-destekli-cozumler-gelistiriyor",
@@ -759,7 +947,9 @@
       "oldTitle": "Yerli yapay zekâ girişimi: müşteri hangi soruyu sormalı?",
       "oldSummary": "Yerli olmak, verinin Türkiye’de kaldığı anlamına gelmez.",
       "title": "Yapay zekâ hizmeti sunan girişimlere hangi sorular sorulmalı?",
-      "summary": "Bir yapay zekâ hizmetini veri işleme yeri, erişim izinleri, destek, maliyet ve hizmetten ayrılma koşulları açısından değerlendirme rehberi."
+      "summary": "Yapay zekâ hizmeti alırken verinin nerede saklandığı, hatayı kimin onayladığı ve iptalde verinin geri alınıp alınamadığı soruluyor. Gerçek dosyayla demo ve CSV/JSON dışa aktarımı da açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "b3e3369b5a6131155eef22f78dfb750d18ef8cbfa258649de07f5c5f26025dd0"
     },
     {
       "id": "airdrop-destegine-sahip-tum-android-telefonlar",
@@ -767,7 +957,9 @@
       "oldTitle": "Android’de AirDrop benzeri paylaşım: hangi telefon, hangi ayar?",
       "oldSummary": "‘Destekli telefonlar’ tablosu, ayar kapalıysa boştur.",
       "title": "Android’de yakındaki cihazlarla dosya paylaşımı",
-      "summary": "Telefonlar arasında dosya gönderirken uyumluluk, görünürlük izinleri ve bağlantı ayarlarını kontrol etmek için temel adımlar."
+      "summary": "Android’de yakındaki paylaşım için hesap, Bluetooth ve görünürlük ayarları ele alınıyor. iPhone’a fotoğraf veya belge aktarırken bulut, kablo ve mesaj gibi farklı yolların kullanılabileceği anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "1c8cbcc950fd2ded4c9305be86ade4c9c797b8430e16a837949b30a072c0af9b"
     },
     {
       "id": "animasyon-dunyasinda-yeni-proje-duyuruldu",
@@ -775,7 +967,9 @@
       "oldTitle": "Animasyon projesi haberi: stüdyo, hedef yaş, platform",
       "oldSummary": "Duyuru posteri, bölüm sayısı ve tarih değildir.",
       "title": "Animasyon duyurularında stüdyo, yaş ve yayın bilgisi",
-      "summary": "Yeni animasyon projelerini değerlendirirken yapımcı stüdyo, hedef yaş grubu, yayın platformu ve açıklanmış tarih bilgilerine bakma rehberi."
+      "summary": "Animasyon duyurularında stüdyo geçmişi, hedef yaş ve yayın platformu öne çıkarılıyor. Türkçe dublajın orijinal tarihten ayrılabileceği; hayran görselleriyle resmî kadro bilgisinin farkı açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "7db4f2ea167f4ca9c2ee900488a01ca95312bb07474467a0954395fa5f6d8ff7"
     },
     {
       "id": "gelisim-ekipleri-icin-yeni-kodlama-araclari-tanitildi",
@@ -783,7 +977,9 @@
       "oldTitle": "Yeni kod aracı: ekibe alma kontrol listesi",
       "oldSummary": "Haftalık yeni araç, tamamlanan işi artırmaz; bağlam değiştirmeyi artırır.",
       "title": "Geliştirme ekibine yeni kodlama aracı seçme rehberi",
-      "summary": "Yeni bir aracı mevcut iş akışına almadan önce uyumluluk, lisans, veri erişimi, bakım ve ekip eğitimi ihtiyaçlarını değerlendirme adımları."
+      "summary": "Yeni kodlama araçları tek ekip ve tek depoda denenerek PR süresi, geri dönüşler ve güvenlik uyarılarıyla ölçülüyor. Lisans bedeli, CI uyumu ve bulut ajanının depo yetkileri de ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "48931673a58cb155d91c7edee775eca4104d4a50cc2882455bba56dabd1dd28a"
     },
     {
       "id": "haftanin-oyun-firsatlari-ve-ucretsiz-yapimlari-aciklandi",
@@ -791,7 +987,9 @@
       "oldTitle": "Ücretsiz ve indirimli oyunları güvenli takip etme rehberi",
       "oldSummary": "Ücretsiz yazısı, her zaman bedava ve güvenli demek değildir; mağaza ve süre notu şarttır.",
       "title": "Ücretsiz ve indirimli oyunları takip etme rehberi",
-      "summary": "Oyun fırsatlarını mağaza, kampanya süresi, hesap koşulları ve edinilen erişimin kapsamı üzerinden kontrol etmek için temel bilgiler."
+      "summary": "Ücretsiz oyunu kalıcı olarak kütüphaneye eklemekle yalnızca hafta sonu oynamak farklı haklar sunuyor. Makale, resmî mağaza adresi, kampanya süresi, bölge ve çocuk hesabı koşullarını açıklıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "cd0a31a82cb5f77e92c8cb04a489989b522057fddd0885997a0fd41054f50c6b"
     },
     {
       "id": "haftanin-teknoloji-firsatlari-listelendi",
@@ -799,7 +997,9 @@
       "oldTitle": "Teknoloji fırsatı: sahte kupon, gri kutu, iade",
       "oldSummary": "Yüzde 70 indirim, dün şişirilmiş etiketten iner.",
       "title": "Teknoloji fırsatlarında kupon, satıcı ve iade kontrolü",
-      "summary": "Kampanyalı ürünlerde kupon koşulları, satıcı güvenilirliği, garanti ve iade seçeneklerini birlikte incelemek için alışveriş kontrol listesi."
+      "summary": "Teknoloji fırsatlarında aynı ürün farklı satıcı ve ithalatçı koşullarıyla sunulabiliyor. Makale, kupon ve fiyatın yanında fatura, kargo süresi, iade ve yetkili servis kontrolüne odaklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "2c47f302a6eef25a06e635ef7a9620ea8a7c34a24cb8c9e4110e707c1ba03424"
     },
     {
       "id": "hayatta-kalma-oyunlarinda-yeni-sezon-icerikleri",
@@ -807,7 +1007,9 @@
       "oldTitle": "Hayatta kalma oyunlarında sezon geçişi: neyi sıfırlar, neyi tutar?",
       "oldSummary": "Yeni sezon, her şeyi silmez; hangisinin sıfırlandığını okumak, yayından daha önemlidir.",
       "title": "Hayatta kalma oyunlarında sezon değişiklikleri",
-      "summary": "Sezon geçişinde karakter ilerlemesi, sunucu sıfırlaması ve eşya durumunu anlamak için resmî yama notlarında kontrol edilecek başlıklar."
+      "summary": "Hayatta kalma oyunlarında yeni sezon; ilerlemeyi, üsleri ve sunucuları farklı biçimde etkileyebiliyor. Hesapta kalan kozmetikler, sıfırlanan içerikler ve arkadaş grubunun aynı sunucuda kalması ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "8bef89563334d2222c72d9d098a81b6b185f818f9c99d9263bd32fcaaac17cd6"
     },
     {
       "id": "konsol-oyunculari-icin-sistem-guncellemesi-yayinlandi",
@@ -815,7 +1017,9 @@
       "oldTitle": "Konsol güncellemesi gelince kontrol listesi",
       "oldSummary": "Güncelleme sonrası siyah ekran paniği çoğu zaman depolama, hesap ve ağ sırasıyla çözülür.",
       "title": "Konsol güncellemelerinde hazırlık ve son kontrol",
-      "summary": "Güncelleme öncesi depolama ve bağlantı kontrolü, işlem sonrası hesap ve oyun erişimini gözden geçirmek için temel adımlar."
+      "summary": "Konsol güncellemesinden önce boş alan ve kayıt senkronizasyonu, sonrasında ağ ve mağaza oturumu kontrol ediliyor. Sistem yamasıyla oyun yamasını ayırmak ve çocuk profili gizliliğine bakmak anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "81e0057d0f73f09868e5e43a60561b3887ab4009e986ba07209da6f64beb0042"
     },
     {
       "id": "mobil-oyunlarda-grafik-kalitesi-hizla-artiyor",
@@ -823,7 +1027,9 @@
       "oldTitle": "Mobil oyunda grafik ve pil: ayarları nasıl dengelemeli?",
       "oldSummary": "Daha parlak vitrin karesi, daha iyi oynanış demek değildir; ısınma ve kare süresi asıl ölçü.",
       "title": "Mobil oyunlarda grafik, performans ve pil dengesi",
-      "summary": "Grafik ayarlarını kare hızı, çalışma sıcaklığı ve pil tüketimiyle birlikte değerlendirerek mobil oyun deneyimini düzenleme rehberi."
+      "summary": "Mobil oyunda kare süresi, çözünürlük ve parlaklık ısıyla pil tüketimini etkiliyor. Gölge ayrıntısı, sabit kare hedefi, dokunmatik tuş ölçeği ve büyük grafik paketlerinin indirilmesi ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "920834cecd85109f8b44e65cfcc73ea7185d29105847f82645267f5e6cffae82"
     },
     {
       "id": "oyun-abonelik-servislerine-yeni-yapimlar-eklendi",
@@ -831,7 +1037,9 @@
       "oldTitle": "Game Pass mi PlayStation Plus mı? 2026 abonelik rehberi",
       "oldSummary": "Abonelik seçimi marka sadakati değil; cihaz, seans süresi ve katalog katmanı meselesidir.",
       "title": "Game Pass ve PlayStation Plus nasıl karşılaştırılır?",
-      "summary": "Oyun aboneliklerini kullanılan cihaz, katalog kapsamı, abonelik katmanı ve oynama alışkanlıklarına göre değerlendirmek için temel kriterler."
+      "summary": "Game Pass ve PlayStation Plus; kullanılan konsol, PC, katalog katmanları ve oynama süresi üzerinden karşılaştırılıyor. Bulut oynatmada internet ve gecikme, aile paylaşımında resmî kurallar öne çıkıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "41ffbdecd447bb7edceb5c5e88f8eeb6d5dd97fa0ab303e0a0c4782249df8e47"
     },
     {
       "id": "oyuncu-ekipmanlarinda-fiyat-performans-secimleri",
@@ -839,7 +1047,9 @@
       "oldTitle": "Oyuncu ekipmanında fiyat/performans: mouse, kulaklık, klavye",
       "oldSummary": "İyi ekipman, vitrin ışığı değil; tutuş, rahatlık ve değiştirilebilir parça meselesidir.",
       "title": "Oyuncu ekipmanı seçerken konfor ve kullanım ihtiyacı",
-      "summary": "Fare, klavye ve kulaklıkları tutuş, ergonomi, bağlantı türü, dayanıklılık ve bütçe üzerinden karşılaştırma rehberi."
+      "summary": "Oyuncu faresinde tutuş, kulaklıkta kafa bandı ve mikrofon, klavyede anahtar sesi ve değiştirilebilir parçalar ele alınıyor. Uzun oturum konforu ve yedek parça bulunabilirliği fiyatla birlikte değerlendiriliyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "ff35e603bd52a280f54f235123a3fd931718f34716a80c3e1a9ccdc3ba064dd6"
     },
     {
       "id": "oyuncu-kadrosu-guclenen-yeni-dram-dizisi-tanitildi",
@@ -847,7 +1057,9 @@
       "oldTitle": "Yeni dram dizisi: kadro, showrunner, bölüm süresi",
       "oldSummary": "Üç ünlü isim, 8×60’ın ritmini garantilemez.",
       "title": "Dram dizisi seçerken kadro ve anlatım biçimi",
-      "summary": "Yeni bir diziyi oyuncu kadrosunun yanında yaratıcı ekip, hikâye, bölüm süresi ve yayın biçimiyle değerlendirme rehberi."
+      "summary": "Dram dizilerinde oyuncu kadrosunun yanında yaratıcı ekip, bölüm süresi ve yayın ritmi ele alınıyor. Haftalık yayınla günlük yayın, orijinal gösterimle dublaj tarihinin farklı olabileceği açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "ac2af47f0962e2f8154281c03467cece20b8e5299f5015ebee1e124e791f82e2"
     },
     {
       "id": "populer-dizinin-yeni-sezon-tarihi-aciklandi",
@@ -855,7 +1067,9 @@
       "oldTitle": "Dizi sezon tarihi: pencere, bölge, spoiler",
       "oldSummary": "‘2026 sonu’ bir tarih değil, bir penceredir.",
       "title": "Dizilerde yeni sezon tarihini doğru takip etme",
-      "summary": "Kesin yayın tarihi ile tahmini yayın aralığını ayırmak; platform, bölge ve resmî duyuruları kontrol etmek için temel noktalar."
+      "summary": "Dizi sezonları önce yıl veya mevsim aralığıyla, ardından kesin günle duyurulabiliyor. Makale; Türkiye yayınındaki bölge farkı, haftalık bölüm düzeni ve yeni sezonun yaş sınıflandırmasını ele alıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "d9ffdfb0fbdd803cae036faf866c8b82bcc4e69a402ce6783dbc4e5d7fee4cb2"
     },
     {
       "id": "populer-uygulamada-arayuz-yenilemesi-basladi",
@@ -863,7 +1077,9 @@
       "oldTitle": "Uygulama arayüzü yenilenince ne yapılır?",
       "oldSummary": "Düğme yer değiştirdi diye özellik gitmiş sanılır; çoğu zaman menü taşınmıştır.",
       "title": "Uygulama arayüzü değiştiğinde ayarlar nasıl bulunur?",
-      "summary": "Bir uygulama yenilendiğinde taşınan menüleri, değişen izinleri ve hesap ayarlarını kontrol etmek için pratik adımlar."
+      "summary": "Arayüz yenilenince bildirim, gizlilik, bağlı cihazlar ve yazı boyutu ayarları yeniden kontrol ediliyor. Taşınan menüler, bozulan widget’lar ve kurumsal iş profilleriyle ilgili örnekler veriliyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "0e886f3131af5fb9487ac7127d58836e0f5e1127a44d3aed3128e9de3585bbe1"
     },
     {
       "id": "robotik-sistemlerde-yapay-zeka-kullanimi-genisliyor",
@@ -871,7 +1087,9 @@
       "oldTitle": "İşyerinde robot + yapay zekâ: güvenlik çemberi",
       "oldSummary": "Yumuşak demo, 400 kg’lık kolun yanındaki stajyer değildir.",
       "title": "İş yerinde yapay zekâ destekli robotları değerlendirme",
-      "summary": "Robotik sistemlerde görev uygunluğu, entegrasyon, bakım ve güvenlik doğrulaması hakkında değerlendirilmesi gereken temel başlıklar."
+      "summary": "Yapay zekâ destekli robotlarda görüntü modeli hata verdiğinde sistemin davranışı ve acil durdurma ele alınıyor. Üretime geçmeden doğrulama, entegratör desteği ve insanla ortak çalışma alanı vurgulanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "8db7ea786117f95bdcde80d1bd5fd5fa04cad65c5ad3c0bf5237995bef9f3e86"
     },
     {
       "id": "sarj-teknolojileri-daha-guvenli-ve-hizli-hale-geliyor",
@@ -879,7 +1097,9 @@
       "oldTitle": "Telefon şarjı: watt, kablo, ısınma, sahte kafa",
       "oldSummary": "120W, yastık altında ve sahte kabloda yangın senaryosudur.",
       "title": "Telefon şarjında adaptör, kablo ve uyumluluk",
-      "summary": "Şarj donanımını seçerken cihazın desteklediği standartları, adaptör ve kablo uyumunu ve kullanım koşullarını kontrol etme rehberi."
+      "summary": "Şarjda USB-PD uyumu, adaptör ve kablonun niteliği ile hava alan kullanım ortamı ele alınıyor. Hasarlı kablo, kapalı alan ve güneşte kullanım gibi ısınmayı etkileyen durumlar açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "d858b6b0869a59b4ffbbae9beb75eb749d92c117eef2bf3c495a8ccb433830b2"
     },
     {
       "id": "ses-klonlama-teknolojileri-icin-guvenlik-tartismasi",
@@ -887,7 +1107,9 @@
       "oldTitle": "Ses klonu: rıza, dolandırıcılık, ne yapılmaz?",
       "oldSummary": "30 saniyelik örnek, annenizin sesiyle borç isteyebilir.",
       "title": "Ses klonlama teknolojilerinde izin ve güvenlik",
-      "summary": "Sentetik seslerin kullanımında izin, kişisel kayıtların paylaşımı ve ses taklidine dayalı dolandırıcılık girişimlerine karşı doğrulama yöntemleri."
+      "summary": "Ses klonlama, tanıdık bir sesi taklit eden dolandırıcılık aramalarını ayırt etmeyi zorlaştırabiliyor. Makale, aile içi doğrulama sorusu ile kayıt paylaşımı ve ticari kullanımda izin konularını ele alıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "bcb9ffd2c431ca0fe55613a09d29483bba89c3cec18b2394414d7a8c6b7addc7"
     },
     {
       "id": "yapay-zeka-etiketi-uygulamalarda-daha-gorunur-olacak",
@@ -895,7 +1117,9 @@
       "oldTitle": "Uygulamalarda yapay zekâ etiketi: ne işe yarar?",
       "oldSummary": "‘AI ile üretildi’ yazısı, içeriğin doğru olduğunu söylemez.",
       "title": "Uygulamalarda yapay zekâ etiketi ne anlama gelir?",
-      "summary": "Yapay zekâ ile üretilen içeriği belirten etiketlerin amacı, kullanıcıya sunduğu bilgi ve içerik doğrulamasındaki sınırları."
+      "summary": "Yapay zekâ etiketi, görüntü veya sesin sentetik olarak üretildiğini belirtirken doğruluğunu garanti etmiyor. Kullanıcı verisinin modele gönderilmesini açıklama ve sentetik reklamı işaretleme ele alınıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "9f92ef56f2117af48da38260f6e0e5164b67cf6074d1964172fb099e074cc473"
     },
     {
       "id": "yazilim-testlerinde-otomasyon-kullanimi-artiyor",
@@ -903,7 +1127,9 @@
       "oldTitle": "Test otomasyonu: neyi otomatikleştirin, neyi elle bırakın?",
       "oldSummary": "Her tıklamayı kaydetmek, bakımı testten pahalı hale getirir.",
       "title": "Yazılım testlerinde otomasyon kapsamı nasıl seçilir?",
-      "summary": "Tekrarlanan kontrolleri otomatikleştirirken bakım maliyeti, test güvenilirliği ve elle inceleme gerektiren senaryoları değerlendirme rehberi."
+      "summary": "Test otomasyonunda giriş, şifre sıfırlama, ödeme ve yetkisiz sayfa senaryoları öne çıkarılıyor. Kararsız testlerin CI uyarılarına güveni azaltması ve görsel incelemelerin elle yapılması açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "387101b664bd7c862db4b8e8680dd086b026147e10518f44aaea3a55100c22cc"
     },
     {
       "id": "yeni-cikacak-aksiyon-oyunu-icin-ilk-oynanis-videosu-geldi",
@@ -911,7 +1137,9 @@
       "oldTitle": "Oynanış videosu nasıl okunur? Kameradan gerçeğe",
       "oldSummary": "Oynanış kesiği kanıt değil, ipucudur; HUD, kamera ve kesilmeyen 3 dakika arayın.",
       "title": "Oynanış videoları izlerken nelere bakılmalı?",
-      "summary": "Oyun görüntülerini arayüz, kamera, kesintisiz oynanış ve gösterilen sürüm bilgisi üzerinden değerlendirerek tanıtımı yorumlama rehberi."
+      "summary": "Oynanış videosunda kesintisiz bölüm, HUD, kamera ve düşman davranışı inceleniyor. Can, mermi, beceri bekleme süresi ve harita okunabilirliğinin kısa montajlardan neden farklı bilgi verdiği anlatılıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "1ff72774fcf050a2458b3a352e351b7e744718a3472182e271e9c3a5206cb059"
     },
     {
       "id": "cumhurbaskani-erdogandan-yapay-zeka-aciklamasi-dunya-keskin-bir-donusumden-geciyor",
@@ -919,7 +1147,9 @@
       "oldTitle": "Cumhurbaşkanı Erdoğan’dan ‘yapay zekâ’ açıklaması: Dünya keskin bir dönüşümden geçiyor",
       "oldSummary": "Değerli misafirler, uluslararası araştırmalar OECD ülkelerinin büyük bölümünde çalışma çağındaki nüfusun daraldığını gösteriyor. Nüfusumuz giderek yaşlanırken, iş gücü piyasalarımız yeni baskılara, yeni meydan okumalara maruz kalıyor. Dijit",
       "title": "Cumhurbaşkanı Erdoğan’ın yapay zekâ ve dönüşüm açıklaması",
-      "summary": "Cumhurbaşkanı Erdoğan’ın konuşmasında yapay zekâ, teknolojik dönüşüm ve iş gücü piyasasına ilişkin değerlendirmeler yer alıyor."
+      "summary": "Cumhurbaşkanı Erdoğan, yapay zekâ ve robotların üretimi değiştirmesini iş gücünün dönüşümüyle ilişkilendiriyor. Konuşmada insan katılımı olmadan çalışan fabrikaların yönetimine dair belirsizlikler vurgulanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "426de314cd947c692e53d4e44a8b5ebb5a3e93e531ef977d6617d31128421a83"
     },
     {
       "id": "chrome-bellek-kullanimi-performans-rehberi",
@@ -927,7 +1157,9 @@
       "oldTitle": "Chrome çok bellek kullanıyorsa neyi kontrol etmelisin?",
       "oldSummary": "Açık sekme sayısı tek başına açıklama değildir. Etkin işini, arka plan sekmelerini ve uzantıları ayrı değerlendir.",
       "title": "Chrome’un bellek kullanımını kontrol etme rehberi",
-      "summary": "Chrome Görev Yöneticisi, arka plan sekmeleri ve uzantılar üzerinden bellek tüketiminin nedenini araştırmak için adım adım kontroller."
+      "summary": "Chrome’un Bellek Tasarrufu, bekleyen sekmeleri devre dışı bırakabiliyor. Yazı, etkin işleri ve uzantıları ayrı ayrı deneyerek bellek tüketiminin kaynağını bulmayı anlatıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "79ef2fbdd73d181d78ac918ed7294403f5322c67c9ea1062b6213487235be709"
     },
     {
       "id": "windows-11-depolama-alani-temizleme-rehberi",
@@ -935,7 +1167,9 @@
       "oldTitle": "Windows 11’de yer aç: önce neyin alan kapladığını bul",
       "oldSummary": "Disk temizleyici kurmadan önce depolama dağılımını, indirmelerini ve bulut dosyalarını ayır. Kontrol ederek ilerleyen bir temizlik planı.",
       "title": "Windows 11’de depolama alanı açma rehberi",
-      "summary": "Depolama dağılımı, geçici dosyalar, indirilenler ve bulut dosyalarını kontrol ederek hangi verilerin yer kapladığını belirleme rehberi."
+      "summary": "Windows’un Depolama ekranından geçici dosyaları, indirilenleri ve bulut dosyalarını ayırmak mümkün. Temizlik önerileri ve Depolama Algısı kullanılırken korunması gereken dosyalar açıklanıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "3349d073cc3bbd0901cf0b9f3122a75cccc838b218919120c7379d11981a7fa4"
     },
     {
       "id": "abden-yapay-zeka-kaynakli-siber-tehditlere-karsi-yeni-adim-sirketleri-neler-bekliyor",
@@ -943,7 +1177,9 @@
       "oldTitle": "AB’den Yapay Zekâ Kaynaklı Siber Tehditlere Karşı Dev Hamle: Şirketler Yeni Güvenlik Dönemine Hazırlanıyor",
       "oldSummary": "Avrupa Komisyonu, gelişmiş yapay zekânın siber güvenlik risklerine karşı yeni eylem planını duyurdu; şirketler için denetim ve dayanıklılık dönemi başlıyor.",
       "title": "Avrupa Komisyonundan yapay zekâ kaynaklı siber risklere ilişkin plan",
-      "summary": "Avrupa Komisyonunun yapay zekâ ve siber güvenlik konulu planında ele alınan riskler ile şirketlerin hazırlık sürecine ilişkin başlıklar."
+      "summary": "Avrupa Komisyonunun planı; yapay zekâ modellerinin güvenlik testlerini, kritik altyapıların dayanıklılığını ve açık kaynak yazılımlardaki açıkların tespitini birlikte ele alıyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "3ff9c18929afcb12a984cc9bfb12e13d1d53cbeddfca87e8abef06faf93f7833"
     },
     {
       "id": "microsoft-copilot-cowork-genel-kullanima-acildi-kurumsal-yapay-zeka-ajanlarinda-yeni-donem",
@@ -951,7 +1187,9 @@
       "oldTitle": "Microsoft Copilot Cowork genel kullanıma açıldı: Kurumsal yapay zeka ajanlarında yeni dönem",
       "oldSummary": "Microsoft, Copilot Cowork aracını dünya genelinde kullanıma açtı. Kurumsal yapay zeka ajanları artık uzun görevleri uçtan uca yürütebiliyor.",
       "title": "Microsoft Copilot Cowork ve kurumsal görevler",
-      "summary": "Copilot Cowork’ün kurumsal görevlerdeki kullanımını, veri erişimi ve çalışanların süreçleri kontrol etmesi açısından ele alıyoruz."
+      "summary": "Microsoft Copilot Cowork; dosya karşılaştırma, tablo düzenleme ve rapor hazırlama gibi işleri bulutta sürdürüyor. Kurum yöneticileri erişimi ve kullanım harcamalarını denetleyebiliyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "b175b41a981416bf036d8394230ef7070ff5e83d4458aee5a78f1b4a18834429"
     },
     {
       "id": "yurt-disi-telefon-kayitlarinda-e-devlet-donemi-ve-2026-harci",
@@ -959,7 +1197,10 @@
       "oldTitle": "Yurt dışı telefon kayıtlarında e-Devlet dönemi ve 2026 harcı",
       "oldSummary": "Yurt dışından getirilen telefonlarda IMEI kaydı e-Devlet üzerinden yürütülüyor; 2026 harcı ise 54 bin TL bandına çıkmış durumda.",
       "title": "Yurt dışından getirilen telefonlarda IMEI kaydı",
-      "summary": "IMEI kayıt işlemlerini değerlendirirken cihaz bilgisi, başvuru koşulları ve güncel resmî ücretin kontrol edilmesi gereken noktalar."
+      "summary": "Yolcu beraberinde getirilen telefonların IMEI kaydı e-Devlet üzerinden yapılıyor. Başvuruda cihaz numarası, kayıt sahibi ve ödeme bilgilerinin eşleşmesi; ücret ve sürelerin kontrolü gerekiyor.",
+      "summarySource": "article-text",
+      "reviewedBodySha256": "bf50f2337e46e74e427183ad04ad1b8f33010d645698ba24042f861fc0d27559"
     }
-  ]
+  ],
+  "summaryReview": "Summaries manually rewritten from the article bodies; no generic guide descriptions."
 }
