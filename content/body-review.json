@@ -1063,7 +1063,12 @@
         "Ürünün kargoyla mı yerinde mi değerlendirildiğini, başvurunun nereden açıldığını ve hangi belgelerin istendiğini öğrenin. İnternetten ve mağazadan alışverişte uygulanabilen haklar ile ürün veya işlem istisnaları farklı olabilir. Güncel bilgi için Ticaret Bakanlığının tüketici açıklamalarını kullanın. Fatura ve başvuru kayıtlarını saklayın; belirsiz bir durumda her ürün için tek süre veya aynı iade kuralını varsaymayın."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "Ticaret Bakanlığı · Tüketici bilgi rehberi",
+        "https://tuketici.ticaret.gov.tr/yayinlar/tuketici-bilgi-rehberi/mesafeli-sozlesmeler-hakkinda-bilgilendirme"
+      ]
+    ],
     "reviewed": "2026-12-08"
   },
   "teknoloji-alisverisinde-kampanya-donemi-basladi": {
@@ -1078,7 +1083,12 @@
         "İade, teslimat ve garanti bilgisini ödeme öncesinde okuyun. Kargo ücretinin veya ürün istisnasının nasıl uygulandığını güncel işlem koşulundan ve resmî tüketici bilgisinden doğrulayın. Bireysel ve ticari alımın belge ve hak kapsamı farklı olabilir; her satın almaya tek bir kural uygulamayın. Sipariş özeti, fatura ve yazışmaların kaydını tutun. İndirim, açık olmayan bir satıcıyı güvenilir hâle getirmez."
       ]
     ],
-    "sources": [],
+    "sources": [
+      [
+        "Ticaret Bakanlığı · Mesafeli alışveriş bilgisi",
+        "https://tuketici.ticaret.gov.tr/yayinlar/tuketici-bilgi-rehberi/mesafeli-sozlesmeler-hakkinda-bilgilendirme"
+      ]
+    ],
     "reviewed": "2026-12-08"
   },
   "teknoloji-gundeminde-bugun-one-cikan-basliklar": {
@@ -1259,6 +1269,796 @@
       ]
     ],
     "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yerli-girisimler-yapay-zeka-destekli-cozumler-gelistiriyor": {
+    "intro": "Bir yapay zekâ hizmetini değerlendirirken şirketin bulunduğu ülkeyle verinin işlendiği yer aynı kabul edilmemelidir. Ürün başka bir sağlayıcının modelini veya altyapısını kullanabilir. İş akışına uygunluk, veri koşulları ve destek, tanıtımdaki model adının yanında incelenmelidir.",
+    "sections": [
+      [
+        "Gerçek işte deneme",
+        "Kişisel veya gizli veri paylaşmadan uygun örnek dosyayla hizmeti deneyin. Çıktının doğruluğunu, çalışan tarafından yapılan düzeltmeyi ve tamamlanmayan adımları kaydedin. Fiyatın kullanıcı, kullanım veya destek saati gibi hangi kalemlere bağlı olduğunu öğrenin. Müşteriye otomatik gönderim gibi sonuç doğuran işlemlerde gerekli onayları ve hata durumunda izlenecek yolu belirleyin."
+      ],
+      [
+        "Veri ve ayrılma koşulları",
+        "Verinin nerede saklandığını, alt hizmetleri, erişim yetkilerini ve eğitim amacıyla kullanımı açıklayan belgeleri okuyun. Hizmetten ayrılınca dosyaların hangi biçimde alınabildiğini ve silme koşullarını kontrol edin. CSV veya JSON dışa aktarımı varsa örnek üzerinde deneyin; her iş için evrensel bir teslim süresi varsaymayın. İş ortağının sunduğu iddiaları sözleşme ve doğrulanabilir ürün davranışıyla karşılaştırın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "animasyon-dunyasinda-yeni-proje-duyuruldu": {
+    "intro": "Bir animasyon projesinin duyurulmasıyla bölümlerin tamamlanması ve yayın takviminin kesinleşmesi farklı aşamalardır. Konsept görsel veya afiş ilk yönü gösterebilir; bölüm sayısı, platform ve yaş hedefi hakkında tek başına yeterli bilgi vermez. Resmî açıklamada neyin kesinleştiği açıkça ayrılmalıdır.",
+    "sections": [
+      [
+        "Stüdyo ve yaratıcı ekip",
+        "Yönetmen, yapımcı ve stüdyonun önceki işleri bağlam sunabilir, ancak yeni projenin aynı biçimde ilerleyeceğini garanti etmez. Hayran görselleri ve seslendirme söylentileri resmî kadro yerine kullanılmamalıdır. Yapımın sinema filmi, dizi veya başka bir içerik biçimi olup olmadığını kontrol edin. Ticari ürün duyurularıyla tamamlanmış içerik hakkında verilen bilgiyi de ayırın."
+      ],
+      [
+        "Yayın ve aileyle izleme",
+        "Ülkenizdeki platform, yaş sınıflandırması ve dil seçenekleri resmî yapım sayfasından doğrulanmalıdır. Türkçe dublaj ya da altyazı tarihi, ilk gösterimden farklı olabilir. Çocuk profiline uygunluğu yalnızca animasyon türüne bakarak belirlemeyin; konu ve yoğunluğu inceleyin. Kesin gün açıklanmamışsa tahmini bir tarih eklemeyin; arşiv haberini bugünkü erişim bilgisi yerine kullanmayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "gelisim-ekipleri-icin-yeni-kodlama-araclari-tanitildi": {
+    "intro": "Bir geliştirme aracını ekibe almak, yalnızca yeni özelliği denemekten daha geniş bir karardır. Editör, linter, sürüm kontrolü ve sürekli entegrasyonla uyumu da önemlidir. Araç veri veya depo erişimi istiyorsa bu izinler, lisans bedelinden ayrı değerlendirilmelidir.",
+    "sections": [
+      [
+        "Sınırlı denemeyi ölçün",
+        "Önce küçük bir ekip ve örnek depoda gerçek iş yapın. PR hazırlama ve inceleme süresi, yeniden açılan işler ve güvenlik uyarıları gibi sonuçları kaydedin. Mevcut yöntemi aynı işlerle karşılaştırın. Denemenin süresini projenin büyüklüğüne göre belirleyin; her ekibin aynı takvimde sonuç alacağını varsaymayın. Kurulum ve eğitim yükünü de hesaba katın."
+      ],
+      [
+        "Kod ve hesap erişimi",
+        "Aracın hangi dosyaları okuyabildiğini, değişiklik yapabildiğini ve dışarıya veri gönderdiğini kontrol edin. Gizli bilgilerle müşteri kodunda kurum politikasını izleyin; iş için uygun olmayan kişisel hesabı varsayılan çözüm saymayın. Proje kuralları ve kabul ölçütlerini belgeleyin. Yeni araca geçiş mevcut testleri veya erişim sınırlarını zayıflatıyorsa, işlevlerini bu eksikler giderilmeden üretim sürecine yaymayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "haftanin-oyun-firsatlari-ve-ucretsiz-yapimlari-aciklandi": {
+    "intro": "Ücretsiz oyun kampanyaları farklı erişim hakları sunabilir. Bir oyunu belirli süre içinde kütüphaneye eklemekle yalnızca hafta sonu oynayabilmek aynı şey değildir. Abonelik kataloğuna erişim de oyuna kalıcı sahip olunduğu anlamına gelmez. Kampanyanın türü ve bitiş zamanı açıkça okunmalıdır.",
+    "sections": [
+      [
+        "Bağlantı ve hesap koşulları",
+        "Kampanyayı platformun kendi mağazasından veya doğruladığı satış kanalından kontrol edin. Benzer alan adıyla parola isteyen sahte sayfalara dikkat edin. Ülke, hesap ve ödeme koşullarını okuyun; başka bir bölgenin görseli kendi hesabınızda geçerli olmayabilir. Oyunu eklemek için gereksiz yazılım, hesap parolası veya doğrulama kodu isteyen yönlendirmelere güvenmeyin."
+      ],
+      [
+        "İndirmeden önce",
+        "Oyunun desteklediği cihazı, sistem gereksinimlerini, dil ve yaş bilgisini kontrol edin. Disk alanı ve güncelleme boyutu, ücretsiz edinilen oyunda da önemlidir. Çocuk hesabında satın alma ve paylaşım izinlerini gözden geçirin. Her fırsatı indirmek yerine oynama planınıza uygun olanı seçebilirsiniz; herkes için geçerli aylık oyun sayısı yoktur. Arşivdeki kampanya bilgisini güncel mağaza açıklamasıyla karşılaştırın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "haftanin-teknoloji-firsatlari-listelendi": {
+    "intro": "Bir teknoloji fırsatında aynı model farklı satıcı, ithalatçı veya kutu içeriğiyle sunulabilir. Kuponlu fiyatı karşılaştırmadan önce model kodunu ve alışverişin hangi satıcıyla yapıldığını belirlemek gerekir. İndirim oranı tek başına ürünün güvenilirliğini veya toplam maliyetini açıklamaz.",
+    "sections": [
+      [
+        "Fiyat ve teslimat",
+        "Ürünün mümkünse önceki fiyatlarını ve başka satıcılardaki eşdeğer koşullarını inceleyin. Kargo, taksit ve zorunlu ek hizmetleri toplam tutara ekleyin. Kuponun hangi hesaba, ürüne veya sepete uygulanabildiğini kontrol edin. Bir stok sayacını veya son fırsat uyarısını bağımsız kanıt saymayın; özellikle acele karar vermenizi isteyen bağlantının resmî adresini doğrulayın."
+      ],
+      [
+        "Garanti ve tüketici bilgisi",
+        "Fatura, garanti kapsamı, servis ağı ve iade yolunu ödeme öncesinde okuyun. Her üründe kutunun açılması veya çevrim içi satın alma aynı hak ve istisnaları doğurmayabilir. Güncel bilgi için Ticaret Bakanlığının tüketici açıklamasına ve kendi işleminizin koşullarına bakın. Sipariş ve yazışmaları saklayın. Kargo veya servis süreci belirsizse yalnızca düşük fiyata dayanarak eşdeğer teklif kabul etmeyin."
+      ]
+    ],
+    "sources": [
+      [
+        "Ticaret Bakanlığı · Mesafeli sözleşmeler",
+        "https://tuketici.ticaret.gov.tr/yayinlar/tuketici-bilgi-rehberi/mesafeli-sozlesmeler-hakkinda-bilgilendirme"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "hayatta-kalma-oyunlarinda-yeni-sezon-icerikleri": {
+    "intro": "Hayatta kalma oyunlarında sezon değişimi; harita, üretim sistemi, ödül ve ilerleme düzenini etkileyebilir. Ancak bütün oyunlar aynı sıfırlama kuralına sahip değildir. Karakter, üs, sunucu ve hesaba bağlı kozmetiklerin ne olacağı resmî yama notunda ayrı okunmalıdır.",
+    "sections": [
+      [
+        "Kalıcı ve sıfırlanan içerik",
+        "Sezon duyurusunda hangi ilerlemenin korunduğunu, hangi eşyanın veya kaydın silindiğini bulun. Savaş bileti ve hesap ödülleri, sunucudaki üs kaydıyla aynı koşula sahip olmayabilir. Yeni oyuncunun mevcut grupla hangi şartlarda başlayabildiğini de kontrol edin. Geçmiş sezondaki kuralın değişmeden devam ettiğini varsaymayın; duyuru ve oyun içi açıklamayı karşılaştırın."
+      ],
+      [
+        "Sunucu ve zaman planı",
+        "Arkadaş grubunun aynı sunucuda kalıp kalamayacağı ve geçiş sırasında yapılacak işlemler önemlidir. Yeni görev zincirinin ne kadar süre gerektirdiğini mevcut deneyiminizle değerlendirin; tanıtımda içerik çok görünmesi herkes için uygun olduğu anlamına gelmez. Bu yazı belirli bir oyunun güncel yama notu değildir. Somut karar için oynadığınız oyunun sezon belgesindeki tarih ve kapsam esas alınmalıdır."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "konsol-oyunculari-icin-sistem-guncellemesi-yayinlandi": {
+    "intro": "Konsol sistem güncellemesiyle oyunun kendi yaması farklı değişiklikler yapar. Bir güncellemeden sonra görülen sorun hesabı, ağı, depolamayı veya oyunu ilgilendirebilir. Nedeni ayırmak için hangi işlemin ne zaman yapıldığını bilmek önemlidir; aynı anda birden fazla ayarı değiştirmek teşhisi zorlaştırabilir.",
+    "sections": [
+      [
+        "Kurulumdan önce",
+        "Depolama alanını ve kayıtların desteklenen yedekleme veya senkronizasyon durumunu kontrol edin. Cihazın resmî güncelleme yönergelerini izleyin ve kurulum sürerken güç bağlantısını rastgele kesmeyin. Sistem size ek hazırlık istiyorsa açıklamasını okuyun. Her konsol ve güncelleme için aynı boş alan miktarını zorunlu göstermek yerine ekrandaki ve üretici belgesindeki gereksinimi esas alın."
+      ],
+      [
+        "Kurulumdan sonra",
+        "Temel olarak oturum, ağ ve oyun açılışını kontrol edin. Hata varsa resmî destek sırasını izleyin; fabrika ayarına dönmeden önce veri kaybı ve kurtarma seçeneklerini öğrenin. Yeni sosyal özelliklerde paylaşım ve çocuk profili gizliliğini gözden geçirin. Bir menü değişikliğinin bütün hesaplarda aynı gün görünmesi gerekmeyebilir. Güncellemeyi, duyurulan kapsam ve cihazınızdaki sonuç üzerinden değerlendirin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "mobil-oyunlarda-grafik-kalitesi-hizla-artiyor": {
+    "intro": "Mobil oyunda grafik kalitesi yalnızca çözünürlükle ölçülmez. Kare süresindeki dalgalanma, ısınma, pil kullanımı ve dokunmatik kontrol de deneyimi etkiler. Kısa tanıtım videosunda iyi görünen bir sahne, aynı telefonun uzun oturumdaki davranışını göstermeyebilir.",
+    "sections": [
+      [
+        "Ayarları tek tek karşılaştırın",
+        "Kare hedefi, gölge, doku ve çözünürlük seçeneklerinin etkisi oyuna ve cihaza bağlıdır. Önce bir ayarı değiştirip aynı sahnede gözlemleyin. Arayüz okunabilirliğini korurken gereksiz yük oluşturan seçenekleri azaltmak bazı oyunlarda yardımcı olabilir; bütün oyunlara tek bir grafik reçetesi uygulamayın. Ekrandaki ortalama FPS ile düzenli kare sunumu farklı bilgiler verir."
+      ],
+      [
+        "Kontrol ve indirme yükü",
+        "Tuş boyutu ve konumunu elinize uygun biçimde ayarlayın; önemli alanların parmak altında kalıp kalmadığını kontrol edin. Yüksek kaliteli içerik paketleri depolama ve veri kullanımı gerektirebilir. Otomatik indirme tercihini bağlantınıza göre seçin. Telefon sıcaklık uyarısı veriyorsa cihazın yönergesini izleyin; belirli bir süre veya ayarın her cihazda aynı pil kazancını sağlayacağını varsaymayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "oyun-abonelik-servislerine-yeni-yapimlar-eklendi": {
+    "intro": "Game Pass ve PlayStation Plus karşılaştırması, önce kullanılan cihaz ve oynanmak istenen oyunlarla başlamalıdır. Katalog büyüklüğü tek başına uygun aboneliği belirlemez. Konsol, PC ve bulut erişimi ile farklı planların içerdiği özellikler aynı olmayabilir; güncel plan sayfası kontrol edilmelidir.",
+    "sections": [
+      [
+        "Katalog ve sahiplik",
+        "Bir oyunun hizmette görünmesi, her abonelik katmanında ve her platformda erişilebilir olduğu anlamına gelmez. Giriş seviyesi planla geniş katalog planını ayırın. Oyunların eklenme ve ayrılma tarihleri de planı etkiler. Abonelikle oynanan bir yapımın kalıcı olarak satın alınmış sayılmadığını, erişim sona erdiğinde ne olacağını ilgili hizmetin koşullarından öğrenin."
+      ],
+      [
+        "Kullanım ve bağlantı",
+        "Oynama sürenizi, fiziksel kütüphanenizi ve denemek istediğiniz oyunları aylık maliyetle birlikte değerlendirin. Bütün kullanıcılar için aynı saat eşiği veya çift abonelik kararı verilemez. Bulut oynatmada hızın yanında gecikme ve bağlantı kararlılığını kendi ortamınızda deneyin. Aile ve çocuk profillerinde paylaşım kurallarını resmî belgelerden doğrulayın; bir forumdaki yöntemin bütün hesaplarda geçerli olduğunu varsaymayın."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "oyuncu-ekipmanlarinda-fiyat-performans-secimleri": {
+    "intro": "Oyuncu ekipmanında fare, klavye ve kulaklığın rahatlığı uzun oturumlarda önem kazanır. Pro etiketi, RGB veya tek bir teknik sayı doğru ürünü seçmeye yetmez. El boyutu, tutuş, çalışma alanı, bağlantı ve sesli kullanım koşulları birlikte değerlendirilmelidir.",
+    "sections": [
+      [
+        "Fare ve kulaklık",
+        "Fareyi avuç içi, pençe veya parmak ucu tutuşunuza göre deneyin. Hafiflik tek başına rahatlığı garanti etmez; tuşlara erişim ve izleme davranışı da önemlidir. Kulaklıkta kafa bandı, yastık, mikrofon ve dışarıya ses sızması incelenmelidir. Sanal çevresel ses etiketini iyi mikrofon veya uzun kullanım konforunun yerine geçen ölçüt saymayın."
+      ],
+      [
+        "Klavye ve parça desteği",
+        "Klavye anahtarının sesi ve hissi, yazı ile gece kullanımını etkileyebilir. Anahtar, tuş başlığı veya kablonun değiştirilebilirliğini ve yedek parçanın bulunabilirliğini öğrenin. Garanti ve servis koşullarını kontrol edin. Paket ürünle ayrı alımı toplam maliyet ve gerçekten gerekli parçalar üzerinden karşılaştırın; herkesin aynı sırayla ekipman yükseltmesi gerektiği şeklinde bir kural bulunmaz."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "oyuncu-kadrosu-guclenen-yeni-dram-dizisi-tanitildi": {
+    "intro": "Bir dram dizisinin oyuncu kadrosu, yapımı tanıtan bilgilerden yalnızca biridir. Hikâye, yaratıcı ekip, bölüm uzunluğu ve yayın ritmi izleme deneyimini birlikte belirler. Çok sayıda tanınmış oyuncunun bulunması, anlatımın başarılı olacağını tek başına göstermez.",
+    "sections": [
+      [
+        "Yaratıcı ekip ve yapım durumu",
+        "Showrunner, yazar ve yönetmenin önceki çalışmaları bağlam sağlayabilir; bunları kesin kalite garantisi saymayın. Kadro haberinde anlaşmanın resmen açıklanıp açıklanmadığını kontrol edin. Hayran kurgusu ve konuk oyuncu söylentisini doğrulanmış liste gibi aktarmayın. Projenin geliştirme, çekim ve yayın aşamasında hangi noktada olduğunu ayırmak, takvim beklentisini daha gerçekçi kılar."
+      ],
+      [
+        "Bölüm ve platform",
+        "Haftalık veya günlük yayın, tek seferde açılan sezondan farklı takip düzeni oluşturur. Bölüm süresi, yaş sınıflandırması ve ülkenizdeki platform erişimini kontrol edin. Altyazı ve dublajın orijinal gösterimle aynı tarihte bulunması garanti değildir. İzleme kararını yalnızca afişe göre değil yapımın güncel sayfasındaki kapsamla ve kendi tercihlerinize göre verin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "populer-dizinin-yeni-sezon-tarihi-aciklandi": {
+    "intro": "Bir dizinin yeni sezonu önce yıl veya mevsim aralığıyla, daha sonra kesin günle duyurulabilir. Bunlar aynı kesinlikte bilgiler değildir. Haberde açıklanan dönemle doğrulanmış yayın günü ayrılmalı; resmî açıklamada olmayan tarih eklenmemelidir.",
+    "sections": [
+      [
+        "Bölgesel yayın farkı",
+        "Bir ülkedeki ilk gösterim başka ülkede aynı saatte erişim anlamına gelmeyebilir. Saat dilimi, lisans ve platform koşullarını ilgili yapım sayfasından kontrol edin. Eski bir sosyal medya paylaşımının yeniden dolaşıma girmesini yeni tarih açıklaması sanmayın. Fragman ve afişlerdeki güncelleme tarihi, sezonun kendi yayın tarihinden farklı olabilir."
+      ],
+      [
+        "İzleme ve abonelik planı",
+        "Sezonun haftalık mı toplu mu açılacağını, bölüm sayısını ve yaş sınıflandırmasını öğrenin. Yeni sezonun önceki sezonla aynı içerik yoğunluğuna sahip olduğunu varsaymayın. Yalnızca bu yapım için abonelik açılacaksa güncel erişim ve yenileme koşullarını inceleyin. Spoilerden kaçınma tercihi kişiseldir; yayın takvimi herkese aynı zamanda başlama zorunluluğu getirmez."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "populer-uygulamada-arayuz-yenilemesi-basladi": {
+    "intro": "Uygulama arayüzü yenilendiğinde bir özelliğin yeri değişebilir; bu, mutlaka kaldırıldığı anlamına gelmez. Değişikliklerin kapsamını sürüm notu ve yardım ekranından kontrol etmek, yeni menüyü anlamayı kolaylaştırır. Hesap ve gizlilik tercihleri de yenileme sonrasında gözden geçirilmelidir.",
+    "sections": [
+      [
+        "Ayarları sırayla kontrol edin",
+        "Bildirim, profil görünürlüğü, bağlı cihazlar ve erişim izinlerini inceleyin. Karanlık mod, yazı boyutu ve erişilebilirlik tercihlerinin korunup korunmadığına bakın. Widget veya kısayol bozulduysa uygulamanın önerdiği yeniden ekleme yolunu deneyin. Hesap silme veya veri temizleme gibi geri dönüşü zor işlemlerden önce yedek ve kurtarma seçeneklerini öğrenin."
+      ],
+      [
+        "İş ve aile cihazları",
+        "Kurumsal yönetilen telefonda güncelleme ve yapılandırma için BT politikasını izleyin. Daha büyük yazı kullanan bir aile üyesine yeni yolu göstermek yardımcı olabilir. Buna karşılık bütün güncellemeleri sabit bir süre ertelemeyi önermek doğru değildir; güvenlik düzeltmeleri ayrı öneme sahiptir. Beklenmedik davranışta uygulamanın resmî destek bilgisini ve bilinen sorunlarını kontrol edin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "robotik-sistemlerde-yapay-zeka-kullanimi-genisliyor": {
+    "intro": "Yapay zekâ destekli robotlar görüntü yorumlama ve görev seçimi gibi alanlarda kullanılabilir. Tanıtım videosunda bir işi tamamlamak, sistemin bütün üretim koşullarında güvenli olduğunu göstermez. Kullanım amacına uygun risk değerlendirmesi, entegrasyon ve doğrulama gerekir.",
+    "sections": [
+      [
+        "İş ve güvenlik kapsamı",
+        "Robotun hata, iletişim kesintisi veya beklenmeyen nesne karşısında ne yaptığı değerlendirilmelidir. Acil durdurma, koruyucular ve bakım süreçleri yetkin uzmanlar tarafından ilgili standart ve üretici talimatlarına göre ele alınmalıdır. İnsanla aynı alanda çalışmada hız ve kuvvet gibi sınırlar, yalnızca bir broşür ifadesi olarak kabul edilmemelidir. Bu yazı kurulum veya güvenlik devresini değiştirme talimatı sunmaz."
+      ],
+      [
+        "Entegratör ve işletme desteği",
+        "Benzer işteki referansları, yedek parça ve vardiya desteğini inceleyin. Paletleme gibi tekrarlanan bir görevle değişken nesnelerle çalışma aynı zorluğa sahip değildir. Yapay zekâ veya kontrol yazılımı güncellemesinden sonra gerekli doğrulama sürecini planlayın; değişikliğin güvenli kabul edildiğini varsaymayın. Satın alma kararı gösteri başarısıyla değil işin gereksinimleri ve uzman değerlendirmesiyle birlikte verilmelidir."
+      ]
+    ],
+    "sources": [
+      [
+        "OSHA · Endüstriyel robot sistemlerinin güvenliği",
+        "https://www.osha.gov/otm/section-4-safety-hazards/chapter-4"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "yapay-zeka-etiketi-uygulamalarda-daha-gorunur-olacak": {
+    "intro": "Yapay zekâ etiketi, bir görüntü, ses veya metnin üretiminde bu teknolojinin kullanıldığını bildirebilir. Etiketin kapsamı platforma ve içerik türüne göre değişir. Böyle bir işaret, içeriğin doğru, güvenilir veya kullanım hakları bakımından sorunsuz olduğuna dair belge değildir.",
+    "sections": [
+      [
+        "Üretim bilgisini anlaşılır sunun",
+        "Okurun gerçek kişi veya olayla karıştırabileceği sentetik içerikte açıklama özellikle önemlidir. Etiketin nerede ve hangi kullanımda gerektiğini platformun güncel kurallarından öğrenin. Reklam, haber ve eğlence içeriğinin koşulları aynı olmayabilir. Bir hizmetin otomatik etiket koyması, yayıncının açıklama ve doğrulama sorumluluğunu bütünüyle üstlendiğini göstermez."
+      ],
+      [
+        "Kullanıcı verisi ve izin",
+        "Bir uygulama kullanıcı içeriğini modele gönderiyorsa veri akışını ve ilgili tercihleri açık biçimde anlatmalıdır. Çocuklara yönelik hizmetlerde yaşa uygun tasarım ve geçerli veri kuralları ayrıca değerlendirilmelidir; yalnızca etiket eklemek bu gereksinimleri çözmez. Kişi, ses veya görsel haklarını kullanım amacına göre kontrol edin. İçeriğin kaynağını ve iddialarını incelemeyi, üretim etiketinden ayrı bir adım olarak tutun."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yazilim-testlerinde-otomasyon-kullanimi-artiyor": {
+    "intro": "Test otomasyonu, tekrarlanan ve sonucu açıkça doğrulanabilen kullanıcı akışlarında fayda sağlar. Giriş, şifre sıfırlama, kayıt, ödeme veya yetkisiz erişim gibi yollar ürünün riskine göre önceliklendirilebilir. Bütün ekipler için zorunlu tek test sayısı yoktur; kapsam ürünün davranışına göre seçilmelidir.",
+    "sections": [
+      [
+        "Kararlı senaryo ve veri",
+        "Test, beklenen sonucu ve hata durumunu anlaşılır biçimde göstermelidir. Kararsız testlerde yalnızca yeniden çalıştırarak yeşil sonuç aramayın; zamanlama, veri ve ortam nedenlerini araştırın. Geçici olarak ayrı çalıştırılıyorsa sorumlusu ve düzeltme planı olsun. Üretim kartı veya kişisel müşteri verisi yerine uygun test ortamı ve örnek veri kullanın."
+      ],
+      [
+        "Elle incelemeyle birlikte kullanın",
+        "Görsel kalite, kullanılabilirlik ve keşif testinde insan incelemesi gerekebilir. Otomasyon bu çalışmaları tamamlar; bütün kaliteyi tek başına garanti etmez. CSS sınıfı gibi kolay değişen ayrıntıya gereksiz bağımlılık bakım maliyetini artırabilir. Araç değiştirirken mevcut önemli senaryoların kapsamını koruyun. Başarıyı test sayısından çok hatayı doğru yakalaması ve ekibin sonuca güvenebilmesiyle değerlendirin."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "yeni-cikacak-aksiyon-oyunu-icin-ilk-oynanis-videosu-geldi": {
+    "intro": "İlk oynanış videosu, oyunun kontrolü ve temposu hakkında fragmandan farklı ipuçları verebilir. Yine de seçilmiş bir tanıtım kaydıdır; son sürümün bütün teknik durumunu veya zorluk dengesini kanıtlamaz. Gösterilen platform, geliştirme aşaması ve kaydın kesilme biçimi dikkate alınmalıdır.",
+    "sections": [
+      [
+        "Arayüz ve kamera",
+        "Kesintisiz bir bölümde can, mermi, beceri bekleme süresi ve harita gibi HUD öğeleri oyunun akışını anlamayı kolaylaştırabilir. HUD’ın gizlenmesi tek başına görüntünün gerçek oynanış olmadığını göstermez; sunumun hangi bilgiyi eksilttiğini anlatır. Kamera hareketiyle düşman davranışını, başarılı gösteriyle oyuncunun karşılaştığı zorluğu ayrı değerlendirin."
+      ],
+      [
+        "Teknik ve satın alma bilgisi",
+        "Sık kesilmiş video, performans hakkında sınırlı kanıt sunar. Çözünürlüğü artırmak gerçek kare sürelerini ölçmekle aynı şey değildir. Çıkış tarihi, desteklenen cihaz, sistem gereksinimi ve varsa demo bilgisini resmî sayfadan kontrol edin. İyi görünen videoyu takip listesine almak mümkündür; ön sipariş için yalnızca tanıtım heyecanına değil ürün kapsamı ve işlem koşullarına da bakılmalıdır."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "disney-plus-haziran-listesinde-avatar-fire-and-ash-promiyeri-one-cikiyor": {
+    "intro": "Disney Plus’ın Haziran 2026 yayın takviminde Avatar: Fire and Ash öne çıkan yapımlardan biri oldu. Disney’nin yapım sayfasında yayın başlangıcı 24 Haziran olarak duyuruldu. Bu tarih arşivdeki duyuruyu anlatır; bugünkü bölgesel erişim ve abonelik koşulları uygulamadaki sayfadan ayrıca kontrol edilmelidir.",
+    "sections": [
+      [
+        "Süre ve izleme ortamı",
+        "Uzun bir filmi planlarken yapımın süresi, yaş sınıflandırması ve ses-altyazı seçeneklerine bakın. Yüksek çözünürlüklü yayın için desteklenen cihaz, hesap ve bağlantı gerekir. Zayıf Wi-Fi’de görülen sorun yalnızca filmin popülerliğine bağlanmamalıdır; uygulama kalitesi ve ağ koşulları ayrı incelenmelidir. Aileyle izleme kararını tür veya tanıtım görseli tek başına belirlememelidir."
+      ],
+      [
+        "Abonelik ve indirme",
+        "Film için yeni plan açmadan önce mevcut hesabınızda erişimi ve indirme hakkını kontrol edin. Yıllık ve aylık ödeme, farklı kullanım dönemlerinde farklı toplam maliyet oluşturabilir; herkes için tek tercih yoktur. İzleme listenizi ve yenileme tarihini birlikte değerlendirin. Eski katalog başlığı, bir yapımın sürekli aynı planda bulunacağını veya bütün ülkelerde aynı tarihte açılacağını garanti etmez."
+      ]
+    ],
+    "sources": [
+      [
+        "Disney · Haziran 2026 arşivi",
+        "https://www.disneyplus.com/explore/articles/new-to-disney-plus-june-2026"
+      ],
+      [
+        "Disney · Avatar: Fire and Ash",
+        "https://movies.disney.com/avatar-fire-and-ash"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "github-copilot-ucretsiz-ve-ogrenci-planlarinda-otomatik-model-secimine-geciyor": {
+    "intro": "GitHub Copilot’un ücretsiz ve öğrenci hesaplarında otomatik model seçimi, uygun modelin sistem tarafından yönlendirilmesi anlamına gelir. Kullanıcının gördüğü seçenekler plan, hesap ve kullanılan istemciye bağlı olabilir. Model adıyla kullanım kotası ve veri ayarı aynı konu değildir; bunlar hesap belgelerinde ayrı kontrol edilmelidir.",
+    "sections": [
+      [
+        "Kota ve sonuçları takip etme",
+        "Plan sayfasında hangi kullanımın sınırlandığını ve sınır dolduğunda ne olduğunu okuyun. Model veya istemci değişikliği aynı soruya farklı yanıt üretebilir; önemli bir işte kullanılan sürüm ve koşulları not etmek karşılaştırmayı kolaylaştırır. Otomatik seçim bütün görevlerin aynı kalitede sonuçlanacağı veya her zaman aynı modelin kullanılacağı garantisi değildir."
+      ],
+      [
+        "Öğrenim ve iş kodunu ayırın",
+        "Öğrenci hesabıyla hangi projelerin kullanılabileceğini hizmet ve kurum kurallarına göre değerlendirin. Gizli anahtar veya müşteri verisini sohbet bağlamına eklemeyin. Ödevde yardımın sınırını öğretmenin politikasına göre belirleyin; açıklamayı öğrenmenin yerine tamamlanmış cevap koymayın. Kod önerisini fark görünümünde inceleyin ve gerekli testleri çalıştırın. Ücretsiz veya öğrenci planı kullanmak, bu kontrol adımlarını ortadan kaldırmaz."
+      ]
+    ],
+    "sources": [
+      [
+        "github.blog",
+        "https://github.blog"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "google-arama-ai-mode-icin-gemini-3-5-flash-donemine-gecti": {
+    "intro": "Google, Gemini 3.5 Flash’ı Gemini uygulaması ve Arama’daki AI Mode için varsayılan model olarak duyurdu. Bu geçiş arama deneyiminin model katmanını değiştirir. Üretilen yanıtların kaynak, tarih ve kapsam açısından kontrol edilmesi gereği devam eder; model adı doğruluk garantisi değildir.",
+    "sections": [
+      [
+        "Yanıttaki bağlantıları inceleyin",
+        "Bir özellik, fiyat veya tarih hakkında verilen önemli bilgiyi asıl sayfada bulun. Aynı ifadeyi tekrarlayan sitelerin ortak bir kaynaktan alıntı yapıp yapmadığını ayırın. Sağlık, hukuk ve mali kararlarda özet metni tek başına karar dayanağı olarak kullanmayın. Alıntı veya atıf gerekiyorsa asıl belgenin ilgili bölümünü okuyun ve onu gösterin."
+      ],
+      [
+        "Sorgu ve gizlilik",
+        "Şirket içi veya kişisel bilgiyi arama kutusuna yazmadan önce hizmetin veri koşullarını değerlendirin. AI Mode ile klasik sonuçlar farklı sorgularda farklı yarar sağlayabilir; belirli bir hata kodu veya dosya ararken doğrudan bağlantılar da önemlidir. Arama sonucunun arayüzü ve modeli zamanla değişebileceğinden eski ekran görüntüsünü bugünkü bütün hesaplar için geçerli saymayın."
+      ]
+    ],
+    "sources": [
+      [
+        "Google · Gemini 3.5 duyurusu",
+        "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "google-haziran-pixel-drop-ile-gemini-ve-yaratici-araclari-genisletti": {
+    "intro": "Google’ın Haziran 2026 Pixel Drop duyurusu Gemini yenilikleri, ekran kaydı tepkileri, yaratıcı video ve müzik araçları ile uygulama baloncukları gibi başlıklar içeriyor. Gerçek zamanlı ses çevirisinde desteklenen cihazların kapsamı da ele alınıyor. Her özellik aynı model, dil veya bölgede aynı koşulla sunulmayabilir.",
+    "sections": [
+      [
+        "Model ve uygulama sürümü",
+        "Sistem güncelleme ekranının yanında ilgili uygulamanın sürümünü ve resmî özellik listesini kontrol edin. Kademeli dağıtımda başka bir kullanıcının ekranıyla sizin hesabınız farklı olabilir. Güvenlik yamasıyla yaratıcı araçların dağıtımını tek işlem saymayın. Bir özellik henüz görünmüyorsa belirsiz üçüncü taraf paketlerini kurmak yerine üreticinin açıklamasını izleyin."
+      ],
+      [
+        "Kullanımın pil ve veriye etkisi",
+        "Video üretme, ses çevirisi ve asistan işlemlerinin kaynak kullanımı işleme ve telefona bağlıdır. Sabit bir ayarın her cihazda aynı dakika pil kazandırdığı söylenemez. Pil ve depolama ekranından kendi kullanımınızı gözlemleyin. Toplantı veya kişisel fotoğrafla çalışmadan önce verinin cihazda mı bulutta mı işlendiğini inceleyin. Üretilen dosyayı paylaşmadan önce sonucu ve saklama yerini kontrol edin."
+      ]
+    ],
+    "sources": [
+      [
+        "blog.google",
+        "https://blog.google/products-and-platforms/devices/pixel/june-2026-pixel-drop/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "halo-campaign-evolved-temmuzda-oyuncularla-bulusmaya-hazirlaniyor": {
+    "intro": "Xbox’ın Halo: Campaign Evolved duyurusunda küresel çıkış 28 Temmuz 2026, Premium Edition erken erişimi 23 Temmuz olarak açıklanmıştı. Xbox Series X|S, PC, bulut, Steam ve PlayStation 5 kapsamı; çapraz oynama ve ilerleme desteğiyle birlikte duyuruldu. Bu arşiv takvimi, bugünkü mağaza koşullarından ayrı okunmalıdır.",
+    "sections": [
+      [
+        "Sürüm ve platform desteği",
+        "Kullandığınız cihaz için mağaza sayfasını kontrol edin. Premium sürümün yalnızca erken erişim mi yoksa başka içerik de mi sunduğunu ürün karşılaştırmasından öğrenin. Çapraz oynama ve ilerleme desteğinde gereken hesap ve platform koşullarını ayrı okuyun. Bir platform adının listede görünmesi, bütün sürümlerin aynı özellik veya performans seçeneklerine sahip olduğunu göstermez."
+      ],
+      [
+        "Kampanya beklentisi",
+        "Yapımın kampanya odaklı kapsamıyla rekabetçi çok oyunculu beklentiyi ayırın. Seriyi ilk kez oynayan biriyle eski kampanyayı bilen oyuncunun yenilemeden beklediği farklı olabilir. Oynanış videosu, erişilebilirlik ve incelemeler bu ayrımı anlamaya yardımcı olur. Güncel teknik durum için yama notlarına bakın; ilk tanıtımdan kesin performans veya bütün cihazlar için aynı sonuç çıkarılmamalıdır."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/en-us/2026/06/10/halo-campaign-evolved-hands-on-demo-2/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "microsoft-agent-365-ile-kurumsal-yapay-zeka-ajanlarini-yonetmek-istiyor": {
+    "intro": "Microsoft Agent 365, kurumsal yapay zekâ ajanlarının izlenmesi ve yönetilmesi için bir kontrol yaklaşımı sunuyor. Farklı kaynaklardan gelen ajanların kimliği, eriştiği veriler ve yaptığı işlemler kurum açısından görünür olmalıdır. Bir ajanın görev tamamlaması, bütün yetkilerinin uygun yapılandırıldığını tek başına göstermez.",
+    "sections": [
+      [
+        "Envanter ve erişimler",
+        "Hangi ajanın hangi hesapla çalıştığını, hangi belgeyi okuyabildiğini ve hangi sisteme yazabildiğini kaydedin. Gerekmeyen izinleri sınırlandırın. Deneme ortamında üretim verisine erişim gerekip gerekmediğini ayrıca değerlendirin. Kimlik yönetimi, koşullu erişim ve işlem kayıtları kurumun mevcut güvenlik araçlarıyla birlikte ele alınmalıdır; tek bir yönetim ekranı bütün korumaların yerini almaz."
+      ],
+      [
+        "Onay ve maliyet takibi",
+        "Dışarıya ileti gönderen, müşteri kaydını değiştiren veya mali sonuç doğuran işlerde gerekli onayları belirleyin. Kullanılmayan ajanlar ve lisanslar maliyet oluşturabilir; gerçek kullanımı inceleyin. Çalışanlara izin sınırlarını ve hata bildirme yolunu anlatın. Ürünün kullanılabilirliği, lisansı ve yönetim özellikleri zamanla değişebileceğinden güncel Microsoft belgesini ve hesabınızdaki kapsamı esas alın."
+      ]
+    ],
+    "sources": [
+      [
+        "blogs.microsoft.com",
+        "https://blogs.microsoft.com/blog/2026/06/16/achieving-success-with-ai/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "netflix-haftalik-top-10-listesinde-i-will-find-you-zirveye-yerlesti": {
+    "intro": "Netflix Tudum’un 15 Haziran tarihli Top 10 yazısında I Will Find You öne çıkarken Maternal Instinct ve Voicemails for Isabelle de anılıyor. Top 10, platformun açıkladığı yöntem ve dönem için hazırlanan izlenme listesidir. Bunu yalnızca tıklama sayısı veya bütün izleyicilerin kalite değerlendirmesi olarak adlandırmak doğru değildir.",
+    "sections": [
+      [
+        "Liste neyi anlatır?",
+        "Tablonun küresel mi ülkesel mi olduğuna, film veya dizi kategorisine ve ölçüm haftasına bakın. Farklı tabloları aynı sıralama gibi karşılaştırmayın. Bir yapımın üst sırada olması herkesin aynı türü beğeneceğini göstermez. Konu, bölüm süresi, yaş sınıflandırması ve dil seçenekleri kişisel seçimde ayrıca önem taşır."
+      ],
+      [
+        "Arşiv sıralaması ve bugünkü erişim",
+        "Bu yazıdaki liste belirli bir haftayı anlatır; bugünkü Top 10 veya katalog durumu yerine kullanılamaz. Yapımın güncel sayfasını ve ülkenizdeki erişimi kontrol edin. Sadece birinci olduğu için yeni abonelik açmak zorunlu değildir. İzlemek istediğiniz içerik ve ayırabileceğiniz süreyi hesap planınızla karşılaştırın; tanıtım karesi yerine yapımın kendi açıklamasını okuyun."
+      ]
+    ],
+    "sources": [
+      [
+        "www.netflix.com",
+        "https://www.netflix.com/tudum/articles/top-10-june-15-2026"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "netflix-haziran-2026-takviminde-yeni-diziler-ve-filmler-one-cikiyor": {
+    "intro": "Netflix’in Haziran 2026 takviminde Voicemails for Isabelle, Office Romance, Sweet Magnolias, Avatar: The Last Airbender ve America’s Sweethearts gibi yapımlar yer alıyor. The American Experiment ve Maternal Instinct belgeselleri de dönemin başlıkları arasında anılıyor. Takvim arşiv niteliğindedir; güncel erişim uygulamadan doğrulanmalıdır.",
+    "sections": [
+      [
+        "Takvim ile Top 10 farklıdır",
+        "Aylık takvim, açıklanan yayın planını; Top 10 ise belirli bir dönemin izlenme sıralamasını gösterir. İkisi aynı amaçla hazırlanmaz ve kişisel beğeniyi garanti etmez. Film, dizi ve belgeselleri tür, süre ve yaş sınıflandırmasıyla karşılaştırın. Çocuklarla izleme için ilgili yapımın kendi sayfasını kullanın; platformdaki genel aile kategorisi her ayrıntıyı açıklamayabilir."
+      ],
+      [
+        "Kendi izleme planınızı oluşturun",
+        "Bir ayda izlenecek evrensel başlık sayısı yoktur. Mevcut aboneliğiniz, gerçekten ilgilendiğiniz yapımlar ve ayırabileceğiniz zamanla karar verin. İndirme ve cihaz sınırlarını özellikle seyahat öncesinde kontrol edin. Yıllık planın toplam taahhüdünü aylık seçenekle karşılaştırın; yalnızca takvimde çok isim bulunması yeni aboneliğin sizin için gerekli olduğunu göstermez."
+      ]
+    ],
+    "sources": [
+      [
+        "www.netflix.com",
+        "https://www.netflix.com/tudum/articles/new-on-netflix"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "nintendo-direct-switch-2-icin-yeni-oyunlari-ve-klasik-donusleri-duyurdu": {
+    "intro": "Nintendo Direct yayınları yeni oyun, ek içerik ve eski serilere ilişkin duyuruları kısa sürede bir araya getirir. Her tanıtım aynı kesinlikte bilgi sunmaz. Çıkış günü açıklanan oyunla yalnızca geliştirme aşamasında olduğu söylenen proje ayrı takip edilmelidir.",
+    "sections": [
+      [
+        "Cihaz ve sürüm ayrımı",
+        "Switch ve Switch 2 için hangi sürümün desteklendiğini resmî ürün sayfasında kontrol edin. Geriye uyumluluk, yükseltme paketi ve yeni donanıma özel sürüm farklı konulardır. Remake, remaster ve yeniden yayın ifadeleri de aynı ürün kapsamını anlatmaz. Çözünürlük, çevrim içi özellik ve kayıt aktarımı gerekiyorsa bunların açıkça desteklenip desteklenmediğine bakın."
+      ],
+      [
+        "Duyurudan sonra",
+        "Fragman bittiğinde stüdyo ve Nintendo sayfalarındaki ayrıntıları okuyun. Bir yayın penceresini kesin güne dönüştürmeyin. Ön sipariş için ürün kapsamı ve işlem koşullarını anlayın; herkesin aynı süre beklemesi gerektiği şeklinde sabit bir kural yoktur. Oyun, cihaz ve bütçe açısından size uygun görünüyorsa takip listesine eklemek, hemen ödeme yapmadan gelişmeleri izlemeyi sağlar."
+      ]
+    ],
+    "sources": [],
+    "reviewed": "2026-12-08"
+  },
+  "openai-model-davranislarini-yayin-oncesi-simule-eden-yeni-yontemini-anlatti": {
+    "intro": "OpenAI’nin Deployment Simulation yaklaşımı, yeni bir modelin gerçek kullanımdaki davranışını yayın öncesinde daha iyi tahmin etmeyi amaçlıyor. Yöntemde geçmiş konuşma bağlamları gizlilik gözetilerek yeniden kullanılıyor ve aday modelin yanıtları inceleniyor. Böylece özel hazırlanmış testlerin kaçırabileceği bazı davranışlar araştırılabiliyor.",
+    "sections": [
+      [
+        "Neyi ölçmeye çalışıyor?",
+        "Değerlendirmede istenmeyen davranış türleri ve bunların kullanımda ne sıklıkta görülebileceği ele alınıyor. Araç kullanan ajan senaryolarında çevrenin ve araç sonuçlarının gerçekçiliği de önem taşıyor. Bu, yalnızca birkaç örnek soruya cevap alıp bütün modelin güvenli olduğunu söylemekten farklı bir çalışma biçimidir. Sonuçlar yine kullanılan örneklem ve değerlendirme yönteminin sınırlarına bağlıdır."
+      ],
+      [
+        "Diğer testlerle ilişkisi",
+        "OpenAI, yaklaşımı hedefli güvenlik testlerini ve kırmızı takım çalışmalarını tamamlayan bir yöntem olarak sunuyor. Çok nadir ama ağır sonuçlu durumları yalnızca temsilî trafikle yakalamak zor olabilir. Bir kurum kendi ajanını kullanırken de yetki, onay ve hata senaryolarını ayrıca test etmelidir. Simülasyon sonucu, kullanıcının her yanıtı doğrulanmış kabul etmesi için garanti değildir."
+      ]
+    ],
+    "sources": [
+      [
+        "openai.com",
+        "https://openai.com/index/deployment-simulation/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "openai-partner-network-ile-yapay-zeka-projelerinde-is-ortagi-donemi-basladi": {
+    "intro": "OpenAI Partner Network, kuruluşların OpenAI ürünleriyle çözüm geliştirmesi ve uygulamaya geçmesi için iş ortaklarını bir araya getiriyor. Programın duyurusunda sistem entegrasyonu, danışmanlık, teknoloji ve veri uzmanlığı öne çıkıyor. Model erişiminin yanında iş akışını yeniden düzenleme ve çalışanların kullanımı da ele alınıyor.",
+    "sections": [
+      [
+        "İş ortağının görevi",
+        "İyi tanımlanmış bir projede ihtiyaç, veri kaynakları, mevcut sistemler ve kabul ölçütleri baştan belirlenir. Uygun örnek dosyalarla yapılan deneme, yalnızca sunum izlemekten daha çok bilgi verir. Başarıyı süre, hata, kullanım ve toplam maliyet üzerinden ölçmek gerekir. Bir program rozeti, belirli bir projenin sonuçlarını veya bütün veri koşullarını tek başına garanti etmez."
+      ],
+      [
+        "Sözleşme ve ayrılma koşulları",
+        "Hizmetin kapsamını, erişimleri, alt hizmetleri ve desteği açıkça yazın. Lisans ile kullanım ve danışmanlık giderlerini ayırın. İptal durumunda verinin nasıl alınacağını ve erişimlerin nasıl kapatılacağını kontrol edin; her iş için geçerli sabit bir teslim süresi yoktur. Küçük bir süreçle başlayıp ölçümle genişlemek, projenin gerçek ihtiyacını görmeyi kolaylaştırabilir."
+      ]
+    ],
+    "sources": [
+      [
+        "openai.com",
+        "https://openai.com/index/introducing-openai-partner-network/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "openai-patch-the-planet-ile-acik-kaynak-guvenligine-ai-destegi-veriyor": {
+    "intro": "OpenAI’nin Daybreak kapsamındaki Patch the Planet girişimi, açık kaynak bakımcılarını yapay zekâ destekli güvenlik araştırması ve insan uzman incelemesiyle destekliyor. Trail of Bits ile yapılan çalışmada amaç yalnızca açık bulmak değil; bulguyu doğrulamak, düzeltme ve test hazırlamak ve açıklamayı bakımcılarla koordine etmek.",
+    "sections": [
+      [
+        "Bulgudan düzeltmeye",
+        "Otomatik üretilen raporlar yanlış pozitif veya tekrar içerebilir. Bu nedenle insan incelemesi, yeniden üretilebilir kanıt ve önceliklendirme önemlidir. Girişim, araştırma araçlarının yanında projede kalıcı olabilecek test ve iş akışlarını da hedefliyor. Hangi yamanın ne zaman yayımlanacağı konusunda bakımcıların rolü devam ediyor; yapay zekâ bulgusu doğrudan yayın kararı sayılmıyor."
+      ],
+      [
+        "Kullanan ekip için anlamı",
+        "Bir açık kaynak güvenlik programı bulunması, uygulamanızın bağımlılık takibini ortadan kaldırmaz. Kullandığınız sürümleri envanter ve kilit dosyasıyla izleyin; resmî güvenlik duyurularını kontrol edin. Bir düzeltmenin sisteminizde gerçekten kurulu olduğunu doğrulayın. Girişimi bütün paketlerin artık güvenli olduğu veya her cihazın otomatik yamalandığı biçiminde yorumlamayın; kapsamı ilgili proje ve sürüm üzerinden okuyun."
+      ]
+    ],
+    "sources": [
+      [
+        "openai.com",
+        "https://openai.com/index/patch-the-planet/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "openai-ve-broadcom-yapay-zeka-icin-jalapeno-inference-cipini-tanitti": {
+    "intro": "OpenAI ve Broadcom, 24 Haziran 2026’da büyük dil modeli çıkarımına odaklanan Jalapeño işlemcisini tanıttı. Çıkarım, eğitilmiş modelin kullanıcı isteğine yanıt üretme aşamasıdır; model eğitimiyle aynı iş yükü değildir. Açıklama, özel donanımla veri merkezi kapasitesi ve verimliliğini geliştirme hedefini anlatıyor.",
+    "sections": [
+      [
+        "Tasarım hedefi ve ölçüm",
+        "Özel işlemcinin yararı yalnızca tek bir işlem gücü sayısıyla açıklanamaz. Bellek, yazılım, enerji ve kullanılan model birlikte değerlendirilmelidir. Şirketin erken test veya hedeflerini bütün gerçek hizmetlerde elde edilmiş sonuç gibi aktarmamak gerekir. Duyuruda yıl sonuna dönük bir dağıtım planı bulunması, her veri merkezinin veya bütün kullanıcıların o anda yeni çipe geçtiğini göstermez."
+      ],
+      [
+        "Kullanıcıya etkisi nasıl görülür?",
+        "Altyapı verimliliği hizmetin hızına, kapasitesine ve maliyetine katkı sağlayabilir; ancak son kullanıcı fiyatı veya kota yalnızca bu bileşenle belirlenmez. Resmî ürün ve fiyat değişikliği açıklanmadan kesin ucuzlama sözü verilmemelidir. Jalapeño, telefona kurulacak bir uygulama veya tüketiciye satılan bilgisayar parçası olarak sunulmuyor. Gelişmeyi veri merkezi ve model hizmeti bağlamında değerlendirmek gerekir."
+      ]
+    ],
+    "sources": [
+      [
+        "openai.com",
+        "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "playstation-plus-haziran-katalogunda-final-fantasy-xvi-one-cikti": {
+    "intro": "PlayStation’ın Haziran 2026 Game Catalog yazısında Final Fantasy XVI, Sonic X Shadow Generations, Kingdom Come: Deliverance ve Life is Strange: Double Exposure gibi oyunlar öne çıkıyor. Bu arşiv listesi, güncel erişimin her hesapta aynı olduğu anlamına gelmez. Abonelik katmanı, bölge ve platform kontrol edilmelidir.",
+    "sections": [
+      [
+        "Oyunların sunduğu deneyim",
+        "Uzun kampanya, kısa skor odaklı seans ve bölüm bölüm ilerleyen anlatı farklı zaman ihtiyacına sahip olabilir. Bir ayda aynı listeye girmeleri, aynı kullanıcı için eşit öncelik taşıdığını göstermez. Mağaza sayfasındaki dil, yaş ve erişilebilirlik bilgilerini kontrol edin. Demo veya katalog yoluyla deneme varsa, satın alma seçeneğiyle kapsamını ayrı okuyun."
+      ],
+      [
+        "Katman ve katalog süresi",
+        "Essential ile geniş oyun kataloğu sunan planların kapsamını birbirine karıştırmayın. Bir oyunun eklenme tarihinin yanında ayrılma bilgisi de önemlidir. İndirmek, kalıcı sahiplik sağlamayabilir. Oynayabileceğiniz süreyi ve depolamayı bütçeyle birlikte değerlendirin; herkese aynı saat veya oyun sayısı eşiği önerilemez. Bugünkü erişim için kendi hesabınızdaki güncel ürün ekranını kullanın."
+      ]
+    ],
+    "sources": [
+      [
+        "blog.playstation.com",
+        "https://blog.playstation.com/2026/06/10/playstation-plus-game-catalog-for-june-final-fantasy-xvi-sonic-x-shadow-generations-kingdom-come-deliverance-and-more/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "prime-video-haziran-2026-takviminde-vox-machina-ve-yeni-orijinaller-var": {
+    "intro": "Prime Video’nun Haziran 2026 yazısında The Legend of Vox Machina’nın dördüncü sezonu ve Every Year After gibi yapımlar anılıyor. Yeni sezon haberi, önceki sezonları veya ilgili yapımın kapsamını tanımayan izleyici için farklı anlam taşıyabilir. Takvimle bugünkü bölgesel erişim ayrı kontrol edilmelidir.",
+    "sections": [
+      [
+        "İçerik ve yaş sınıflandırması",
+        "Animasyon biçimi, yapımın çocuklara uygun olduğu anlamına gelmez. Yaş etiketi, konu, bölüm süresi ve dil seçeneklerini yapım sayfasından okuyun. Bir sezonun ilk gösterim tarihi, bütün bölümlerin aynı gün açıldığı anlamına gelmeyebilir. İzlemeye başlamadan önce yayın biçimini ve mevcut sezonları kontrol etmek, içerik sırasını anlamayı kolaylaştırır."
+      ],
+      [
+        "Hesap ve seyahat koşulları",
+        "Kullandığınız ülkede Prime üyeliğiyle sunulan içerik ve ek kanal ya da kiralama seçeneklerini ayırın. İndirme hakkı ve cihaz sınırı plan ve içerik koşuluna bağlı olabilir. Yeni bir başlık için yıllık aboneliği otomatik tercih saymayın; toplam kullanımınızla maliyeti karşılaştırın. Eski basın takvimi yerine güncel uygulama ve resmî yapım sayfası üzerinden erişimi doğrulayın."
+      ]
+    ],
+    "sources": [
+      [
+        "press.amazonmgmstudios.com",
+        "https://press.amazonmgmstudios.com/us/en/whatson/june-2026"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "samsung-vivatech-2026da-baglantili-bakim-vizyonunu-sergiledi": {
+    "intro": "Samsung, VivaTech 2026’da connected care yaklaşımını telefon, giyilebilir ürün, ev cihazı ve hizmetlerin birlikte çalışması üzerinden tanıttı. Samsung Health etrafındaki yaklaşım; uyku, aktivite, beslenme, zihinsel iyi oluş ve yaşamsal göstergeler gibi alanları bir araya getiriyor. Fuarda gösterilen kapsamla belirli bir ülkede satışa sunulmuş ürün aynı bilgi değildir.",
+    "sections": [
+      [
+        "Cihazlar arasında veri",
+        "Bir saatten gelen ölçümün telefonda veya ev ekranında kullanılması için hesap ve paylaşım koşulları önemlidir. Hangi cihazın hangi veriye eriştiğini ve hangi amaçla işlediğini kontrol edin. Saklama, dış hizmetlere aktarım ve erişimi kapatma seçeneklerini inceleyin. Birden fazla cihazı bağlamak, bütün sağlık verilerinin bütün uygulamalara açılması gerektiği anlamına gelmez."
+      ],
+      [
+        "Gösterimden gerçek kullanıma",
+        "Tanıtılan çözümü değerlendirmek için desteklenen modeller, uygulama sürümleri ve bölgesel kullanılabilirlik gerekir. Genel iyi yaşam özellikleriyle tıbbi işlevlerin kapsamını ayrı okuyun. Sağlık yorumunu tek başına tanı veya tedavi kararı için kullanmayın. Hizmet ve cihazın günlük kullanımınıza uygunluğunu veri izinleri, bakım ve destekle birlikte değerlendirin; fuar gösterisini erişim garantisi saymayın."
+      ]
+    ],
+    "sources": [
+      [
+        "news.samsung.com",
+        "https://news.samsung.com/global/samsung-redefines-everyday-wellness-with-connected-care-solutions-at-vivatech-2026"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "xbox-22-26-haziran-haftasinda-cikacak-yeni-oyunlari-listeledi": {
+    "intro": "Xbox Wire’ın 22–26 Haziran haftası listesi, konsol ve PC için açıklanan çıkışları bir araya getiriyor. Haftalık takvim, bir oyunun hangi platformda ve hangi sürümle çıktığını anlamak için başlangıç noktasıdır. Listedeki bütün başlıklar aynı erişim veya teknik koşulu sunmayabilir.",
+    "sections": [
+      [
+        "Platform ve abonelik",
+        "Xbox One, Series ve PC satırlarını birbirinden ayırın. Mağaza sayfasındaki performans seçenekleri, sistem gereksinimleri ve geriye uyumluluk bilgisini kontrol edin. Game Pass kapsamında görünen bir oyunla ayrı satın alınan oyun aynı işlem değildir. Abonelik katmanı, ülke ve tarih koşullarını kendi hesabınızda doğrulayın; yalnızca listede adın bulunması yeterli değildir."
+      ],
+      [
+        "İndirme ve oynama planı",
+        "Oyun boyutu, güncelleme ve kayıt alanını depolama bütçesine ekleyin. Kısa bir bağımsız oyunla uzun bir açık dünya oyunu farklı zaman gerektirir; herkes için aynı haftalık sayı önerilemez. Bu yazı belirli bir haftanın arşivini anlatır. Güncel satın alma veya indirme kararında ürünün bugünkü resmî sayfasını ve kendi oyun planınızı esas alın."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "xbox-games-showcase-2026-oyun-dunyasinda-yeni-duyurularla-tamamlandi": {
+    "intro": "Xbox Games Showcase 2026’da yeni oyun ve serilere ilişkin duyurular yer aldı. Bir tanıtımda kesin tarih, geliştirme aşaması ve yalnızca planlanan özellikler farklı düzeyde kesinlik taşır. Bu ayrım, yayın sonrasında hangi bilginin takip edileceğini anlamak için önemlidir.",
+    "sections": [
+      [
+        "Fragman ve tamamlanmış ürün",
+        "Kısa sahne kaydı oyun temposu, zorluk veya son teknik durumu bütünüyle göstermez. Yeniden yapım ve devam oyunlarında gösterilen değişiklikleri ürün sayfası, geliştirici açıklaması ve daha kapsamlı oynanışla karşılaştırın. Donanım veya abonelik iddiasını da resmî kapsam netleşmeden kesin erişim sözü gibi kullanmayın. Görsel sunumla ölçülmüş performans farklı kanıtlardır."
+      ],
+      [
+        "Takip edilecek bilgiler",
+        "Platform, çıkış dönemi, dil ve erişilebilirlik, demo veya abonelik seçeneği karar için yararlı başlıklardır. Yalnızca yıl açıklanmışsa takvime kesin gün eklemeyin. Duyuru sonrasında Xbox Wire ve stüdyo notlarında güncellenen ayrıntılara bakın. Takip listesine eklemekle ön sipariş vermek ayrı kararlardır; bütçe ve ürün koşullarını, gösterinin heyecanından bağımsız değerlendirebilmek faydalıdır."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "xbox-insiders-icin-gamertag-oyun-merkezi-ve-istek-listesi-guncellemeleri-geldi": {
+    "intro": "Xbox Insider duyuruları, gamertag, Game Hubs ve istek listesi gibi alanlarda test edilen değişiklikleri kapsayabilir. Insider sürümünde bir özelliğin görünmesi, bütün kullanıcılara aynı gün sunulduğu anlamına gelmez. Test grubu, hesap ve cihaz kapsamı ilgili duyurudan kontrol edilmelidir.",
+    "sections": [
+      [
+        "Testin amacı ve sınırı",
+        "Dar grupta deneme, farklı kullanımlarda sorunları fark etmeye ve geri bildirim toplamaya yardımcı olur. Arayüzdeki etiket, filtre veya menü yeri değişebilir. Sorun bildirirken sürüm, test grubu ve yeniden üretme adımlarını kaydedin. Gerekirse kişisel bilgi içermeyen ekran görüntüsüyle durumu belgeleyin; bir deneme ekranını son ürün tasarımı olarak göstermeyin."
+      ],
+      [
+        "Genel kullanıcı için anlamı",
+        "Insider’a katılmayan kullanıcının menüsü hemen değişmek zorunda değildir. Resmî genel sürüm duyurusu ile test notunu ayırın. Profil ve istek listesi yenilikleri oyun keşfi ve görünürlüğü etkileyebilir; yine de satın alma veya abonelik kararını henüz testte olan özelliğe bağlamak sınırlı bilgiye dayanır. Güncel kapsam ve kullanılabilirlik için kendi konsolunuzdaki sürümle resmî notları karşılaştırın."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "xbox-wire-20-24-temmuz-haftasinin-yeni-oyunlarini-duyurdu": {
+    "intro": "Xbox Wire’ın 20–24 Temmuz 2026 haftası çıkış listesi, Xbox konsolları ve PC’deki yeni oyunları bir araya getiriyor. Haftalık listede platform ve abonelik işaretleri, oyuna nasıl erişileceğini anlamayı sağlar. Aynı başlığın farklı cihazlarda aynı sürüm veya tarihle sunulduğu varsayılmamalıdır.",
+    "sections": [
+      [
+        "Game Pass ve ayrı satın alma",
+        "Bir oyun için Game Pass erişimi açıklanmışsa hangi katman ve platformu kapsadığını kontrol edin. Listede görünmek, her abonelikte kullanılabileceği veya kalıcı sahiplik kazanıldığı anlamına gelmez. Ayrı satın alınan oyunda da bölge ve sürüm koşulları önemlidir. Kaynak listeyle kendi mağaza ekranınız farklı görünüyorsa güncel ürün açıklamasını esas alın."
+      ],
+      [
+        "Zaman ve depolama",
+        "Kurulu oyunların boyutu ve güncellemeler, indirme planını etkileyebilir. İlgilendiğiniz birkaç başlığı dil, sistem gereksinimi ve oynanış süresiyle karşılaştırın. Her oyuncunun haftada aynı sayıda oyun seçmesi gerekmez. Bu yazı eski bir takvimin değerlendirmesidir; bugünkü çıkış veya erişim bilgisi yerine kullanılmamalıdır. Alışveriş yapmadan önce resmî mağazadaki tarih ve işlem koşullarını tekrar okuyun."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "xbox-game-pass-temmuz-listesine-yeni-oyunlar-ekleniyor": {
+    "intro": "Temmuz 2026 Game Pass yazısında Gears of War: Reloaded, The Planet Crafter, Tony Hawk’s Pro Skater 1+2 ve Palworld 1.0 gibi başlıklar ele alınıyor. Aksiyon, spor ve hayatta kalma oyunlarının aynı katalogda bulunması farklı tercihlere erişim sağlar. Bu çeşitlilik, her oyunun her oyuncu için aynı öncelikte olduğu anlamına gelmez.",
+    "sections": [
+      [
+        "Oyun süresi ve erişim",
+        "Kısa seansla ilerleyen oyunla uzun kampanya veya açık dünya deneyimi farklı zaman ister. Oynayacağınız cihazı, desteklenen dili ve abonelik katmanını kontrol edin. Oyun daha önce kütüphanenizde varsa güncellemenin ne sunduğunu ayrıca okuyun. Aynı ay adı geçen bütün oyunların aynı platforma aynı gün geldiğini varsaymayın; resmî listedeki satır bilgisi önemlidir."
+      ],
+      [
+        "Ayrılan oyunları da kontrol edin",
+        "Katalog duyurusunda eklenenler kadar ayrılma tarihleri de planı etkiler. İndirmek, oyuna kalıcı sahip olmakla aynı değildir. Devam ettiğiniz bir yapım ayrılıyorsa erişimin ne zaman biteceğini kendi hesabınızda öğrenin. Bu yazı arşivdeki temmuz dönemini anlatır; bugünkü katalog için Xbox uygulamasındaki ürün sayfasını kullanın. Herkes adına sabit bir haftalık oyun süresi veya sayı sınırı koymak yerine gerçek kullanımınızı değerlendirin."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/en-us/2026/07/07/xbox-game-pass-july-2026-wave-1/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "xbox-wire-temmuz-ayi-indie-selects-listesini-yayimladi": {
+    "intro": "Xbox’ın Temmuz 2026 Indie Selects seçkisinde Mina the Hollower, Realm of Ink, Bellwright, Coffee Talk Tokyo ve NBA The Run yer alıyor. Seçki, bağımsız yapımları mağazada keşfetmek için hazırlanıyor; oyunların türü ve erişim koşulları ayrı incelenmelidir.",
+    "sections": [
+      [
+        "Tür, demo ve geliştirme durumu",
+        "Mağaza sayfasında oyun mekaniği, sistem gereksinimleri, dil ve erişilebilirlik seçeneklerine bakın. Demo sunuluyorsa kontrol hissini deneyin. Erken erişim etiketi varsa bugünkü içerikle gelecekte planlanan eklemeleri ayırın. Kısa bir anlatı oyunu, bulmaca ve uzun simülasyon aynı zaman ihtiyacına sahip değildir; tür ve süre seçiminizi etkileyebilir."
+      ],
+      [
+        "Erişim ve satın alma",
+        "Seçkide bulunmak Game Pass’e dâhil olmakla aynı bilgi değildir. Ayrı satış, abonelik veya bölgesel erişim koşulunu ürün sayfasından doğrulayın. İstek listesi, hemen ödeme yapmadan güncellemeleri ve indirimleri izlemeyi sağlar. Bu arşiv yazısını güncel fiyat veya bütün cihazlarda aynı performans garantisi saymayın. Kararı resmî mağazadaki kapsamla ve kendi kullanımınızla birlikte verin."
+      ]
+    ],
+    "sources": [
+      [
+        "news.xbox.com",
+        "https://news.xbox.com/en-us/2026/07/01/indie-selects-july/"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "2026da-one-cikan-yapay-zeka-modelleri-hangisi-ne-ise-yariyor": {
+    "intro": "Yapay zekâ seçerken model ailesiyle kullanılan uygulamayı ayırmak gerekir. GPT bir model ailesidir; ChatGPT ise modelleri dosya, arama ve diğer araçlarla bir araya getiren üründür. Claude ve Gemini adları da farklı bağlamlarda hem model hem uygulama için kullanılabilir. Perplexity gibi araştırma ürünlerinin sunduğu deneyim, arka plandaki modelin yanında arama ve kaynak sistemine bağlıdır.",
+    "sections": [
+      [
+        "Bu karşılaştırmanın kapsamı",
+        "Bu yazı bağımsız bir hız veya kalite testi değildir. Modelleri aynı veriyle ölçmeden bir sağlayıcıya yüksek, diğerine orta hız notu vermek veya birini bütün uzun belgelerde üstün ilan etmek doğru olmaz. Sürüm, kullanılan araç, görev ve ücretli ya da ücretsiz erişim sonucu değiştirebilir. Karşılaştırma, bir kazanan sıralamak yerine hangi koşulları kontrol etmeniz gerektiğini açıklıyor."
+      ],
+      [
+        "GPT ve ChatGPT",
+        "OpenAI’nin model belgeleri, API’de sunulan modellerin yetenek ve kullanım koşullarını açıklar. ChatGPT hesabındaki arama, dosya analizi veya görsel araçlarının bulunması ise ürüne ve plana bağlıdır. API modeliyle uygulamadaki bütün araçlara otomatik erişim aynı şey değildir. Metin, kod veya dosya işi için düşündüğünüz özelliği kendi hesabınızda ve ilgili ürün belgesinde kontrol edin."
+      ],
+      [
+        "Claude ve Gemini",
+        "Anthropic ve Google farklı görev ve maliyet ihtiyaçları için birden fazla model sunar. Bir ailenin adı tek bir sabit bağlam sınırı, hız veya çıktı kalitesi belirtmez. Uzun bir raporda dosyanın gerçekten ne kadarının işlendiğine, kaynak gösterimine ve sonuçtaki eksiklere bakın. Workspace, Android veya geliştirme ortamı entegrasyonu da bütün model sürümlerinde ve bütün hesaplarda aynı kapsamı sağlamayabilir."
+      ],
+      [
+        "Perplexity ve kaynaklı araştırma",
+        "Araştırma ürününde bağlantı sunulması yararlıdır, ancak bağlantının cümleyi gerçekten desteklemesi ayrıca kontrol edilmelidir. Tarih, kaynak niteliği ve alıntı bağlamını inceleyin. Ürünün sohbet arayüzüyle geliştiricilere sunduğu API aynı kapsamı taşımayabilir. Perplexity ürününü, kullanılan model ve Sonar gibi API seçenekleriyle birlikte ama bunlardan ayrı değerlendirmeniz gerekir."
+      ],
+      [
+        "Llama ve Mistral: ağırlık, lisans ve altyapı",
+        "İndirilebilir model ağırlıkları, kullanım lisansının bütünüyle sınırsız veya bütün modellerin aynı anlamda açık kaynak olduğu anlamına gelmez. Llama’nın ilgili sürüm lisansını ve kullanım politikasını ayrı okuyun. Mistral da farklı lisanslarla modeller sunabilir; ürün adından bütün aileye tek hüküm çıkarmayın. Yerelde çalıştırma için bellek, hızlandırıcı, yazılım ve bakım gerekir. Bu seçenek veriyi yönetme imkânı sağlayabilir, ancak ağ bağlantısı, günlük ve uygulama ayarları incelenmeden otomatik gizlilik garantisi sayılmaz."
+      ],
+      [
+        "Kendi işinizde nasıl karşılaştırabilirsiniz?",
+        "Önce temsilî ve paylaşılması uygun birkaç örnek seçin: bir metin, bir tablo veya küçük bir kod görevi gibi. Aynı talimatı ve beklenen sonucu kullanın. Doğru tamamlanan iş, eksik bilgi, kaynak hatası, düzeltme süresi ve toplam maliyeti kaydedin. Tek bir iyi yanıtla karar vermeyin. Kaynak veya dosya sınırı nedeniyle iş tamamlanmıyorsa bunu da sonuca dâhil edin. Ölçmediğiniz yüzde veya hız artışını sonuç diye sunmayın."
+      ],
+      [
+        "Erişim ve toplam maliyet",
+        "Uygulama aboneliğiyle API kullanımı farklı ücret ve sınırlar içerebilir. Dosya, arama, araç çağrısı veya altyapı bedellerini karşılaştırmaya katın. Yerel modelde indirme ücretsiz olsa bile cihaz ve bakım maliyeti vardır. Kurumsal işlerde veri işleme, erişim ve hizmetten ayrılma koşulları ayrıca değerlendirilmelidir. Özellikler ve fiyatlar değişebildiği için satın alma veya entegrasyondan önce güncel resmî sayfayı kontrol edin."
+      ]
+    ],
+    "sources": [
+      [
+        "OpenAI · Model belgeleri",
+        "https://platform.openai.com/docs/models"
+      ],
+      [
+        "Anthropic · Claude model belgeleri",
+        "https://docs.anthropic.com/en/docs/about-claude/models/overview"
+      ],
+      [
+        "Google · Gemini API modelleri",
+        "https://ai.google.dev/gemini-api/docs/models"
+      ],
+      [
+        "Perplexity · Geliştirici belgeleri",
+        "https://docs.perplexity.ai/"
+      ],
+      [
+        "Meta · Llama",
+        "https://www.llama.com/"
+      ],
+      [
+        "Mistral · Model lisansları",
+        "https://help.mistral.ai/en/articles/347393-under-which-license-are-mistral-s-open-models-available"
+      ]
+    ],
+    "reviewed": "2026-12-08"
+  },
+  "chatgpt-nedir-openaiin-yapay-zeka-asistani-neler-yapabiliyor": {
+    "html": "\n\t\t\t\t\n\n<p><strong>OpenAI tarafından geliştirilen ChatGPT; metin hazırlama, internet araştırması, kodlama, dosya analizi, görsel üretme ve çok aşamalı görevleri yürütme gibi farklı işlemlerde kullanılabiliyor.</strong></p>\n\n<p>Yapay zekâ araçlarının kullanım alanı genişlerken ChatGPT de bireysel kullanıcılara, öğrencilere, yazılımcılara ve işletmelere yönelik farklı özellikler sunuyor. Metin üretme, araştırma yapma, kod geliştirme, dosya inceleme ve görsel hazırlama gibi işlemler aynı yapay zekâ asistanı üzerinden gerçekleştirilebiliyor.</p>\n\n<p>OpenAI tarafından geliştirilen ChatGPT; internet tarayıcısı, mobil uygulamalar ve masaüstü uygulamaları üzerinden kullanılabiliyor. Kullanıcılara sunulan özellikler, kullanım sınırları ve gelişmiş araçlar abonelik planına, bölgeye ve hesap ayarlarına göre değişebiliyor.</p>\n\n<h2 id=\"bolum-1\">ChatGPT Nedir?</h2>\n\n<p>ChatGPT, kullanıcıların yazılı, sesli veya görsel olarak ilettiği talepleri anlayarak yanıt üretmek amacıyla geliştirilen bir yapay zekâ asistanıdır. OpenAI, ChatGPT’yi ilk kez 30 Kasım 2022’de araştırma ön izlemesi olarak kullanıma sundu.</p>\n\n<p>İlk dönemlerinde ağırlıklı olarak yazılı sohbet ve soru-cevap amacıyla kullanılan sistem, zaman içerisinde internet araması, sesli görüşme, görsel üretimi, dosya analizi, kapsamlı araştırma ve çok aşamalı görevleri yerine getirme gibi özellikler kazandı.</p>\n\n<h2 id=\"bolum-2\">ChatGPT Farklı Modellerle Çalışabiliyor</h2>\n\n<p>ChatGPT tek bir sabit yapay zekâ modelinden oluşmuyor. OpenAI, farklı hız ve akıl yürütme özelliklerine sahip modelleri zaman içerisinde ChatGPT’ye ekleyebiliyor veya eski modelleri kullanımdan kaldırabiliyor.</p>\t\t<p>OpenAI, GPT-5’i 7 Ağustos 2025’te tanıtırken sistemin basit sorulara hızlı yanıt verme ve daha karmaşık konularda daha kapsamlı akıl yürütme arasında seçim yapabildiğini açıkladı.</p>\n\n<p>ChatGPT’de kullanılabilen model ve düşünme seçenekleri zamanla değişebildiği için belirli model adlarının kalıcı olduğu düşünülmemeli. Kullanıcının erişebildiği seçenekler abonelik planına ve kullanım sınırlarına göre farklılaşabiliyor.</p>\n\n<h2 id=\"bolum-3\">Metin Hazırlama ve Düzenleme</h2>\n\n<p>ChatGPT; haber taslağı, e-posta, sosyal medya paylaşımı, rapor, özet ve farklı türlerde metinler hazırlayabiliyor. Mevcut bir metni kısaltabiliyor, daha anlaşılır hâle getirebiliyor veya belirlenen anlatım biçimine göre yeniden düzenleyebiliyor.</p>\n\n<p><strong>Örnek kullanım:</strong>&nbsp;Kullanıcı, uzun bir açıklamayı yükleyerek ana bilgilerin korunmasını ve metnin daha anlaşılır bir haber diline dönüştürülmesini isteyebilir.</p>\n\n<p>Yapay zekâ tarafından oluşturulan metinlerin doğrudan yayımlanması yerine doğruluk, özgünlük ve telif açısından insan tarafından incelenmesi gerekiyor.</p>\n\n<h2 id=\"bolum-4\">İnternette Güncel Arama Yapabiliyor</h2>\n\n<p>OpenAI, ChatGPT’nin internet arama özelliğini 31 Ekim 2024’te duyurdu. Özellik, 5 Şubat 2025 itibarıyla ChatGPT’nin kullanılabildiği bölgelerde herkesin erişimine sunuldu.</p>\n\n<p>ChatGPT, güncel bilgi gerektiğinde internette arama yapabiliyor ve yanıtlarında yararlandığı kaynaklara bağlantılar gösterebiliyor. Bu özellik; güncel haberler, hava durumu, spor sonuçları ve piyasa verileri gibi değişebilen bilgilerin araştırılmasını kolaylaştırıyor.</p>\n\n<p>Gösterilen kaynakların güvenilirliğinin, bilginin yayın tarihinin ve açıklamanın bağlamının ayrıca kontrol edilmesi önem taşıyor.</p>\n\n<h2 id=\"bolum-5\">Dosya ve Verileri İnceleyebiliyor</h2>\n\n<p>Kullanıcılar ChatGPT’ye PDF, belge, tablo, sunum, fotoğraf ve ekran görüntüsü yükleyebiliyor. Sistem, dosyalardaki bilgileri özetleyebiliyor, belirli bölümler hakkında soruları yanıtlayabiliyor ve veriler arasında karşılaştırmalar yapabiliyor.</p>\n\n<p>Tablo biçimindeki veriler kullanılarak hesaplamalar, özetler ve grafikler hazırlanabiliyor.</p>\n\n<p><strong>Örnek kullanım:</strong>&nbsp;Uzun bir faaliyet raporu yüklenerek temel sonuçların, gelir-gider bilgilerinin veya rapordaki önerilerin ayrı başlıklar altında özetlenmesi istenebilir.</p>\n\n<p>Dosya yükleme sınırları ve kullanılabilen analiz araçları abonelik planına göre değişebiliyor.</p>\n\n<h2 id=\"bolum-6\">Canvas ile Metin ve Kod Üzerinde Çalışılabiliyor</h2>\n\n<p>OpenAI, yazma ve kodlama çalışmalarına yönelik Canvas özelliğini 3 Ekim 2024’te tanıttı. Canvas, uzun bir metin veya kod üzerinde sohbet ekranından daha düzenli biçimde çalışılmasını sağlıyor.</p>\n\n<p>Kullanıcılar metnin belirli bir bölümünü seçerek yalnızca o kısmın değiştirilmesini isteyebiliyor, kod üzerinde düzenleme yapabiliyor ve önceki sürümlere dönebiliyor.</p>\n\n<p>Bu özellik özellikle uzun makaleler, raporlar ve yazılım projeleri üzerinde aşamalı çalışma yapılırken yarar sağlayabiliyor.</p>\n\n<h2 id=\"bolum-7\">Projects ile Çalışmalar Bir Arada Tutulabiliyor</h2>\n\n<p>Projects özelliği; aynı konuyla ilgili sohbetlerin, yüklenen dosyaların ve özel talimatların tek çalışma alanında toplanmasını sağlıyor.</p>\n\n<p>Bir proje içinde kullanılan dosyalar ve talimatlar, sonraki sohbetlerde de bağlam olarak kullanılabiliyor. Böylece uzun süre devam eden araştırma, içerik üretimi ve planlama çalışmaları her defasında baştan anlatılmadan sürdürülebiliyor.</p>\n\n<p>Projects özelliği ücretsiz ve ücretli ChatGPT planlarında kullanılabiliyor. Dosya sayısı ve bazı ek araçlar planlara göre farklılık gösterebiliyor.</p>\n\n<h2 id=\"bolum-8\">Kod Yazma ve Hata Ayıklama</h2>\n\n<p>ChatGPT farklı programlama dillerinde kod yazabiliyor, mevcut kodları açıklayabiliyor ve yazılım hatalarının olası nedenlerini inceleyebiliyor.</p>\n\n<p>Tekrarlanan işlemleri otomatikleştirmek için komut dosyaları hazırlanması, internet sayfası taslağı oluşturulması veya mevcut bir projenin geliştirilmesi gibi alanlarda destek sunabiliyor.</p>\n\n<p>Yapay zekânın oluşturduğu kodların çalıştırılmadan önce güvenlik, performans ve doğruluk açısından geliştirici tarafından kontrol edilmesi gerekiyor.</p>\n\n<h2 id=\"bolum-9\">Görsel Oluşturma ve Düzenleme</h2>\n\n<p>ChatGPT, metin açıklamalarından yeni görseller oluşturabiliyor ve desteklenen durumlarda mevcut görseller üzerinde değişiklik yapabiliyor.</p>\n\n<p>İllüstrasyonlar, haber kapağı taslakları, ürün görselleri ve farklı konsept çalışmaları hazırlanabiliyor. Fotoğraf, grafik ve ekran görüntülerinin içeriği de analiz edilebiliyor.</p>\n\n<p>Gerçek olaylarla ilgili yapay zekâ görsellerinin gerçek haber fotoğrafı gibi sunulmaması ve gerektiğinde görselin yapay zekâyla üretildiğinin belirtilmesi önem taşıyor.</p>\n\n<h2 id=\"bolum-10\">Sesli Görüşme Yapılabiliyor</h2>\n\n<p>Desteklenen uygulamalarda kullanıcılar ChatGPT ile gerçek zamanlı olarak konuşabiliyor, sorularını sesli biçimde iletebiliyor ve yanıtları dinleyebiliyor.</p>\n\n<p>Sesli görüşme; yabancı dil pratiği, fikir geliştirme ve yazı yazmanın zor olduğu durumlarda asistana erişme gibi amaçlarla kullanılabiliyor.</p>\n\n<p>Kullanılabilen ses özellikleri cihaza, bölgeye ve abonelik planına göre farklılık gösterebiliyor.</p>\n\n<h2 id=\"bolum-11\">Deep Research ile Kapsamlı Araştırma</h2>\n\n<p>OpenAI, Deep Research özelliğini 2 Şubat 2025’te tanıttı. Bu özellik, farklı internet kaynaklarını inceleyerek bağlantıları bulunan ayrıntılı araştırma raporları hazırlayabiliyor.</p>\n\n<p>Normal bir ChatGPT yanıtı çoğunlukla kısa sürede hazırlanırken Deep Research tarafından yürütülen çok aşamalı araştırmalar birkaç dakika veya daha uzun sürebiliyor.</p>\n\n<p>Bu özellik; ürün karşılaştırmaları, sektör araştırmaları ve geniş kaynak taraması gerektiren konular için kullanılabiliyor. Kullanım miktarı ve erişim sınırları abonelik planına göre değişiyor.</p>\n\n<h2 id=\"bolum-12\">Hatırlatıcılar ve Zamanlanmış Görevler</h2>\n\n<p>ChatGPT’nin zamanlanmış görevler özelliğiyle tek seferlik veya düzenli çalışan görevler oluşturulabiliyor. Kullanıcılar belirli bir tarihte hatırlatma yapılmasını veya düzenli aralıklarla bir konunun kontrol edilmesini isteyebiliyor.</p>\n\n<p>Örneğin ChatGPT’den her hafta belirli bir konuda rapor hazırlaması veya önemli bir değişiklik olduğunda bildirim göndermesi istenebiliyor.</p>\n\n<p>Zamanlanmış görevlerin kullanılabilirliği ve etkin görev sınırları abonelik planlarına göre değişebiliyor.</p>\n\n<h2 id=\"bolum-13\">Agent Modu ile Çok Aşamalı İşlemler</h2>\n\n<p>OpenAI, ChatGPT agent özelliğini 17 Temmuz 2025’te tanıttı. Agent modu, yalnızca bilgi vermek yerine birden fazla aşamadan oluşan görevleri gerçekleştirmek amacıyla tasarlandı.</p>\n\n<p>Desteklenen durumlarda ChatGPT; internet sitelerini inceleyebiliyor, filtreleri kullanabiliyor, kod çalıştırabiliyor, verileri analiz edebiliyor ve düzenlenebilir tablo veya sunumlar hazırlayabiliyor.</p>\n\n<p>Bağlı uygulamalara ve kullanıcının verdiği izinlere göre takvim veya diğer çalışma verilerinden yararlanabiliyor. Satın alma ya da e-posta gönderme gibi gerçek dünyada sonuç doğuran işlemlerde kullanıcıdan onay istenebiliyor.</p>\n\n<p>Agent modu hata yapabileceği için yürütülen işlemlerin ve hazırlanmış dosyaların kullanıcı tarafından kontrol edilmesi gerekiyor.</p>\n\n<h2 id=\"bolum-14\">ChatGPT’nin Verdiği Her Bilgi Doğru mu?</h2>\n\n<p>ChatGPT zaman zaman eksik, yanlış veya güncelliğini kaybetmiş bilgiler üretebilir. Bir yanıtın akıcı ve kendinden emin görünmesi, içindeki bilgilerin kesin olarak doğru olduğu anlamına gelmez.</p>\n\n<p>Sağlık, hukuk, finans, güvenlik ve güncel gelişmelerle ilgili açıklamaların resmî veya güvenilir kaynaklardan doğrulanması gerekiyor.</p>\n\n<p>Kullanıcıların kişisel, finansal veya gizli belgeleri sisteme yüklemeden önce veri güvenliği ayarlarını ve bağlı uygulamalara verilen izinleri incelemesi de önem taşıyor.</p>\n\n<h2 id=\"bolum-15\">Ücretsiz ve Ücretli Planların Farkı Nedir?</h2>\n\n<p>ChatGPT’nin ücretsiz planında temel sohbet özellikleri ile bazı araçlara sınırlı biçimde erişilebiliyor. Ücretli planlar ise daha yüksek kullanım limitleri ve Deep Research ya da agent modu gibi ek araçlara erişim sağlayabiliyor.</p>\n\n<p>OpenAI planların kapsamını ve kullanım sınırlarını zaman içerisinde değiştirebildiği için güncel bilgiler resmî fiyatlandırma sayfasından kontrol edilmeli.</p>\n\n<h2 id=\"bolum-16\">Neden Önemli?</h2>\n\n<p>ChatGPT; yazma, araştırma, kodlama, veri analizi, görsel üretimi, zamanlanmış görevler ve çok aşamalı işlemler gibi farklı özellikleri tek platformda birleştiriyor.</p>\n\n<p>Bu araçlar günlük işleri hızlandırabilir ve karmaşık bilgilerin daha anlaşılır hâle getirilmesine yardımcı olabilir. Bununla birlikte doğruluk, telif, veri güvenliği ve yayımlanma kararı konusunda son kontrolün insan tarafından yapılması gerekiyor.</p>\n\n<h2 id=\"bolum-17\">Kaynaklar</h2>\n\n<ul class=\"wp-block-list\">\n<li><a href=\"https://openai.com/index/chatgpt/\">OpenAI – ChatGPT’nin ilk duyurusu</a></li>\n\n<li><a href=\"https://openai.com/index/introducing-chatgpt-search/\">OpenAI – ChatGPT internet araması</a></li>\n\n<li><a href=\"https://openai.com/index/introducing-deep-research/\">OpenAI – Deep Research</a></li>\n\n<li><a href=\"https://openai.com/index/introducing-canvas/\">OpenAI – Canvas</a></li>\n\n<li><a href=\"https://help.openai.com/en/articles/10169521-projects-in-chatgpt\">OpenAI – Projects</a></li>\n\n<li><a href=\"https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt\">OpenAI – Zamanlanmış görevler</a></li>\n\n<li><a href=\"https://openai.com/index/introducing-chatgpt-agent/\">OpenAI – ChatGPT agent</a></li>\n\n<li><a href=\"https://openai.com/index/introducing-gpt-5/\">OpenAI – GPT-5</a></li>\n</ul>\n\t\t\t",
+    "sources": [],
+    "reviewed": "2026-12-08",
+    "reviewNotes": "Corrected eight source links; retained the existing explanatory text."
+  },
+  "cumhurbaskani-erdogandan-yapay-zeka-aciklamasi-dunya-keskin-bir-donusumden-geciyor": {
+    "intro": "Cumhurbaşkanı Recep Tayyip Erdoğan, OECD Beceriler Zirvesi’ndeki konuşmasında dijital ve yeşil dönüşümün iş gücü piyasasına etkisini ele aldı. Konuşmada robotik teknolojiler ve yapay zekânın yeni imkânlar kadar uyum ihtiyacı da doğurduğu vurgulandı. Çalışma çağındaki nüfusun değişimi ve yeni beceri talepleri, aynı dönüşümün parçaları olarak anlatıldı.",
+    "sections": [
+      [
+        "Üretim ve beceri ihtiyacı",
+        "Konuşmada bazı sektörlerde iş gücü talebi azalırken yeni alanlarda uygun beceriye sahip personel bulmakta zorlanılabildiği belirtildi. İnsan katılımının azaldığı otomasyon sistemlerinin nasıl yönetileceği sorusu da gündeme getirildi. Bu değerlendirmeler konuşmacının ekonomik ve teknolojik dönüşüm hakkındaki görüşleridir; bütün sektörlerin aynı hız veya aynı sonuçla değiştiğini gösteren ölçüm olarak sunulmamalıdır."
+      ],
+      [
+        "Öngörü ile gerçekleşmiş sonucu ayırmak",
+        "Geleceğe ilişkin piyasa büyüklüğü veya otomasyon beklentisi, gerçekleşmiş sonuç değildir. Bir konuşmada yer alan öngörü aktarılırken kime ait olduğu ve dayanağı açıkça belirtilmelidir. Bu metin konuşmanın yapay zekâ, üretim ve beceri konularındaki bölümünü özetler; doğrudan alıntı olarak yeniden yazılmış cümleler sunmaz. Konuşmanın bağlamı için Cumhurbaşkanlığının yayımladığı kayıt esas alınabilir."
+      ]
+    ],
+    "sources": [
+      [
+        "T.C. Cumhurbaşkanlığı · OECD Beceriler Zirvesi konuşma kaydı",
+        "https://www.youtube.com/watch?v=wc2Q3ZnZ208"
+      ]
+    ],
     "reviewed": "2026-12-08"
   }
 }

@@ -33,5 +33,12 @@ for path in PUBLIC.rglob('index.html'):
             return match.group(1) + escape(row['title']) + '</a>'
         return match.group(0)
     text = re.sub(r'(<a\b[^>]*href="(?:https://acartechs.com)?/([a-z0-9-]+)/"[^>]*>)([^<]*)</a>', update_link, text)
+    def update_nested_heading(match):
+        row = changes.get(match.group(2))
+        if row and '<h3' in match.group(3):
+            inner = re.sub(r'<h3\b[^>]*>.*?</h3>', lambda m: '<h3>' + escape(row['title']) + '</h3>', match.group(3), flags=re.S)
+            return match.group(1) + inner + '</a>'
+        return match.group(0)
+    text = re.sub(r'(<a\b[^>]*href="(?:https://acartechs.com)?/([a-z0-9-]+)/"[^>]*>)(.*?)</a>', update_nested_heading, text, flags=re.S)
     path.write_text(text, 'utf-8')
 print('Applied reviewed titles and summaries:', len(changes), '; publication dates preserved')

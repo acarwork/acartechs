@@ -34,6 +34,7 @@ Published pages use `public/assets/magazine/site.css` and `site.js`. Browser too
 After editing article HTML, refresh the category lists, homepage, metadata and index in this order:
 
 ```powershell
+python scripts/apply_body_review.py
 python scripts/apply_summary_review.py
 python scripts/build_category_pages.py
 python scripts/refresh_listings.py
@@ -58,3 +59,5 @@ The PDF tool creates real Office Open XML DOCX and XLSX packages from extracted 
 `refresh_brand_header.py` applies the shared editorial masthead, active category navigation and current headline strip. Run it last after rebuilding pages. Its responsive overrides live in `edition.css`.
 
 Reviewed article titles and summaries are stored by slug in `content/summary-review.json`. Apply this review before rebuilding lists; the script preserves original publication dates and updates related-story labels.
+
+Individually edited article bodies are in `content/body-review.json`. `apply_body_review.py` restores these bodies, their section navigation and source links, records the review date separately from publication, and refreshes the body fingerprints used by the summary review. Update this reviewed source when editing one of these articles. Live verification also compares the full article text, so unchanged titles cannot hide stale body content.

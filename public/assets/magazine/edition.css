@@ -169,3 +169,6 @@
 .sidebar .category-links a{font-size:16px;padding-block:12px}
 .sidebar .more-link{font-size:16px;font-weight:650}
 @media(max-width:760px){.filters{padding:12px;gap:8px}.filters button{font-size:15px;padding:10px 12px}.sidebar .side-panel h2{font-size:25px}.sidebar .side-panel{padding:22px}}
+
+/* Long source URLs and technical identifiers must wrap on narrow article pages. */
+.article-text{overflow-wrap:anywhere}

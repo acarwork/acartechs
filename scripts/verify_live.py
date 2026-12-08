@@ -9,18 +9,21 @@ import json,re,hashlib,xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1];PUBLIC=ROOT/'public';BASE='https://acartechs.com'
 class Page(HTMLParser):
- def __init__(self,s):super().__init__();self.h1=[];self.title=[];self.images=[];self.descriptions=[];self.in_h1=False;self.in_title=False;self.noindex=False;self.feed(s)
+ def __init__(self,s):super().__init__();self.h1=[];self.title=[];self.images=[];self.descriptions=[];self.body_text=[];self.body_depth=0;self.in_h1=False;self.in_title=False;self.noindex=False;self.feed(s)
  def handle_starttag(self,t,a):
   d=dict(a)
+  if t=='div' and (self.body_depth or d.get('class')=='article-text'):self.body_depth+=1
   if t=='h1':self.in_h1=True
   if t=='title':self.in_title=True
   if t=='img':self.images.append(d.get('src',''))
   if t=='meta' and d.get('name')=='description':self.descriptions.append(d.get('content',''))
   if t=='meta' and d.get('name')=='robots':self.noindex='noindex' in d.get('content','')
  def handle_endtag(self,t):
+  if t=='div' and self.body_depth:self.body_depth-=1
   if t=='h1':self.in_h1=False
   if t=='title':self.in_title=False
  def handle_data(self,s):
+  if self.body_depth:self.body_text.append(s)
   if self.in_h1:self.h1.append(s)
   if self.in_title:self.title.append(s)
 def request(url):return Request(url,headers={'User-Agent':'Mozilla/5.0','Cache-Control':'no-cache'})
@@ -30,6 +33,7 @@ def check(url):
  status,data=fetch(url);assert status==200,(url,status)
  path=PUBLIC/urlsplit(url).path.lstrip('/')/'index.html';local=Page(path.read_text('utf-8'));live=Page(data.decode('utf-8'))
  assert live.h1==local.h1,(url,'heading drift');assert live.title==local.title,(url,'title drift');assert live.descriptions==local.descriptions,(url,'summary drift');assert live.images==local.images,(url,'image drift');assert not live.noindex,(url,'noindex')
+ assert ' '.join(' '.join(live.body_text).split())==' '.join(' '.join(local.body_text).split()),(url,'article body drift')
  return url
 class NoRedirect(HTTPRedirectHandler):
  def redirect_request(self,*args,**kwargs):return None
