@@ -1,5 +1,3 @@
-import { EDITORIAL_HEADER, EDITORIAL_FOOTER } from './editorial-shell.js';
-
 const ROBOTS = `User-agent: *
 Disallow: /wp-admin/
 Disallow: /*?s=
@@ -16,7 +14,7 @@ Sitemap: https://acartechs.com/sitemap.xml
 
 const LLMS = `# Acartechs
 
-Acartechs, dijital okuma, Android sorunlari ve uygulama kullanimi uzerine kaynakli Turkce rehberler yayimlar. Sayfa Kitap Okuyucu Acartechs tarafindan gelistirilir; ilgili urun notlari bu iliskiyi aciklar. Eski teknoloji haberleri haber arsivinde korunur.
+Acartechs, teknoloji, yapay zeka, mobil, yazilim, oyun ve dijital medya alanlarindaki gelismeleri sade bir dille aktaran Turkce teknoloji haber sitesidir.
 
 Site: https://acartechs.com/
 Sitemap: https://acartechs.com/sitemap.xml
@@ -24,9 +22,6 @@ Iletisim: acarr.ffatih@gmail.com
 
 ## Ana bolumler
 
-- Rehberler: https://acartechs.com/rehberler/
-- Uygulama notlari: https://acartechs.com/uygulama-notlari/
-- Yayin ilkeleri: https://acartechs.com/yayin-ilkeleri/
 - Yapay Zeka: https://acartechs.com/yapay-zeka/
 - Yazilim: https://acartechs.com/yazilim/
 - Teknoloji: https://acartechs.com/teknoloji/
@@ -354,8 +349,6 @@ function withPolicyStylesheet(html) {
 }
 
 function withDynamicPolish(html) {
-  // Curated pages carry their own layout and interactions.
-  if (html.includes('class="at-site"')) return html;
   if (html.includes('id="acartechs-dynamic-js"')) {
     return withCorporateNav(withPolicyStylesheet(html));
   }
@@ -386,8 +379,7 @@ export default {
     }
 
 
-    const isLocalPreview = url.hostname === 'localhost' || url.hostname === '127.0.0.1';
-    if ((url.protocol === 'http:' && !isLocalPreview) || url.hostname === 'www.acartechs.com') {
+    if (url.protocol === 'http:' || url.hostname === 'www.acartechs.com') {
       url.protocol = 'https:';
       url.hostname = 'acartechs.com';
       return Response.redirect(url.toString(), 301);
@@ -440,19 +432,10 @@ export default {
     const headers = new Headers(response.headers);
     headers.set('content-type', 'text/html; charset=utf-8');
     headers.set('cache-control', 'public, max-age=120, stale-while-revalidate=600');
-    const result = new Response(html, {
+    return new Response(html, {
       status: response.status,
       statusText: response.statusText,
       headers,
     });
-    if (!html.includes('class="acartechs-topbar"')) return result;
-    return new HTMLRewriter()
-      .on('head', { element(el) { el.append('<link rel="stylesheet" href="/assets/editorial/site.css?v=1">', { html: true }); } })
-      .on('body', { element(el) { el.setAttribute('class', (el.getAttribute('class') || '') + ' at-legacy'); } })
-      .on('.acartechs-topbar', { element(el) { el.replace(EDITORIAL_HEADER, { html: true }); } })
-      .on('.acartechs-hot-tags', { element(el) { el.remove(); } })
-      .on('.acartechs-adsense-shell.placement-top', { element(el) { el.remove(); } })
-      .on('.acartechs-footer-panel', { element(el) { el.replace(EDITORIAL_FOOTER, { html: true }); } })
-      .transform(result);
   },
 };
