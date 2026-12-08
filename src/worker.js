@@ -349,6 +349,7 @@ function withPolicyStylesheet(html) {
 }
 
 function withDynamicPolish(html) {
+  if (html.includes("/assets/magazine/site.css")) return html;
   if (html.includes('id="acartechs-dynamic-js"')) {
     return withCorporateNav(withPolicyStylesheet(html));
   }
