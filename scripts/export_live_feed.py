@@ -253,7 +253,9 @@ def parse_article(path: Path) -> dict | None:
         img_m = re.search(r'<img[^>]+src="(/wp-content/uploads/[^"]+)"', html, re.I)
     image = img_m.group(1) if img_m else ""
     if image.startswith("http"):
-        image = re.sub(r"^https?://[^/]+", "", image)
+        image_host = re.match(r"^https?://([^/]+)", image, re.I)
+        if image_host and image_host.group(1).lower() in {"acartechs.com", "www.acartechs.com"}:
+            image = re.sub(r"^https?://[^/]+", "", image)
 
     cat, cat_label = guess_category(slug, html)
 
