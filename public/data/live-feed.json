@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:32:08+03:00",
+  "updatedAt": "2026-12-10T22:51:39+03:00",
   "items": [
     {
       "id": "google-gemini-is-ajani-workspace-minis-2026",
@@ -11,6 +11,17 @@
       "iso": "2026-12-10T12:00:00+03:00",
       "excerpt": "Gemini iş ajanı Gmail, Chat ve diğer Workspace uygulamalarına geliyor. Minis önizlemede; yeni ve mevcut müşteriler için erişim planlara göre farklı takvimlerde açılıyor.",
       "image": ""
+    },
+    {
+      "id": "openai-chatgpt-codex-enerji-su-tuketimi-raporu-2026",
+      "title": "OpenAI, ChatGPT ve Codex sorgularının enerji ve su tahminini açıkladı",
+      "url": "/openai-chatgpt-codex-enerji-su-tuketimi-raporu-2026/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-10",
+      "iso": "2026-12-10T12:00:00+03:00",
+      "excerpt": "OpenAI’ın Temmuz 2026 verilerine dayalı raporunda tipik bir ChatGPT veya Codex sorgusu için medyan elektrik kullanımı 0,33 Wh olarak hesaplandı. Ortalama ise 2,9 Wh’a çıkıyor; su hesabı doğrudan ve dolaylı kullanım olarak ayrılıyor.",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/7tqf0nmUJOje0efmlacsmK/6264f7bed387439556cb3f4cc3484f9b/IMG_1492.jpg?fm=webp&q=90&w=3840"
     },
     {
       "id": "samsung-modexus-veri-merkezi-sogutma-satin-alma-2026",
