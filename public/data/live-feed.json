@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-09T23:21:03+03:00",
+  "updatedAt": "2026-12-10T22:32:08+03:00",
   "items": [
+    {
+      "id": "google-gemini-is-ajani-workspace-minis-2026",
+      "title": "Google Gemini iş ajanını Workspace’e taşıyor: erişim kademeli açılıyor",
+      "url": "/google-gemini-is-ajani-workspace-minis-2026/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-10",
+      "iso": "2026-12-10T12:00:00+03:00",
+      "excerpt": "Gemini iş ajanı Gmail, Chat ve diğer Workspace uygulamalarına geliyor. Minis önizlemede; yeni ve mevcut müşteriler için erişim planlara göre farklı takvimlerde açılıyor.",
+      "image": ""
+    },
     {
       "id": "samsung-modexus-veri-merkezi-sogutma-satin-alma-2026",
       "title": "Samsung, Modexus’u 14,5 milyar dolara almak için anlaştı",
