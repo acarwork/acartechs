@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-10T23:06:20+03:00",
+  "updatedAt": "2026-12-11T22:41:06+03:00",
   "items": [
+    {
+      "id": "tubitak-bilge-turkce-yapay-zeka-modelleri-erisime-acildi",
+      "title": "TÜBİTAK BİLGEM’in BİLGE modelleri açıldı: 5 modelden 3’ü indirilebiliyor",
+      "url": "/tubitak-bilge-turkce-yapay-zeka-modelleri-erisime-acildi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-11",
+      "iso": "2026-12-11T22:33:00+03:00",
+      "excerpt": "BİLGE bir sohbet uygulaması değil, Türkçe yapay zekâ altyapısı. Beş modelin görevleri, indirme durumu, donanım gereksinimleri ve kıyaslama sonuçları.",
+      "image": "https://bilimteknik.tubitak.gov.tr/wp-content/uploads/sites/154/2026/12/bilge1.jpg"
+    },
     {
       "id": "the-game-awards-2026-turkiye-saati-yayin-ve-goty-adaylari",
       "title": "The Game Awards 2026 Türkiye saatiyle ne zaman? GOTY adayları ve yayın linkleri",
