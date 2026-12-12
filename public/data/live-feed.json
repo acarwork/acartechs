@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-11T22:41:06+03:00",
+  "updatedAt": "2026-12-12T23:45:56+03:00",
   "items": [
+    {
+      "id": "chatgpt-mobil-menusu-yeni-sohbet-dugmesi-tartismasi",
+      "title": "ChatGPT’nin mobil menüsü yenilendi: Yeni Sohbet kısayolu tartışma yarattı",
+      "url": "/chatgpt-mobil-menusu-yeni-sohbet-dugmesi-tartismasi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-12",
+      "iso": "2026-12-12T23:45:00+03:00",
+      "excerpt": "OpenAI, ChatGPT mobil uygulamasında Home ve More sekmeleriyle araçlara erişimi yeniliyor. Yeni Sohbet düğmesinin üç noktalı menüye taşınması ise kullanım kolaylığı tartışması doğurdu.",
+      "image": ""
+    },
     {
       "id": "tubitak-bilge-turkce-yapay-zeka-modelleri-erisime-acildi",
       "title": "TÜBİTAK BİLGEM’in BİLGE modelleri açıldı: 5 modelden 3’ü indirilebiliyor",
