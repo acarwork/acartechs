@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-12T23:45:56+03:00",
+  "updatedAt": "2026-12-13T22:45:40+03:00",
   "items": [
+    {
+      "id": "microsoft-teams-ios-more-menusu-pinned-all-uygulama-cubugu",
+      "title": "Teams’in iPhone menüsü değişiyor: Uygulama çubuğunda dört kısayol kalacak",
+      "url": "/microsoft-teams-ios-more-menusu-pinned-all-uygulama-cubugu/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2026-12-13",
+      "iso": "2026-12-13T12:00:00+03:00",
+      "excerpt": "Microsoft Teams’in iOS ve iPadOS uygulamalarında çubuk dört uygulama ve More menüsünü gösterecek. Sığmayan kısayollar silinmeyecek; Pinned ve All listelerinde düzenlenecek.",
+      "image": ""
+    },
     {
       "id": "chatgpt-mobil-menusu-yeni-sohbet-dugmesi-tartismasi",
       "title": "ChatGPT’nin mobil menüsü yenilendi: Yeni Sohbet kısayolu tartışma yarattı",
