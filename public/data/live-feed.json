@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T22:54:05+03:00",
+  "updatedAt": "2026-12-13T23:07:01+03:00",
   "items": [
     {
       "id": "line-voom-sonrasi-alt-menu-ulkere-gore-degisiyor",
@@ -10,7 +10,7 @@
       "date": "2026-12-13",
       "iso": "2026-12-13T23:10:00+03:00",
       "excerpt": "LINE, VOOM hizmetini sonlandırırken Japonya’da Shopping, Tayvan’da Discover, Tayland’da OpenChat sekmesine geçti. Yeni gezinme düzeni ülkeye ve uygulama sürümüne göre farklılaşıyor.",
-      "image": ""
+      "image": "https://www.lycorp.co.jp/ja/news/2026/068a5d8a629b766ba874eebcc8d2218a1aca2dc8.png"
     },
     {
       "id": "microsoft-teams-ios-more-menusu-pinned-all-uygulama-cubugu",
@@ -21,7 +21,7 @@
       "date": "2026-12-13",
       "iso": "2026-12-13T12:00:00+03:00",
       "excerpt": "Microsoft Teams’in iOS ve iPadOS uygulamalarında çubuk dört uygulama ve More menüsünü gösterecek. Sığmayan kısayollar silinmeyecek; Pinned ve All listelerinde düzenlenecek.",
-      "image": ""
+      "image": "/wp-content/uploads/2026/12/teams-ios-more-menu-schematic.svg"
     },
     {
       "id": "chatgpt-mobil-menusu-yeni-sohbet-dugmesi-tartismasi",
@@ -32,7 +32,7 @@
       "date": "2026-12-12",
       "iso": "2026-12-12T23:45:00+03:00",
       "excerpt": "OpenAI, ChatGPT mobil uygulamasında Home ve More sekmeleriyle araçlara erişimi yeniliyor. Yeni Sohbet düğmesinin üç noktalı menüye taşınması ise kullanım kolaylığı tartışması doğurdu.",
-      "image": ""
+      "image": "https://images.ctfassets.net/j22is2dtoxu1/5U3QkKw5FU2qv3rXX3KJfW/f28e7e047ee55042e2523f97c3ec4527/lbas-ddd8e745a2d1075720c7b306391175f96ca6ca0a86d37af299908c4759a2f019.png?fm=webp&q=80&w=1344"
     },
     {
       "id": "tubitak-bilge-turkce-yapay-zeka-modelleri-erisime-acildi",
