@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:07:01+03:00",
+  "updatedAt": "2026-12-13T23:26:09+03:00",
   "items": [
     {
       "id": "line-voom-sonrasi-alt-menu-ulkere-gore-degisiyor",
@@ -65,7 +65,7 @@
       "date": "2026-12-10",
       "iso": "2026-12-10T12:00:00+03:00",
       "excerpt": "Gemini iş ajanı Gmail, Chat ve diğer Workspace uygulamalarına geliyor. Minis önizlemede; yeni ve mevcut müşteriler için erişim planlara göre farklı takvimlerde açılıyor.",
-      "image": ""
+      "image": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GettyImages-2231487616.max-2600x2600.jpg"
     },
     {
       "id": "openai-chatgpt-codex-enerji-su-tuketimi-raporu-2026",
@@ -87,7 +87,7 @@
       "date": "2026-12-09",
       "iso": "2026-12-09T12:00:00+03:00",
       "excerpt": "Samsung, veri merkezlerinde kullanılan hava ve sıvı soğutma çözümleri geliştiren ABD’li Modexus’u yaklaşık 14,5 milyar dolara satın almak üzere anlaşma imzaladı. İşlemin 2027 ortasında gerekli onayların ardından tamamlanması bekleniyor.",
-      "image": ""
+      "image": "https://www.modexussolutions.com/wp-content/uploads/2026/09/Data-Center-Hallway.webp"
     },
     {
       "id": "kasim-2026da-en-cok-ziyaret-edilen-siteler",
@@ -98,7 +98,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T23:28:00+03:00",
       "excerpt": "Similarweb’in Kasım 2026 sıralaması: Türkiye ve dünyada en çok ziyaret edilen siteler, sosyal ağ, yapay zekâ ve alışveriş kategorileriyle karşılaştırıldı.",
-      "image": ""
+      "image": "/assets/magazine/kasim-2026-web-siteleri-cover.svg"
     },
     {
       "id": "android-17-aralik-2026-guncellemesi",
@@ -131,7 +131,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "GitHub’ın kasım sürümleri özetinde tarayıcı ve uzak ortam desteği öne çıkıyor; bazı özellikler önizlemede.",
-      "image": ""
+      "image": "/assets/magazine/copilot-inbox-november-2026.png"
     },
     {
       "id": "google-aralik-2026-spam-guncellemesi-basladi",
@@ -142,7 +142,7 @@
       "date": "2026-12-08",
       "iso": "2026-12-08T12:00:00+03:00",
       "excerpt": "Google’ın 8 Aralık’ta başlattığı güncelleme tüm dilleri ve ülkeleri kapsıyor. Dağıtımın tamamlanması bir haftayı bulabilir.",
-      "image": ""
+      "image": "/assets/magazine/google-aralik-2026-spam-update.png"
     },
     {
       "id": "windows-11-depolama-alani-temizleme-rehberi",

@@ -246,12 +246,43 @@ def parse_article(path: Path) -> dict | None:
         desc_m = re.search(r"<h1[^>]*>[\s\S]*?</h1>\s*<p>(.*?)</p>", html, re.I)
     excerpt = clean(desc_m.group(1))[:240] if desc_m else ""
 
-    img_m = re.search(r'<img class="article-cover" src="([^"]+)"', html, re.I)
-    if not img_m and 'class="article-text"' not in html:
+    # Prefer the marked cover, regardless of attribute order. Article templates
+    # commonly put style/size attributes between class and src.
+    image = ""
+    cover_tag = re.search(
+        r'<img\b(?=[^>]*\bclass=["\'][^"\']*\barticle-cover\b[^"\']*["\'])[^>]*>',
+        html,
+        re.I,
+    )
+    if cover_tag:
+        src_m = re.search(r'\b(?:src|data-src)=["\']([^"\']+)', cover_tag.group(0), re.I)
+        image = unescape(src_m.group(1)) if src_m else ""
+
+    # New stories should also work when their first image is in the standard
+    # article visual but the authoring template omitted the optional class.
+    if not image:
+        visual_m = re.search(
+            r'<figure\b[^>]*class=["\'][^"\']*\barticle-visual\b[^"\']*["\'][^>]*>([\s\S]*?)</figure>',
+            html,
+            re.I,
+        )
+        if visual_m:
+            img_tag = re.search(r'<img\b[^>]*>', visual_m.group(1), re.I)
+            if img_tag:
+                src_m = re.search(r'\b(?:src|data-src)=["\']([^"\']+)', img_tag.group(0), re.I)
+                image = unescape(src_m.group(1)) if src_m else ""
+
+    # Legacy pages without an article-text wrapper can still use their social
+    # preview or local WordPress cover as a fallback.
+    if not image and 'class="article-text"' not in html:
         img_m = re.search(r'property="og:image"\s+content="([^"]+)"', html, re.I)
-    if not img_m and 'class="article-text"' not in html:
+        if img_m:
+            candidate = unescape(img_m.group(1))
+            if not candidate.endswith("/brand-cover.png"):
+                image = candidate
+    if not image and 'class="article-text"' not in html:
         img_m = re.search(r'<img[^>]+src="(/wp-content/uploads/[^"]+)"', html, re.I)
-    image = img_m.group(1) if img_m else ""
+        image = unescape(img_m.group(1)) if img_m else ""
     if image.startswith("http"):
         image_host = re.match(r"^https?://([^/]+)", image, re.I)
         if image_host and image_host.group(1).lower() in {"acartechs.com", "www.acartechs.com"}:
