@@ -49,6 +49,7 @@ SKIP_DIRS = {
     "uygulamalar",
     "hakkimizda",
     "kunye",
+    "yazar",
     "yayin-ilkeleri",
     "iletisim",
     "gizlilik-politikasi",

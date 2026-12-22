@@ -25,7 +25,7 @@ for p in PUBLIC.rglob('index.html'):
  s=s.replace('</head>','<meta name="google-adsense-account" content="ca-pub-4367344438750629"></head>')
  tags=f'<meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Acartechs"><meta property="og:type" content="{"article" if article else "website"}"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{origin+route}"><meta property="og:image" content="{escape(image,quote=True)}"><meta name="twitter:card" content="summary_large_image">'
  if article:
-  schema={'@context':'https://schema.org','@type':'Article','headline':article['title'],'description':article['excerpt'],'mainEntityOfPage':origin+route,'image':image,'inLanguage':'tr-TR','author':{'@type':'Organization','name':'Acartechs Editör','url':origin+'/kunye/'},'publisher':{'@type':'Organization','name':'Acartechs','url':origin}}
+  schema={'@context':'https://schema.org','@type':'Article','headline':article['title'],'description':article['excerpt'],'mainEntityOfPage':origin+route,'image':image,'inLanguage':'tr-TR','author':{'@type':'Organization','name':'Acartechs Editör','url':origin+'/yazar/acartechs-editor/'},'publisher':{'@type':'Organization','name':'Acartechs','url':origin}}
   if not article['image']:schema.pop('image',None)
   if article['date']:schema['datePublished']=article['date']
   reviewed=re.search(r'data-reviewed="(\d{4}-\d{2}-\d{2})"',s)

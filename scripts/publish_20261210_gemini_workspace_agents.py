@@ -35,7 +35,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yapay-zeka/">Yapay Zekâ</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yapay-zeka/">Yapay Zekâ</a><time datetime="2026-12-10">10 Aralık 2026</time></div>
-<h1>{TITLE}</h1><p>{DESCRIPTION}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
+<h1>{TITLE}</h1><p>{DESCRIPTION}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" style="height:auto;max-height:none" src="{PHOTO}" width="2600" height="1462" fetchpriority="high" alt="Bir ofiste bir çalışma arkadaşının dizüstü bilgisayar başındaki iki kişiyle konuştuğu ekip toplantısı"><figcaption>Fotoğraf: <a href="{PHOTO_PAGE}" rel="noopener">Google Workspace</a></figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p>Google, Gemini iş ajanını Gmail, Chat, Docs, Sheets ve Slides gibi Workspace uygulamalarına taşıyor. Şirketin 10 Aralık tarihli Workspace duyurusuna göre kullanıcılar, e-posta yanıtı taslağı hazırlama veya farklı mesaj dizilerindeki bilgileri bir tabloya toplama gibi çok adımlı işleri ajana devredebilecek. Dağıtım bugün başlasa da herkese aynı anda açılmıyor; erişim kullanılan Workspace planına ve hesabın yeni ya da mevcut olmasına göre değişiyor.</p>

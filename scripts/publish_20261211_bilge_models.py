@@ -43,7 +43,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yapay-zeka/">Yapay Zekâ</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yapay-zeka/">Yapay Zekâ</a><time datetime="2026-12-11T22:33:00+03:00">11 Aralık 2026</time></div>
-<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>7 dk okuma</span><span>Haber</span></div></header>
+<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>7 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" src="{PHOTO}" style="height:auto;max-height:none" width="1200" height="630" fetchpriority="high" alt="TÜBİTAK’ın Bilge Türkçe büyük dil modeli ailesi için yayımladığı tanıtım görseli"></figure>
 <div class="article-layout"><div class="article-text">
 <p>TÜBİTAK BİLGEM’in Türkçe odaklı büyük dil modeli ailesi BİLGE 11 Aralık’ta erişime açıldı. Ancak bu, bilge.gov.tr üzerinden herkesin kullanabileceği bir sohbet robotu anlamına gelmiyor: kurum modelleri geliştiricilerin, şirketlerin ve araştırmacıların indirip kendi sistemlerinde çalıştıracağı altyapı olarak sunuyor. Üstelik model sayfasında beş farklı kart bulunmasına rağmen, bu kontrol sırasında yalnızca üçü için indirme düğmesi görünüyordu.</p>

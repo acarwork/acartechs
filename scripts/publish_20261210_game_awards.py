@@ -40,7 +40,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/oyun/">Oyun</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/oyun/">Oyun</a><time datetime="2026-12-10T23:05:26+03:00">10 Aralık 2026</time></div>
-<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>4 dk okuma</span><span>Haber</span></div></header>
+<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>4 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" src="{PHOTO}" style="height:auto;max-height:none" width="1920" height="787" fetchpriority="high" alt="The Game Awards’ın ülkeler ve şehirler için açıkladığı resmî yayın saatlerini gösteren dünya haritası"></figure>
 <div class="article-layout"><div class="article-text">
 <p>The Game Awards 2026, Los Angeles’taki Peacock Theater’dan 10 Aralık Perşembe akşamı canlı yayınlanacak. Türkiye’de saat farkı nedeniyle tören 11 Aralık Cuma günü 03.30’da başlayacak. Ödüllerin yanı sıra yeni oyun duyuruları ve fragmanların da beklendiği yayın için Yılın Oyunu kategorisinde altı yapım yarışıyor.</p>

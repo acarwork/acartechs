@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T17:48:14+03:00",
+  "updatedAt": "2026-12-22T19:26:11+03:00",
   "items": [
     {
       "id": "chrome-mart-2027-p256-ca-zincirlerini-reddetmeyi-planliyor",
@@ -11,6 +11,17 @@
       "iso": "2026-12-22T16:00:00+03:00",
       "excerpt": "Chrome’un 15 Mart 2027 planı, 90 günlük sertifikalar için 15 Aralık eşiği ve site sahiplerinin CA zincirinde kontrol etmesi gerekenler.",
       "image": "/assets/magazine/chrome-p256-ca-chain-2026.webp"
+    },
+    {
+      "id": "haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik",
+      "title": "Haber kapağı neden görünmez? Acartechs’te BİLGE görselini nasıl düzelttik",
+      "url": "/haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-22",
+      "iso": "2026-12-22T12:00:00+03:00",
+      "excerpt": "BİLGE modelleri haberinin kapağı boş görününce dış görsel adresini, yerel dosyayı ve ana sayfa bağlantılarını kontrol ettik. Sorunu nasıl ayırdığımızı anlatıyoruz.",
+      "image": "/assets/magazine/tubitak-bilge-2026.jpg"
     },
     {
       "id": "line-voom-sonrasi-alt-menu-ulkere-gore-degisiyor",

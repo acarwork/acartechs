@@ -29,7 +29,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yazilim/">Yazılım</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yazilim/">Yazılım</a><time datetime="2026-12-22T16:00:00+03:00">22 Aralık 2026</time></div>
-<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
+<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1200" height="750" fetchpriority="high" alt="Web sitesi sertifikasından ara sertifikaya ve kök sertifikaya uzanan TLS zincirinin özgün illüstrasyonu"/><figcaption>TLS zincirinde son kullanıcı sertifikası ile CA sertifikalarının farkını gösteren özgün illüstrasyon.</figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p><strong>Chrome, 15 Mart 2027 00.00 UTC’den (Türkiye saatiyle 03.00) itibaren zincirinde ECDSA P-256 anahtarlı bir CA bulunan genel web sertifikalarını reddetmeyi planlıyor. Takvim şimdiden önemli: Etkilenen bir CA’dan 15 Aralık 2026 veya sonrasında verilen 90 günlük sertifika, süresi dolmadan Chrome’da çalışmaz hâle gelebilir.</strong></p>
