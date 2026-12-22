@@ -18,6 +18,7 @@ def build_marketpos_page(public: Path) -> None:
   <section class="mp-hero">
     <div class="mp-wrap mp-hero-grid">
       <div class="mp-hero-copy">
+        <p class="mp-eyebrow mp-launch"><span></span> MARKETPOS PRO · ÇOK YAKINDA KULLANIMA AÇILIYOR</p>
         <p class="mp-eyebrow"><span></span> MARKETPOS PRO · MARKET KASASI</p>
         <h1>Kasada hız.<br><em>İşletmede kontrol.</em></h1>
         <p class="mp-lead">Barkod okutun, barkodsuz ürünü ekleyin, satışı tamamlayın. Ürün ve stok işlemleri aynı anlaşılır akışta.</p>
