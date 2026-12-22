@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape
 from html.parser import HTMLParser
 from urllib.parse import urlsplit
+from datetime import date
 import json, re, math, hashlib
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,7 +63,10 @@ for slug, row in reviews.items():
             toc += f'<a class="side-link" href="#{escape(anchor, quote=True)}">{re.sub("<[^>]*>", "", heading)}</a>'
     if row.get('sources'):
         body += '<div class="source-note"><b>Kaynaklar</b>' + ''.join(f'<a href="{escape(url, quote=True)}" target="_blank" rel="noopener">{escape(label)}</a>' for label, url in row['sources']) + '</div>'
-    body += f'<p class="article-note" data-reviewed="{row["reviewed"]}">İçerik 8 Aralık 2026’da gözden geçirildi.</p>'
+    reviewed_date = date.fromisoformat(row["reviewed"])
+    months = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+    visible_reviewed = f'{reviewed_date.day} {months[reviewed_date.month - 1]} {reviewed_date.year}'
+    body += f'<p class="article-note" data-reviewed="{row["reviewed"]}">İçerik {visible_reviewed}’da gözden geçirildi.</p>'
     text, count = re.subn(r'(<div class="article-text">).*?(</div><aside)', lambda m: m[1] + body + m[2], text, count=1, flags=re.S)
     assert count == 1, slug
     text = re.sub(r'<section class="side-panel"><h2>Bu yazıda</h2>.*?</section>', lambda m: '<section class="side-panel"><h2>Bu yazıda</h2>' + toc + '</section>', text, count=1, flags=re.S)

@@ -161,6 +161,12 @@ def parse_article(path: Path) -> dict | None:
     except OSError:
         return None
 
+    # Pages explicitly held for editorial rewrite must not re-enter public
+    # listings, search, or the sitemap until their bodies are ready.
+    robots = re.search(r'<meta\s+name="robots"\s+content="([^"]+)"', html, re.I)
+    if robots and re.search(r"\bnoindex\b", robots.group(1), re.I):
+        return None
+
     # Real single-article pages use this meta block (category pages don't).
     is_single = "acartechs-single-meta" in html or "acartechs-single" in html or 'class="article-text"' in html
     if not is_single:

@@ -2312,5 +2312,20 @@
         "https://code.visualstudio.com/updates/v1_148"
       ]
     ]
+  },
+  "openai-chatgpt-agent-ile-gorevleri-tek-akista-topluyor": {
+    "html": "<p><strong>OpenAI, ChatGPT agent’i 17 Temmuz 2025’te çok adımlı araştırma ve web görevleri için duyurdu. Şirketin ilk tanıtımı artık “güncel değil” uyarısı taşıdığı için o dönemin özelliklerini bugünkü ChatGPT planlarının açıklaması gibi okumamak gerekiyor.</strong></p>\n<p>İlk sürüm, sohbetin yanında web’i grafik arayüzle kullanabilen bir tarayıcı, metin tabanlı arama, terminal ve dış hizmet bağlantıları sunuyordu. Ajan, isteği alt görevlere ayırıp bu araçlardan yararlanabiliyor; kullanıcı da önemli adımları izleyip durdurabiliyordu.</p>\n<h2 id=\"bolum-1\">İlk sürümde görev akışı nasıldı?</h2>\n<p>Kullanıcı önce hedefi ve beklediği çıktıyı tarif ediyordu. Ajan, araştırma ve işlem adımlarını planlıyor; bilgi toplamak için web araçlarını, dosya analizi veya hesaplama için terminali kullanabiliyordu. Sonra kaynaklardan bir çıktı hazırlayıp kullanıcıya gösteriyordu. Bu akış, her istekte aynı araçların kullanılacağı ya da sonucun hatasız olacağı anlamına gelmiyor.</p>\n<p>Hesap girişi, kişisel veri paylaşımı, satın alma veya başka bir sitede işlem gibi sonuç doğuran adımlarda kontrol kullanıcıda kalmalı. Gelen bağlantıları, dosyaları ve işlem özetini doğrulamadan ajan çıktısını yayımlamak veya başka sisteme aktarmak doğru değil. İş hedefi net yazılmalı; istenmeyen bir işlem görülürse görev durdurulmalı.</p>\n<h2 id=\"bolum-2\">Duyuru tarihi ve bugünkü okuma</h2>\n<p>OpenAI ilk erişimi 17 Temmuz 2025’te Pro, Plus ve Team planları için duyurdu; 8 Ağustos 2025’te Enterprise ve Edu erişimini de açıkladı. Bu tarihler ilk yayılımı anlatır. Planlar, adlandırmalar ve kullanılabilirlik zamanla değişebileceği için bugünkü hesabınızdaki özellikleri uygulama içinden ve güncel destek sayfalarından kontrol edin.</p>\n<p>OpenAI’nin ilk tanıtım sayfası şimdi eski olarak işaretlenip daha yeni çalışma biçimlerine yönlendiriliyor. Bu nedenle yazı, 2025’te tanıtılan sürümün nasıl çalıştığını açıklıyor; güncel ChatGPT ajan özelliklerinin eksiksiz listesi değildir.</p>",
+    "sources": [
+      [
+        "OpenAI · ChatGPT agent duyurusu (17 Temmuz 2025)",
+        "https://openai.com/index/introducing-chatgpt-agent/"
+      ],
+      [
+        "OpenAI · ChatGPT agent sürüm notları",
+        "https://help.openai.com/en/articles/11794368-chatgpt-agent-release-notes"
+      ]
+    ],
+    "reviewed": "2026-12-13",
+    "kind": "Rehber"
   }
 }

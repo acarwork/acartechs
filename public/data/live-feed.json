@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T23:26:09+03:00",
+  "updatedAt": "2026-12-22T15:42:11+03:00",
   "items": [
     {
       "id": "line-voom-sonrasi-alt-menu-ulkere-gore-degisiyor",
@@ -201,13 +201,13 @@
     },
     {
       "id": "openai-chatgpt-agent-ile-gorevleri-tek-akista-topluyor",
-      "title": "ChatGPT agent ile çok adımlı görevler nasıl yürütülür?",
+      "title": "ChatGPT agent: 2025’te duyurulan görev akışı nasıl çalışıyordu?",
       "url": "/openai-chatgpt-agent-ile-gorevleri-tek-akista-topluyor/",
       "category": "yapay-zeka",
       "categoryLabel": "Yapay Zeka",
       "date": "2026-07-21",
       "iso": "2026-07-21T12:00:00+03:00",
-      "excerpt": "ChatGPT agent, web araştırması ve çok adımlı işleri aynı akışta yürütebiliyor. Hesap erişimi, veri paylaşımı ve dış sistemlerdeki işlemlerde kullanıcı kontrolü öne çıkıyor.",
+      "excerpt": "OpenAI, ChatGPT agent’i Temmuz 2025’te web araştırması ve çok adımlı görevler için duyurdu. İlk sürümün araçları, kullanıcı denetimi ve bugünkü ürün bilgilerini okurken dikkat edilmesi gereken tarih ayrımı.",
       "image": "/wp-content/uploads/2026/06/chatgpt-openai-yapay-zeka-asistani.png"
     },
     {

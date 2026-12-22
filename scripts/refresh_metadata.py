@@ -8,6 +8,7 @@ PUBLIC=Path(__file__).resolve().parents[1]/'public';origin='https://acartechs.co
 for p in PUBLIC.rglob('index.html'):
  s=p.read_text('utf-8')
  if '/assets/magazine/site.css' not in s:continue
+ if re.search(r'<meta\s+name="robots"\s+content="[^"]*\bnoindex\b',s,re.I):continue
  route='/'+p.parent.relative_to(PUBLIC).as_posix().strip('.')+'/' if p.parent!=PUBLIC else '/';route=route.replace('//','/')
  if route in REDIRECT_PATHS:
   continue

@@ -20,8 +20,9 @@ for p in PUBLIC.rglob('index.html'):
  s=p.read_text('utf-8')
  if '/assets/magazine/site.css' not in s:continue
  if '/'+p.parent.name+'/' in REDIRECT_PATHS:continue
+ noindex=bool(re.search(r'<meta\s+name="robots"\s+content="[^"]*\bnoindex\b',s,re.I))
+ if noindex:continue
  count+=1;x=Page(s);assert x.h1==1,(p,'h1',x.h1);assert len(x.canonical)==1,(p,'canonical');assert len(x.ids)==len(set(x.ids)),(p,'duplicate ids');assert '\ufffd' not in s,p
- assert not re.search(r'<meta name="robots" content="[^"]*noindex',s),p
  assert 'Tasarım önizlemesi' not in s,p
  assert not re.search(r'<img[^>]+src=""',s),(p,'empty image source')
  assert not re.search(r'<img[^>]+src="/assets/magazine/(?:teknoloji|bilgisayar|yazilim|yapay-zeka|mobil|oyun|sinema-dizi|uygulamalar)\.svg"',s),(p,'generic category image')
