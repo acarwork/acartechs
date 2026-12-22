@@ -23,26 +23,20 @@ document.querySelectorAll('[data-filter]').forEach(button=>{const slug=button.da
  if(!carousel)return;
  const viewport=carousel.querySelector('[data-carousel-viewport]'),track=carousel.querySelector('[data-carousel-track]');
  const slides=[...carousel.querySelectorAll('[data-carousel-slide]')],controls=carousel.querySelector('[data-carousel-controls]');
- const toggle=carousel.querySelector('[data-carousel-toggle]'),status=carousel.querySelector('[data-carousel-status]'),dots=[...carousel.querySelectorAll('[data-carousel-to]')];
- if(!viewport||!track||!controls||!toggle||!status||slides.length<2)return;
- const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let index=0,paused=reduced.matches,hover=false,focus=false,touchX=null,suppressClick=false;
+ const status=carousel.querySelector('[data-carousel-status]'),dots=[...carousel.querySelectorAll('[data-carousel-to]')];
+ if(!viewport||!track||!controls||!status||slides.length<2)return;
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let index=0,touchX=null,suppressClick=false;
  function update(){
   track.style.transform=`translateX(-${index*viewport.clientWidth}px)`;
   slides.forEach((slide,i)=>{const active=i===index;slide.inert=!active;slide.setAttribute('aria-hidden',String(!active));slide.setAttribute('aria-label',`${i+1} / ${slides.length}`);});
   dots.forEach((dot,i)=>{if(i===index)dot.setAttribute('aria-current','true');else dot.removeAttribute('aria-current');});
   status.textContent=`${index+1} / ${slides.length}`;
-  toggle.textContent=paused?'Sürdür':'Duraklat';toggle.setAttribute('aria-label',paused?'Slayt geçişini sürdür':'Slaytı duraklat');toggle.setAttribute('aria-pressed',String(paused));
  }
  const advance=()=>{index=(index+1)%slides.length;update();};
- toggle.addEventListener('click',()=>{paused=!paused;update();});
  dots.forEach((dot,i)=>dot.addEventListener('click',()=>{index=i;update();}));
- carousel.addEventListener('mouseenter',()=>{hover=true;});carousel.addEventListener('mouseleave',()=>{hover=false;});
- carousel.addEventListener('focusin',()=>{focus=true;});carousel.addEventListener('focusout',e=>{if(!carousel.contains(e.relatedTarget))focus=false;});
- document.addEventListener('visibilitychange',()=>{if(!document.hidden)update();});
- reduced.addEventListener?.('change',e=>{if(e.matches)paused=true;update();});
  carousel.classList.add('is-ready');controls.hidden=false;update();
  window.addEventListener('resize',update,{passive:true});
- window.setInterval(()=>{if(!paused&&!hover&&!focus&&!document.hidden)advance();},6500);
+ window.setInterval(()=>{if(!reduced.matches&&!document.hidden)advance();},6500);
  viewport.addEventListener('touchstart',e=>{touchX=e.changedTouches[0]?.clientX??null;},{passive:true});
  viewport.addEventListener('touchend',e=>{if(touchX===null)return;const dx=(e.changedTouches[0]?.clientX??touchX)-touchX;touchX=null;if(Math.abs(dx)>48){index=(index+(dx<0?1:slides.length-1))%slides.length;update();suppressClick=true;window.setTimeout(()=>{suppressClick=false;},500);}},{passive:true});
  viewport.addEventListener('click',e=>{if(suppressClick){e.preventDefault();e.stopImmediatePropagation();suppressClick=false;}},true);

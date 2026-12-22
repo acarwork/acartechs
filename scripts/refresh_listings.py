@@ -21,9 +21,11 @@ slide_items=[featured[0],*featured[3:8]]
 front_cards=''.join(card(x,'front-slide front-slide-lead' if i==0 else 'front-slide','h2') for i,x in enumerate(slide_items))
 front_side=''.join(card(x,'front-side-card','h2') for x in side_items)
 dots=''.join(f'<button type="button" data-carousel-to="{i}" aria-label="{i+1}. haberi göster"'+(' aria-current="true"' if i==0 else '')+'></button>' for i in range(len(slide_items)))
-front='<div class="front-feature-layout"><div class="front-carousel" data-front-carousel><div class="front-carousel-viewport" data-carousel-viewport role="region" aria-roledescription="carousel" aria-label="Son haberler"><div class="front-carousel-track" id="latest-news-track" data-carousel-track>'+front_cards+'</div></div><div class="front-carousel-controls" data-carousel-controls hidden><div class="front-carousel-dots" aria-label="Haber slaytları">'+dots+'</div><span data-carousel-status aria-live="off">1 / '+str(len(slide_items))+'</span><button type="button" data-carousel-toggle aria-pressed="false" aria-label="Slaytı duraklat">Duraklat</button></div></div><aside class="front-side" aria-label="Son haberler">'+front_side+'</aside></div>'
+front='<div class="front-feature-layout"><div class="front-carousel" data-front-carousel><div class="front-carousel-viewport" data-carousel-viewport role="region" aria-roledescription="carousel" aria-label="Öne çıkan haberler"><div class="front-carousel-track" id="latest-news-track" data-carousel-track>'+front_cards+'</div></div><div class="front-carousel-controls" data-carousel-controls hidden><div class="front-carousel-dots" aria-label="Haber slaytları">'+dots+'</div><span data-carousel-status aria-live="off">1 / '+str(len(slide_items))+'</span></div></div><aside class="front-side" aria-label="Son haberler">'+front_side+'</aside></div>'
 s=re.sub(r'<div class="(?:front-grid|front-carousel)"[^>]*>.*?</div></section>',lambda m:front+'</section>',s,count=1,flags=re.S)
-s=s.replace('Siteden seçtiklerimiz','Gündem')
+s=s.replace('<h2>Gündem</h2><a href="/haberler/">Tüm içerikler</a>','<h2>Öne çıkanlar</h2>')
+# Keep the news cards in a familiar homepage list without the custom feed/filter/archive panel.
+s=re.sub(r'<div class="section-label"><h2>Yayın akışı</h2><a href="/haberler/">Arşivi keşfet</a></div><div class="filters".*?</div><p class="search-info"[^>]*></p>', '<div class="section-label"><h2>Son haberler</h2></div>', s, count=1, flags=re.S)
 lead_ids={x['id'] for x in featured}|guide_ids
 feed_items=[x for x in items if x['id'] not in lead_ids][:10]
 s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in feed_items)+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
