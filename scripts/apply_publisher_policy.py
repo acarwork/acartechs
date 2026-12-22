@@ -8,19 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1] / "public"
 
-ARTICLE_AD = """
-<aside class="acartechs-adsense-shell is-horizontal placement-article" aria-label="Reklam">
-			<span class="acartechs-ad-disclosure">Reklam</span>
-			<div class="acartechs-adsense-unit is-horizontal">
-				<ins class="adsbygoogle"
-					style="display:block"
-					data-ad-client="ca-pub-4367344438750629"
-					data-ad-slot="5763121236"
-					data-ad-format="auto"
-					data-full-width-responsive="true"></ins>
-			</div>
-		</aside>
-"""
+ARTICLE_AD = ""
 
 ARTICLES = {
     "xbox-wire-temmuz-ayi-indie-selects-listesini-yayimladi": {
@@ -350,7 +338,6 @@ ARTICLES = {
 }
 
 KUNYE_HTML = """
-<p class="article-note">Son güncelleme: <time datetime="2026-12-08">8 Aralık 2026</time></p>
 <p>Acartechs’in yayın ve iletişim bilgileri.</p>
 <table><tbody>
 <tr><td><strong>Yayın adı</strong></td><td>Acartechs</td></tr>
@@ -366,7 +353,6 @@ KUNYE_HTML = """
 """
 
 YAYIN_HTML = """
-<p class="article-note">Son güncelleme: <time datetime="2026-12-08">8 Aralık 2026</time></p>
 <p>Acartechs, teknoloji gelişmelerini Türkçe ve anlaşılır bir dille aktarır. Haber, kullanım rehberi ve yorumun amacı metinde açıkça belirtilir.</p>
 <h2>İçerik ve kaynaklar</h2>
 <ul><li>Haberlerde mümkün olduğunda resmî duyuru, ürün belgesi veya araştırmanın aslına bağlantı verilir.</li><li>Duyurulan bilgi, beklenti ve yorum birbirinden ayrılır. Kaynağın açıklamadığı özellikler kesin bilgi olarak sunulmaz.</li><li>İçeriğin uzunluğu konuya göre belirlenir. Aynı bilgiyi tekrarlayan paragraflar yerine konuya ilişkin somut ayrıntılara yer verilir.</li><li>Rehberlerde kullanılan cihaz, sürüm veya hizmete göre değişebilecek adımlar ve sınırlar belirtilir.</li></ul>
@@ -408,7 +394,7 @@ ILETISIM_HTML = """
 <h2>Düzeltme talepleri</h2>
 <p>Hatalı veya eksik bir yazı görürseniz bağlantıyı mailinize ekleyin. Uygun görülen düzeltmeler ilgili sayfada güncellenir.</p>
 <h2>Reklam</h2>
-<p>Sitede Google AdSense kullanılır. Yayıncı kimliği ads.txt kaydıyla yetkilendirilir. Reklamların menü, üyelik penceresi veya mini oyun düğmelerinin üzerine binmemesi yayın ilkesidir.</p>
+<p>Google AdSense yayıncı doğrulaması ve ads.txt kaydı yapılandırılmıştır; reklam gösterimi şu anda etkin değildir. Reklamlar etkinleştirilirse menü ve içerik kontrollerini kapatmaması yayın ilkesidir.</p>
 """
 
 OYUN_MAIN = r'''			<section class="acartechs-hot-tags" aria-label="Populer icerikler">
@@ -536,18 +522,6 @@ OYUN_MAIN = r'''			<section class="acartechs-hot-tags" aria-label="Populer iceri
 	</a>
 </article>
 			</section>
-
-			<aside class="acartechs-adsense-shell is-horizontal placement-article" aria-label="Reklam">
-			<span class="acartechs-ad-disclosure">Reklam</span>
-			<div class="acartechs-adsense-unit is-horizontal">
-				<ins class="adsbygoogle"
-					style="display:block"
-					data-ad-client="ca-pub-4367344438750629"
-					data-ad-slot="6468864091"
-					data-ad-format="auto"
-					data-full-width-responsive="true"></ins>
-			</div>
-		</aside>
 
 												<div class="acartechs-arcade-banner">
 				<div class="acartechs-arcade-banner-copy">

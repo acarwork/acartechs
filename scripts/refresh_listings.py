@@ -43,7 +43,9 @@ for cat,label in labels.items():
   thumb=f'<a href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(x["image"],quote=True)}" alt="" width="90" height="67" loading="lazy"></a>' if x['image'] else ''
   minis+=f'<article class="mini-story">{thumb}<div><h3><a href="{x["url"]}">{escape(x["title"])}</a></h3><time datetime="{x["date"]}">{x["date"]}</time></div></article>'
  sections.append(f'<section class="category-section"><h2><a href="/{cat}/">{label}<span>Tümünü gör</span></a></h2>{minis}</section>')
-s=re.sub(r'<div class="category-grid wrap".*?</main>',lambda m:'<div class="category-grid wrap">'+''.join(sections)+'</div></main>',s,flags=re.S)
+# Keep categories in navigation and their own landing pages. The homepage
+# category blocks duplicated older stories below the latest-news feed.
+s=re.sub(r'<div class="category-grid wrap">[\s\S]*?</main>', '</main>', s, count=1, flags=re.S)
 guides=[by_id[x] for x in ['windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi']]
 guide_cards=''.join(card(x,'guide-card','h3') for x in guides)
 s=re.sub(r'<section class="guide-band".*?</section>',lambda m:'<section class="guide-band"><div class="wrap"><div class="section-label"><h2>Rehberler</h2><a href="/rehberler/">Tüm rehberler →</a></div><div class="guide-grid">'+guide_cards+'</div></div></section>',s,flags=re.S)

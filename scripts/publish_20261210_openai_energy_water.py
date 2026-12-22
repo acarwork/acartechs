@@ -36,7 +36,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yapay-zeka/">Yapay Zekâ</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yapay-zeka/">Yapay Zekâ</a><time datetime="2026-12-10">10 Aralık 2026</time></div>
-<h1>{TITLE}</h1><p>{DESCRIPTION}</p><div class="meta"><span>Acartechs Editör</span><span>6 dk okuma</span><span>Haber</span></div></header>
+<h1>{TITLE}</h1><p>{DESCRIPTION}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>6 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" src="{PHOTO}" style="height:auto;max-height:none" width="3840" height="2160" fetchpriority="high" alt="OpenAI’nin paylaştığı veri merkezi sunucu rafları"><figcaption>Görsel: <a href="{PHOTO_PAGE}" rel="noopener">OpenAI</a></figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p>OpenAI, ChatGPT ve Codex’te bir isteği yanıtlarken kullanılan elektrik, su ve oluşan emisyonlar için yeni tahminlerini yayımladı. Şirketin 9 Aralık tarihli teknik raporu, Temmuz 2026’daki kullanıcı sorgularının örneklemini ve bu sorguların işlendiği veri merkezlerinden alınan kayıtları inceliyor. Raporun öne çıkan sonucu tek bir “sorgu başı” rakam değil: tipik bir istekle uzun ve yoğun işler arasında belirgin fark bulunuyor.</p>

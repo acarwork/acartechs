@@ -29,7 +29,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yazilim/">Yazılım</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yazilim/">Yazılım</a><time datetime="2026-12-22T16:00:00+03:00">22 Aralık 2026</time></div>
-<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><span>Acartechs Editör</span><span>5 dk okuma</span><span>Haber</span></div></header>
+<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1200" height="750" fetchpriority="high" alt="Web sitesi sertifikasından ara sertifikaya ve kök sertifikaya uzanan TLS zincirinin özgün illüstrasyonu"/><figcaption>TLS zincirinde son kullanıcı sertifikası ile CA sertifikalarının farkını gösteren özgün illüstrasyon.</figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p><strong>Chrome, 15 Mart 2027 00.00 UTC’den (Türkiye saatiyle 03.00) itibaren zincirinde ECDSA P-256 anahtarlı bir CA bulunan genel web sertifikalarını reddetmeyi planlıyor. Takvim şimdiden önemli: Etkilenen bir CA’dan 15 Aralık 2026 veya sonrasında verilen 90 günlük sertifika, süresi dolmadan Chrome’da çalışmaz hâle gelebilir.</strong></p>
@@ -61,7 +61,6 @@ body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <li><a href="{CHROME_NOTICE}" target="_blank" rel="noopener">Chrome Root Program — P-256 CA anahtarları içeren zincirlerin planlanan reddi (4 Aralık 2026)</a></li>
 <li><a href="{GOOGLE_BLOG}" target="_blank" rel="noopener">Google Security Blog — Chrome’da HTTPS bağlantılarını koruma (3 Aralık; 11 Aralık güncellemesi)</a></li>
 </ul></section>
-<p class="article-note" data-reviewed="2026-12-22">İçerik 22 Aralık 2026’da gözden geçirildi.</p>
 </div><aside><section class="side-panel"><h2>Bu yazıda</h2><a class="side-link" href="#what-changes">CA anahtarı ve sertifika farkı</a><a class="side-link" href="#timeline-data">Sertifika sayıları ve tarih</a><a class="side-link" href="#site-owner-checklist">Site sahibi kontrol listesi</a><a class="side-link" href="#why-now">Değişikliğin amacı</a></section><section class="side-panel"><h2>Keşfet</h2><a class="side-link" href="/yazilim/">Yazılım haberleri →</a><a class="side-link" href="/haberler/">Haber arşivi →</a></section></aside></div></article></div></main>'''
 
 target = PUBLIC / SLUG

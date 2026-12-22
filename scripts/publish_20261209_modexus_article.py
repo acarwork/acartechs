@@ -37,7 +37,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/teknoloji/">Teknoloji</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/teknoloji/">Teknoloji</a><time datetime="2026-12-09">9 Aralık 2026</time></div>
-<h1>{TITLE}</h1><p>{DESCRIPTION}</p><div class="meta"><span>Acartechs Editör</span><span>5 dk okuma</span><span>Haber</span></div></header>
+<h1>{TITLE}</h1><p>{DESCRIPTION}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" style="height:auto;max-height:none" src="{PHOTO}" width="1600" height="864" fetchpriority="high" alt="Mavi ışıklı donanım kabinleriyle uzanan veri merkezi koridoru"><figcaption>Görsel: <a href="{PHOTO_PAGE}" rel="noopener">Modexus Solutions</a></figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p>Samsung Electronics, ABD merkezli Modexus Solutions’ın tamamını yaklaşık 14,5 milyar dolara satın almak üzere kesin anlaşma imzaladı. Şirketin açıklamasına göre hisse değerine dayalı bu tutar, Samsung’un veri merkezi soğutma ve ticari iklimlendirme alanındaki varlığını büyütme planının parçası. Satın alma henüz tamamlanmadı; taraflar işlemin gerekli onayların ardından 2027 ortasında kapanmasını bekliyor.</p>

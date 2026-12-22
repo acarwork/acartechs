@@ -31,7 +31,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/mobil/">Mobil</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/mobil/">Mobil</a><time datetime="2026-12-13T23:10:00+03:00">13 Aralık 2026</time></div>
-<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><span>Acartechs Editör</span><span>5 dk okuma</span><span>Haber</span></div></header>
+<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1200" height="630" fetchpriority="high" alt="LINE uygulamasının Shopping sekmesi ve ürün kategorilerini gösteren LINE Yahoo basın görseli"/><figcaption>LINE Yahoo’nun Shopping sekmesini tanıttığı resmî duyurudan. Görsel Japonya’daki Shopping görünümünü gösteriyor.</figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p>LINE’ın alt gezinme menüsü tek bir küresel şablonla yenilenmiyor. Şirketin 14 Ekim’de güncellediği yardım sayfası, VOOM hizmetinin kapanmasının ardından Japonya, Tayvan ve Tayland’da farklı sekmelerin devreye girdiğini gösteriyor: Japonya’da Shopping, Tayvan’da Discover, Tayland’da OpenChat. Değişiklikler hesaplara kademeli dağıtılıyor; aynı ülkedeki kullanıcılar bile yeni arayüzü farklı zamanlarda görebiliyor.</p>

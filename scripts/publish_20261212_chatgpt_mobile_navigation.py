@@ -33,7 +33,7 @@ head = head.replace(' class="active"', "")
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yapay-zeka/">Yapay Zekâ</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yapay-zeka/">Yapay Zekâ</a><time datetime="2026-12-12T23:45:00+03:00">12 Aralık 2026</time></div>
-<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><span>Acartechs Editör</span><span>5 dk okuma</span><span>Haber</span></div></header>
+<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/kunye/">Acartechs Editör</a><span>5 dk okuma</span><span>Haber</span></div></header>
 <figure class="article-visual" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start">
 <img class="article-cover" src="{MORE_IMAGE}" style="display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:12px;background:#f1f4f8" fetchpriority="high" alt="OpenAI Help Center’da More sekmesindeki araç ve Projects kısayollarını gösteren güncel mobil uygulama ekranı">
 <img src="{HOME_IMAGE}" style="display:block;width:100%;height:auto;max-height:none;object-fit:contain;border-radius:12px;background:#f1f4f8" loading="lazy" alt="OpenAI Help Center’da yeni ChatGPT deneyiminin Home sekmesini gösteren güncel mobil uygulama ekranı"></figure>

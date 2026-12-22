@@ -905,18 +905,7 @@ CAT_META = {
     },
 }
 
-AD_BLOCK = """			<aside class="acartechs-adsense-shell is-horizontal placement-article" aria-label="Reklam">
-			<span class="acartechs-ad-disclosure">Reklam</span>
-			<div class="acartechs-adsense-unit is-horizontal">
-				<ins class="adsbygoogle"
-					style="display:block"
-					data-ad-client="ca-pub-4367344438750629"
-					data-ad-slot="6468864091"
-					data-ad-format="auto"
-					data-full-width-responsive="true"></ins>
-			</div>
-		</aside>
-"""
+AD_BLOCK = ""
 
 
 def guide_cards(guides):
@@ -1006,7 +995,7 @@ def move_home_ad() -> None:
         flags=re.S,
     )
     marker = '<section class="acartechs-news-layout"'
-    if marker in html2 and "placement-article" not in html2.split(marker)[0][-200:]:
+    if AD_BLOCK and marker in html2 and "placement-article" not in html2.split(marker)[0][-200:]:
         html2 = html2.replace(marker, AD_BLOCK + "\n\t" + marker, 1)
     path.write_text(html2, encoding="utf-8")
     print("homepage ad moved")
