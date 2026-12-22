@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:26:11+03:00",
+  "updatedAt": "2026-12-22T19:46:31+03:00",
   "items": [
     {
       "id": "chrome-mart-2027-p256-ca-zincirlerini-reddetmeyi-planliyor",
@@ -14,14 +14,14 @@
     },
     {
       "id": "haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik",
-      "title": "Haber kapağı neden görünmez? Acartechs’te BİLGE görselini nasıl düzelttik",
+      "title": "Web sayfasındaki görsel neden yüklenmiyor? Adres, yanıt ve önbellek kontrolü",
       "url": "/haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik/",
       "category": "yazilim",
       "categoryLabel": "Yazılım",
       "date": "2026-12-22",
       "iso": "2026-12-22T12:00:00+03:00",
-      "excerpt": "BİLGE modelleri haberinin kapağı boş görününce dış görsel adresini, yerel dosyayı ve ana sayfa bağlantılarını kontrol ettik. Sorunu nasıl ayırdığımızı anlatıyoruz.",
-      "image": "/assets/magazine/tubitak-bilge-2026.jpg"
+      "excerpt": "Boş veya kırık görsel alanında Chrome DevTools ile dosya URL’sini, HTTP yanıtını, içerik türünü, responsive kaynakları ve CSS kırpmasını adım adım inceleyin.",
+      "image": "/assets/magazine/image-debug-flow.svg"
     },
     {
       "id": "line-voom-sonrasi-alt-menu-ulkere-gore-degisiyor",

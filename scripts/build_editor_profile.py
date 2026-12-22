@@ -29,7 +29,7 @@ body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <p>Haberlerde mümkün olduğunda duyurunun, ürün belgesinin veya araştırmanın aslına bağlantı verilir. Resmî açıklama, yayıncının yorumu ve henüz doğrulanmamış beklenti birbirinden ayrılır. Bir başlığın iddiası kaynak metinde yoksa kesin bilgi gibi aktarılmaz.</p>
 <h2>Uygulamalı rehberler</h2>
 <p>Bir rehberde işlem adımları veya canlı bir site kontrolü yapıldıysa yazı, kapsamı ve doğrulanabilen sonucu açıklar. Cihaz, uygulama sürümü ya da test koşulu sonucu etkiliyorsa bunlar metinde belirtilir. Gerçek kullanım yapılmayan bir konuda kişisel deneyim iddiası kullanılmaz.</p>
-<p><a href="/haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik/">Acartechs’te BİLGE haber görselinin kaybolması üzerine yaptığımız uygulama notunu okuyun →</a></p>
+<p><a href="/haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik/">Görsel yüklenmediğinde izlenecek teknik kontrol adımlarını okuyun →</a></p>
 <h2>Hata bildirimi ve düzeltmeler</h2>
 <p>Bir yanlışlık gördüyseniz yazının adresini, ilgili cümleyi ve varsa destekleyici kaynağı <a href="mailto:acarr.ffatih@gmail.com">acarr.ffatih@gmail.com</a> adresine iletebilirsiniz. Doğrulanan düzeltmeler yayın ilkelerine göre yapılır; ilk yayın tarihi korunur.</p>
 <p><a href="/yayin-ilkeleri/">Yayın ilkeleri</a> · <a href="/kunye/">Künye ve iletişim bilgileri</a></p>

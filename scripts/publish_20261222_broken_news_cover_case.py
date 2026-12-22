@@ -6,13 +6,12 @@ import re
 
 PUBLIC = Path(__file__).resolve().parents[1] / "public"
 SLUG = "haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik"
-TITLE = "Haber kapağı neden görünmez? Acartechs’te BİLGE görselini nasıl düzelttik"
+TITLE = "Web sayfasındaki görsel neden yüklenmiyor? Adres, yanıt ve önbellek kontrolü"
 DESCRIPTION = (
-    "BİLGE modelleri haberinin kapağı boş görününce dış görsel adresini, yerel dosyayı "
-    "ve ana sayfa bağlantılarını kontrol ettik. Sorunu nasıl ayırdığımızı anlatıyoruz."
+    "Boş veya kırık görsel alanında Chrome DevTools ile dosya URL’sini, HTTP yanıtını, "
+    "içerik türünü, responsive kaynakları ve CSS kırpmasını adım adım inceleyin."
 )
-IMAGE = "/assets/magazine/tubitak-bilge-2026.jpg"
-AUTHOR_URL = "https://acartechs.com/yazar/acartechs-editor/"
+IMAGE = "/assets/magazine/image-debug-flow.svg"
 
 home = (PUBLIC / "index.html").read_text("utf-8")
 head = home[:home.index("<main")]
@@ -29,34 +28,41 @@ head = re.sub(r'<meta property="og:image" content="[^"]*">', f'<meta property="o
 body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yazilim/">Yazılım</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yazilim/">Yazılım</a><time datetime="2026-12-22">22 Aralık 2026</time></div>
-<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>5 dk okuma</span><span>Uygulama notu</span></div></header>
-<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1200" height="630" fetchpriority="high" alt="TÜBİTAK BİLGEM’in BİLGE Türkçe yapay zekâ modelleri için yayımladığı tanıtım görseli"><figcaption>BİLGE modelleri haberinde kullanılan TÜBİTAK tanıtım görseli. Kaynak bağlantısı haberde yer alıyor.</figcaption></figure>
+<h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>6 dk okuma</span><span>Rehber</span></div></header>
+<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1200" height="630" fetchpriority="high" alt="Görsel yüklenmeme sorununda adres, HTTP yanıtı ve sayfadaki görünümü kontrol etme adımları"></figure>
 <div class="article-layout"><div class="article-text">
-<p><strong>Bir Acartechs haberinde başlık ve metin açılıyordu, ancak kapak alanı boş kalıyordu. Kaynaktaki görseli sayfada tekrar tekrar yerleştirmek yerine, önce arızanın nerede olduğunu ayırdık; ardından görselin doğrulanmış kopyasını sitede barındırıp haber ve liste kartlarını aynı dosyaya bağladık.</strong></p>
-<p>Bu vaka TÜBİTAK BİLGEM’in BİLGE modelleriyle ilgili haberdi. Sorun, yazının içeriğinin yüklenmemesi değildi: başlık, tarih ve metin görünürken resim alanında tarayıcının kırık görsel simgesi çıkıyordu. Böyle bir durumda “sayfanın resmi bozuk” demek, kaynağı bulmaya yetmez. HTML sayfası, görsel URL’si ve görseli kullanan kartlar ayrı ayrı kontrol edilmelidir.</p>
-<h2 id="separate-the-request">Önce HTML ile görsel isteğini ayırdık</h2>
-<p>Haber sayfasını açıp görselin doğrudan adresini ayrı sekmede kontrol ettik. Bu iki kontrol farklı sorulara cevap veriyor: sayfa isteği makalenin kendisini; görsel isteği ise resim dosyasını getiriyor. Sayfa açılıyor ama resim isteği başarısız oluyorsa, sorunu başlık veya makale metninde aramak doğru başlangıç değil.</p>
-<p>Geliştirici araçlarının Network bölümünde görsel isteğinin adresi, HTTP yanıtı ve dönen dosya türü incelenebilir. Adresin eski bir dosyaya, taşınmış bir yola veya yönlendirme zincirine gidip gitmediğini de kontrol etmek gerekir. Bu vakada ilk tarayıcı görünümünde görsel alanı boştu; tek başına bu görüntü, dış kaynağın neden başarısız olduğunu kanıtlamıyordu. Bu nedenle kaynağı suçlamak yerine dosyayı ve sayfada kullanılan yolu ayrı doğruladık.</p>
-<h2 id="same-origin-copy">Doğru görseli yerel bir dosyaya aldık</h2>
-<p>Haberde kullanılacak görsel TÜBİTAK’ın BİLGE modelleri duyurusundaki tanıtım görseliydi. Kaynak sayfayı ve haberin konu eşleşmesini koruduk. Görselin sitede gösterilecek kopyasını <code>/assets/magazine/tubitak-bilge-2026.jpg</code> altında barındırdık ve yayın dosyasındaki görsel yolunu bu adrese çevirdik.</p>
-<p>Yerel dosyaya geçmek her bozuk resmin otomatik çözümü değildir; kullanım hakkı ve kaynak önce kontrol edilmelidir. Ancak yayıncının kullanmaya yetkili olduğu, içerikle doğrudan ilgili ve sabit dosya olarak saklanabilecek bir görsel varsa, kendi alan adından sunmak dış sunucuya bağımlılığı azaltır. Dosya adresi her yerde aynı olursa kart ve makale farklı sürümlere ayrılmaz.</p>
-<h2 id="check-all-placements">Sadece makaleyi değil, kartları da kontrol ettik</h2>
-<p>Bir haber kapağı ana sayfa manşetinde, kategori listesinde ve haber arşivinde tekrar kullanılır. Bu alanlardan biri eski dış bağlantıyı tutarsa, makale düzelmiş görünürken ana sayfada boş resim kalabilir. Bu nedenle dosya yolunu makale, ana sayfa ve liste verisiyle karşılaştırdık. Son adımda dosyanın canlı adresinden başarılı HTTP yanıtı aldığını doğruladık.</p>
-<p>Görselin dosya olarak açılması da tek başına iyi sunum garantisi vermez. HTML’de <code>width</code> ve <code>height</code> değerleri ayrılan alanla uyumlu olmalı; CSS görseli esnetmemeli, oranı korumalıdır. Alternatif metin, görsel yüklenemediğinde ve ekran okuyucularında içeriği anlatır. Google da alt metnin bağlama uygun olmasını ve aynı görselin tutarlı URL ile kullanılmasını öneriyor.</p>
-<h2 id="repeatable-checklist">Benzer sorun için kısa kontrol sırası</h2>
-<ol>
-<li>Önce sayfanın HTML’sinin, sonra resim dosyasının ayrı ayrı yanıt verdiğini kontrol edin.</li>
-<li>Network panelinde görsel URL’sini, HTTP durumunu ve içerik türünü inceleyin; eski veya yönlendirilen yolu not edin.</li>
-<li>Görselin konuya uygunluğunu ve yeniden kullanım iznini doğrulayın. İzin net değilse dosyayı kopyalamayın.</li>
-<li>Yetkili olduğunuz dosyayı sabit bir yerel yola koyun; makale, manşet ve liste kartlarını aynı adrese bağlayın.</li>
-<li>Canlı dosya yanıtını, alternatif metni ve masaüstü/mobil kırpmasını kontrol edin. İlk ekrandaki ana görseli gereksiz yere gecikmeli yüklemeyin.</li>
-</ol>
-<p>Bu vaka, sorunun kaynağına ilişkin ölçemediğimiz bir nedeni tahmin etmiyor. Bildiğimiz kısım şu: ilk sayfa görünümünde kapak açılmıyordu; görseli kendi alan adımızdan sunduktan ve sayfa bağlantısını güncelledikten sonra dosya canlıda açıldı. Teknik içerikte doğru teşhis, “neden kesin budur” demekten önce bu gözlenebilir adımları ayırmaktır.</p>
+<p><strong>Bir görsel alanı boşsa arıza sayfanın tamamında değil, o resim isteğinde olabilir. Chrome DevTools’ta isteğin URL’sini, HTTP durumunu ve dönen içeriğin türünü incelemek; ardından responsive kaynak ve CSS’yi kontrol etmek nedeni bulmayı hızlandırır.</strong></p>
+<p>Tarayıcıda kırık görsel simgesi görmek tek başına dosyanın silindiğini kanıtlamaz. Yanlış yol, erişim engeli, sunucunun hata sayfasını görsel gibi döndürmesi, eski önbellek veya CSS ile tamamen kapatılan bir öğe benzer bir görüntü oluşturabilir. Bu nedenle sırayla istek, yanıt ve çizim aşamasına bakın.</p>
+<h2 id="network-request">1. Network panelinde resim isteğini bulun</h2>
+<p>Chrome’da sayfayı açın, geliştirici araçlarını başlatıp <strong>Network</strong> paneline geçin. Panel açıkken sayfayı yenileyin ve kaynak türü filtresinden <strong>Img</strong> seçin. İlgili satırda dosya adresini, durum kodunu, başlatan belgeyi ve zamanlamayı inceleyin. İsteğin hangi HTML veya CSS kuralından geldiğini <strong>Initiator</strong> sütunu gösterebilir.</p>
+<p>İstek satırına tıklayıp <strong>Headers</strong> ve <strong>Response</strong> bölümlerine bakın. Dosya URL’si sayfada gördüğünüz adresle aynı mı? Birkaç yönlendirme sonrası beklenmedik alan adına mı gidiyor? Yanıt gövdesi görsel yerine sunucunun “bulunamadı” HTML sayfası mı? Bu ayrımlar aynı boş kutunun farklı nedenlerini ortaya çıkarır.</p>
+<h2 id="status-code">2. HTTP durum kodunu ve Content-Type değerini okuyun</h2>
+<div class="table-wrap"><table><thead><tr><th>Gözlem</th><th>İlk kontrol</th></tr></thead><tbody>
+<tr><th>404</th><td>Yol, dosya adı ve büyük-küçük harf uyumunu kontrol edin. Sunucu bu adreste kaynağı bulamıyor.</td></tr>
+<tr><th>403</th><td>Sunucu isteği reddediyor. Dosya izni, hotlink kuralı, güvenlik duvarı veya kaynak alan adı kısıtını inceleyin.</td></tr>
+<tr><th>5xx</th><td>Sunucu ya da CDN tarafında geçici/kalıcı hata olabilir. Aynı URL’yi yenileyip sağlayıcı günlüklerini ve origin durumunu kontrol edin.</td></tr>
+<tr><th>200, fakat resim yok</th><td><code>Content-Type</code> ve Response gövdesini inceleyin. Başarılı HTTP yanıtı, dönen içeriğin gerçekten görsel olduğu anlamına gelmez.</td></tr>
+</tbody></table></div>
+<p>Bir dosyanın uzantısı <code>.jpg</code> olsa da sunucu HTML hata metni döndürebilir. Yanıttaki <code>Content-Type</code> değerinin görsel türüyle uyuşup uyuşmadığını ve dosyanın tamamının indirildiğini kontrol edin. 404 eksik kaynağı, 403 erişimin reddedildiğini gösterir; tek bir kod tüm altyapı nedenini açıklamaz.</p>
+<h2 id="responsive-source">3. Tarayıcının seçtiği responsive kaynağı doğrulayın</h2>
+<p>HTML’de bir <code>img</code> öğesi birden fazla çözünürlük sunan <code>srcset</code> ve <code>sizes</code> değerleri kullanabilir. <code>picture</code> öğesindeki <code>source</code> seçenekleri de ekran genişliğine göre başka bir dosya seçebilir. Elements panelinde yalnızca yazılı <code>src</code> değerine bakmayın; tarayıcının gerçekten seçtiği <code>currentSrc</code> adresini kontrol edin.</p>
+<p>Masaüstünde çalışan görsel mobilde bozuluyorsa responsive kaynağın kendi URL’sini ayrı deneyin. İlgili breakpoint’te yanlış yol, silinmiş küçük görsel veya desteklenmeyen format seçiliyor olabilir. Tek kaynaklı basit bir <code>img</code> ise dosya yolu ve yanıt türü daha doğrudan kontrol noktalarıdır.</p>
+<h2 id="css-and-cache">4. Dosya yükleniyor ama görünmüyorsa CSS ve önbelleğe bakın</h2>
+<p>İstek 200 dönüyor ve Response gerçek resimse, Elements panelinden öğeyi seçip computed style’ı inceleyin. <code>display:none</code>, sıfır genişlik/yükseklik, üstüne binen başka bir öğe veya hatalı <code>object-fit</code>/<code>object-position</code> görseli saklayabilir ya da fazla kırpabilir. Görsel alanı boyutunu ve <code>aspect-ratio</code> değerini kaynak görselle karşılaştırın.</p>
+<p>Dosya aynı URL’de değiştirildiyse tarayıcı veya CDN eski kopyayı gösterebilir. DevTools açıkken Network panelindeki <strong>Disable cache</strong> seçeneğiyle tarayıcı önbelleğini dışlayıp yeniden yükleyin. Bu, CDN önbelleğini temizlemez; CDN için sağlayıcının purge/yenileme aracını veya sürümlü dosya adını kullanın. Önce doğrudan görsel URL’sini test edin, ardından sayfa kartlarını tekrar yükleyin.</p>
+<h2 id="fix-and-verify">5. Düzeltin ve aynı dosyanın kullanıldığı yerleri kontrol edin</h2>
+<p>404’te yolu düzeltin veya gerekiyorsa kalıcı yönlendirme ekleyin. 403’te erişim kuralını ve kaynağı inceleyin; lisans ya da izin olmadan görseli başka sunucuya kopyalamayın. Sunucu 200 ile yanlış içerik döndürüyorsa dosya türü ve sunum başlıklarını düzeltin. CSS sorunuysa alan oranı, boyut ve kırpmayı düzeltin; kök nedeni bulmadan geçici JavaScript yedeği eklemek asıl hatayı gizleyebilir.</p>
+<p>Bir yayın sitesi aynı kapağı manşette, kategori kartında ve makale içinde kullanabilir. Düzeltmeden sonra her yerleşimde seçilen URL’nin aynı doğru dosyaya gittiğini kontrol edin. Görseller için HTML’de genişlik ve yükseklik belirtmek sayfa düzeninin resim gelmeden yer ayırmasına yardımcı olur. İlk ekranda görünen ana görseli gecikmeli yüklemeyin; aşağıdaki kartlarda lazy loading kullanılabilir. Alt metin görseli kısa ve bağlama uygun biçimde tanımlamalıdır.</p>
+<h2 id="checklist">Hızlı kontrol listesi</h2>
+<ol><li>Network → Img: sayfa yenilenirken ilgili isteği yakalayın.</li><li>Tam URL, yönlendirmeler, HTTP kodu ve <code>Content-Type</code> değerlerini kaydedin.</li><li><code>srcset</code>/<code>picture</code> kullanılıyorsa <code>currentSrc</code> adresini kontrol edin.</li><li>Gerçek resim yanıtı varsa computed CSS, boyut, oran ve üst üste binen öğeleri inceleyin.</li><li>Önbellek temizliği ve düzeltmeden sonra mobil/masaüstü ile ana sayfa, arşiv ve makale kartlarını yeniden kontrol edin.</li></ol>
+<p>Chrome DevTools Network paneli istekleri ve yanıt başlıklarını görmeyi sağlar; MDN’nin <code>img</code> belgesi ise alternatif metin, boyutlar ve loading davranışının ayrıntılarını açıklar. Görsel SEO’da da Google, açıklayıcı alt metin ve tutarlı görsel URL’si kullanılmasını öneriyor.</p>
 <section class="source-note"><h2>Kaynaklar</h2>
-<a href="https://bilimteknik.tubitak.gov.tr/turkiyenin-buyuk-dil-modeli-tubitak-bilge-genel-kullanima-aciliyor/" target="_blank" rel="noopener">TÜBİTAK Bilim ve Teknik — TÜBİTAK BİLGE duyurusu</a>
+<a href="https://developer.chrome.com/docs/devtools/network/overview/" target="_blank" rel="noopener">Chrome for Developers — Network paneliyle ağ isteklerini inceleme</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/404" target="_blank" rel="noopener">MDN — HTTP 404 yanıtı</a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status/403" target="_blank" rel="noopener">MDN — HTTP 403 yanıtı</a>
 <a href="https://developers.google.com/search/docs/appearance/google-images?hl=tr" target="_blank" rel="noopener">Google Search Central — Görsel SEO en iyi uygulamaları</a>
 <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/img" target="_blank" rel="noopener">MDN — HTML img öğesi</a></section>
-</div><aside><section class="side-panel"><h2>Bu yazıda</h2><a class="side-link" href="#separate-the-request">Sayfa ile görsel isteğini ayırma</a><a class="side-link" href="#same-origin-copy">Yerel görsel dosyası</a><a class="side-link" href="#check-all-placements">Kartlarda yolu kontrol etme</a><a class="side-link" href="#repeatable-checklist">Kontrol listesi</a></section><section class="side-panel"><h2>Keşfet</h2><a class="side-link" href="/yazilim/">Yazılım haberleri →</a><a class="side-link" href="/haberler/">Haber arşivi →</a></section></aside></div></article></div></main>'''
+</div><aside><section class="side-panel"><h2>Bu yazıda</h2><a class="side-link" href="#network-request">Network panelinde istek</a><a class="side-link" href="#status-code">HTTP kodu ve içerik türü</a><a class="side-link" href="#responsive-source">Responsive görsel kaynağı</a><a class="side-link" href="#css-and-cache">CSS ve önbellek</a><a class="side-link" href="#checklist">Kontrol listesi</a></section><section class="side-panel"><h2>Keşfet</h2><a class="side-link" href="/yazilim/">Yazılım içerikleri →</a><a class="side-link" href="/haberler/">Haber arşivi →</a></section></aside></div></article></div></main>'''
 
 target = PUBLIC / SLUG
 target.mkdir(parents=True, exist_ok=True)

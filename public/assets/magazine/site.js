@@ -11,6 +11,23 @@ async function search(){const version=++searchVersion;const query=input.value.tr
 input.addEventListener('input',()=>{searchVersion++;more.hidden=true;clearTimeout(timer);timer=setTimeout(search,180);});input.addEventListener('keydown',e=>{if(e.key==='Enter'){clearTimeout(timer);search();}if(e.key==='Escape')close.click();});
 })();
 
+// Rotate the latest headlines in the compact news strip without extra controls.
+(()=>{
+ const ticker=document.querySelector('[data-news-ticker]');
+ if(!ticker)return;
+ const links=[...ticker.querySelectorAll('a')];
+ if(links.length<2)return;
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');
+ if(reduced.matches){links.forEach(link=>link.classList.add('is-active'));return;}
+ let index=Math.max(0,links.findIndex(link=>link.classList.contains('is-active')));
+ window.setInterval(()=>{
+  if(document.hidden)return;
+  links[index].classList.remove('is-active');
+  index=(index+1)%links.length;
+  links[index].classList.add('is-active');
+ },5000);
+})();
+
 // Keep the current category visible inside the horizontal mobile menu.
 {const nav=document.querySelector(".nav"),active=nav?.querySelector("[aria-current=page]");if(active&&nav.scrollWidth>nav.clientWidth){nav.scrollLeft=Math.max(0,active.offsetLeft-nav.offsetLeft-(nav.clientWidth-active.offsetWidth)/2);}}
 

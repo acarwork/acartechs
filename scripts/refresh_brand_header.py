@@ -2,7 +2,6 @@
 from pathlib import Path
 from html import escape
 import re
-from datetime import datetime, timezone, timedelta
 from export_live_feed import parse_article
 
 PUBLIC=Path(__file__).resolve().parents[1]/'public'
@@ -18,13 +17,11 @@ items.sort(key=lambda x:(-x['_sort'],x['id']))
 
 def header(active,category):
  nav=''.join(f'<a href="/{slug+"/" if slug else ""}"'+(' class="active" aria-current="page"' if active==slug else '')+f' style="--category-color:{ACCENTS[list(LABELS).index(slug)]}">{nav_icon(slug)}<span>{label}</span></a>' for slug,label in LABELS.items())
- # A category archive must not promote months-old articles as current news.
- cutoff=(datetime.now(timezone.utc)-timedelta(days=3)).date().isoformat()
- headlines=[x for x in items if cutoff<=x.get('date','')<=datetime.now(timezone.utc).date().isoformat()][:2]
- pulse=''.join(f'<a href="{x["url"]}">{escape(x["title"])}</a>' for x in headlines)
- pulse_section=f'<section class="news-pulse" aria-label="Son haberlerden başlıklar"><div class="wrap"><span class="pulse-label">SON HABERLER</span><div class="pulse-links">{pulse}</div><a class="pulse-all" href="/haberler/">Tüm haberler <span aria-hidden="true">→</span></a></div></section>' if headlines else ''
+ headlines=items[:6]
+ pulse=''.join(f'<a href="{x["url"]}"'+(' class="is-active"' if i==0 else '')+'>'+escape(x["title"])+'</a>' for i,x in enumerate(headlines))
+ pulse_section=f'<section class="news-pulse" aria-label="Son haberlerden başlıklar"><div class="wrap"><span class="pulse-label">SON HABERLER</span><div class="pulse-links" data-news-ticker aria-live="off">{pulse}</div></div></section>' if headlines else ''
  return f'''<div class="utility"><div class="wrap"><span>Teknoloji, yazılım ve dijital kültür</span><span><a href="/hakkimizda/">Hakkımızda</a><a href="/iletisim/">İletişim</a></span></div></div>
-<div class="masthead-shell"><header class="masthead wrap"><a class="brand" href="/" aria-label="Acartechs ana sayfa">acar<span>techs.</span><small>TEKNOLOJİYE YAKINDAN BAK.</small></a><label class="header-search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="Haber, konu veya araç ara…" aria-label="Haber, konu ve araçlarda ara" data-search></label><nav class="header-actions" aria-label="Hızlı erişim"><a href="/haberler/">Haber arşivi</a><a class="tools-link" href="/uygulamalar/">Araçlar</a></nav></header></div>
+<div class="masthead-shell"><header class="masthead wrap"><a class="brand" href="/" aria-label="Acartechs ana sayfa">acar<span>techs.</span><small>TEKNOLOJİYE YAKINDAN BAK.</small></a><label class="header-search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="Haber, konu veya araç ara…" aria-label="Haber, konu ve araçlarda ara" data-search></label></header></div>
 <div class="nav-shell"><nav class="nav wrap" aria-label="Ana kategoriler">{nav}</nav></div>
 {pulse_section}'''
 
