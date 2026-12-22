@@ -381,7 +381,7 @@ export default {
     if (url.pathname === '/data/live-feed.json' || url.pathname === '/data/live-feed.json/') {
       const asset = await env.ASSETS.fetch(request);
       const headers = new Headers(asset.headers);
-      headers.set('cache-control', 'public, max-age=60, stale-while-revalidate=120');
+      headers.set('cache-control', 'public, max-age=30, must-revalidate');
       headers.set('content-type', 'application/json; charset=utf-8');
       headers.set('access-control-allow-origin', '*');
       return new Response(asset.body, { status: asset.status, headers });
@@ -440,7 +440,9 @@ export default {
 
     const headers = new Headers(response.headers);
     headers.set('content-type', 'text/html; charset=utf-8');
-    headers.set('cache-control', 'public, max-age=120, stale-while-revalidate=600');
+    // News HTML must not continue serving stale stories after a new deployment.
+    // Static images, stylesheets, and scripts keep their own asset caching.
+    headers.set('cache-control', 'public, max-age=30, must-revalidate');
     return new Response(html, {
       status: response.status,
       statusText: response.statusText,
