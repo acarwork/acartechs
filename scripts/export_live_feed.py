@@ -44,6 +44,7 @@ SKIP_DIRS = {
     "sinema-dizi",
     "haberler",
     "rehberler",
+    "marketpos",
     "indir",
     "uygulamalar",
     "hakkimizda",

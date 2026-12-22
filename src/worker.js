@@ -36,6 +36,7 @@ Icerikler resmi kaynaklara dayanan, editoryal yorum ve pratik rehber eklenmis oz
 `;
 
 const REDIRECTS = new Map([
+  ['/rehberler/', '/marketpos/'],
   ['/wp-login.php', '/'],
   ['/category/haberler/', '/haberler/'],
   ['/category/yazilim/', '/yazilim/'],

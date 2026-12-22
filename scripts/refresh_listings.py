@@ -47,9 +47,6 @@ head=re.sub(r'<title>.*?</title>','<title>Haber arşivi · Acartechs</title>',he
 head=re.sub(r'<link rel="canonical"[^>]+>','<link rel="canonical" href="https://acartechs.com/haberler/">',head)
 body='<main id="main"><section class="wrap category-results"><div class="section-label"><h1>Haber arşivi</h1></div><div class="feed">'+''.join(card(x) for x in items)+'</div></section></main>'
 (PUBLIC/'haberler/index.html').write_text(head+body+foot,'utf-8')
-head=re.sub(r'<title>.*?</title>','<title>Rehberler · Acartechs</title>',head)
-head=head.replace('https://acartechs.com/haberler/','https://acartechs.com/rehberler/')
-head=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="Windows ve Chrome için adım adım kullanım rehberleri.">',head)
-body='<main id="main"><section class="wrap category-results"><div class="section-label"><h1>Rehberler</h1></div><div class="feed">'+''.join(card(x) for x in guides)+'</div></section></main>'
-(PUBLIC/'rehberler/index.html').write_text(head+body+foot,'utf-8')
+from build_marketpos_page import build_marketpos_page
+build_marketpos_page(PUBLIC)
 print('Refreshed homepage and archive:',len(items),'articles')
