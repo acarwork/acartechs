@@ -235,3 +235,12 @@
 @keyframes pulse-arrive{from{opacity:.45;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:760px){.news-pulse>.wrap{gap:10px}.news-pulse .pulse-label{font-size:9px;padding:5px 6px}.news-pulse .pulse-links{font-size:11px}}
 @media(prefers-reduced-motion:reduce){.news-pulse .pulse-links>a{animation:none}.news-pulse .pulse-links{flex-wrap:wrap;gap:4px 16px}.news-pulse .pulse-links>a.is-active{display:block;flex:1 1 28%;white-space:normal}}
+
+/* Shared article cover: preserve the full image and use a blurred duplicate to fill its frame. */
+.article-visual{width:100%;max-width:760px;margin:0 0 28px}
+.article-visual .article-cover-frame{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:8px;background:#17202b}
+.article-visual .article-cover-frame>img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none;margin:0;object-fit:cover}
+.article-visual .article-cover-frame>.article-cover-backdrop{filter:blur(18px) brightness(.68);transform:scale(1.07)}
+.article-visual .article-cover-frame>.article-cover{z-index:1;object-fit:contain;border-radius:8px;background:transparent}
+.article-visual figcaption{margin-top:8px}
+@media(max-width:760px){.article-visual .article-cover-frame{aspect-ratio:4/3}}

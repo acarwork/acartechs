@@ -1,4 +1,4 @@
-"""Apply the shared editorial header to magazine pages without changing content."""
+"""Apply the shared editorial header and normalize magazine article covers."""
 from pathlib import Path
 from html import escape
 import re
@@ -12,6 +12,38 @@ def nav_icon(slug):
  i=list(LABELS).index(slug)
  return f'<svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{ICONS[i]}"/></svg>'
 TOOLS={'pdf-birlestirici','pdf-word-excel-donusturucu','format-donusturucu','gorsel-sikistirici','gorselden-metne-ocr','kelime-karakter-sayici'}
+
+def normalize_article_covers(source):
+    """Wrap one hero cover per article in an idempotent blurred-fill frame."""
+    figure_pattern = re.compile(
+        r'(<figure\b[^>]*\bclass=["\'][^"\']*\barticle-visual\b[^"\']*["\'][^>]*>)'
+        r'([\s\S]*?)(</figure>)', re.I)
+    cover_pattern = re.compile(
+        r'<img\b(?=[^>]*\bclass=["\'][^"\']*\barticle-cover\b[^"\']*["\'])[^>]*>', re.I)
+
+    def normalize(match):
+        opening, inner, closing = match.groups()
+        if 'article-cover-frame' in inner:
+            return match.group(0)
+        covers = list(cover_pattern.finditer(inner))
+        # Multi-image figures are intentional comparison layouts, not single covers.
+        if len(covers) != 1:
+            return match.group(0)
+        cover = covers[0]
+        src = re.search(r'\bsrc=["\']([^"\']+)["\']', cover.group(0), re.I)
+        if not src:
+            return match.group(0)
+        image_url = src.group(1)
+        decorative = (f'<img class="article-cover-backdrop" src="{image_url}" '
+                      'alt="" aria-hidden="true" loading="lazy" decoding="async">')
+        clean_opening = re.sub(r'\sstyle=["\'][^"\']*["\']', '', opening, flags=re.I)
+        foreground = re.sub(r'\sstyle=["\'][^"\']*["\']', '', cover.group(0), flags=re.I)
+        framed = '<div class="article-cover-frame">' + decorative + foreground + '</div>'
+        inner = inner[:cover.start()] + framed + inner[cover.end():]
+        return clean_opening + inner + closing
+
+    return figure_pattern.sub(normalize, source)
+
 items=[x for p in PUBLIC.glob('*/index.html') if (x:=parse_article(p))]
 items.sort(key=lambda x:(-x['_sort'],x['id']))
 
@@ -29,6 +61,7 @@ count=0
 for p in [*PUBLIC.rglob('index.html'),PUBLIC/'404.html']:
  s=p.read_text('utf-8')
  if '/assets/magazine/site.css' not in s:continue
+ s=normalize_article_covers(s)
  main=s.index('<main');prefix=s[:main];rest=s[main:]
  if 'tabindex=' not in rest[:rest.index('>')]:rest=rest.replace('<main','<main tabindex="-1"',1)
  # Everything between the skip link and main is the shared site header.

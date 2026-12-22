@@ -56,7 +56,7 @@ The PDF tool creates real Office Open XML DOCX and XLSX packages from extracted 
 
 `python scripts/test_office_exports.py` exercises browser downloads and validates them with independent python-docx and openpyxl readers. Install those test-only dependencies alongside Playwright when running the integration suite. `python scripts/verify_live.py` checks all canonical pages, games, deployment asset hashes, the search index, redirects and the 404 page against the checkout. Run it after Cloudflare reports the new main build is ready.
 
-`refresh_brand_header.py` applies the shared editorial masthead, active category navigation and current headline strip. Run it last after rebuilding pages. Its responsive overrides live in `edition.css`.
+`refresh_brand_header.py` applies the shared editorial masthead, active category navigation, current headline strip and idempotent article-cover frames. Run it last after rebuilding pages. Article covers use `edition.css`; a decorative duplicate fills the frame with a blurred image while the foreground remains uncropped.
 
 Reviewed article titles and summaries are stored by slug in `content/summary-review.json`. Apply this review before rebuilding lists; the script preserves original publication dates and updates related-story labels.
 

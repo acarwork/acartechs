@@ -6,6 +6,7 @@ on:
     paths:
       - "public/**/index.html"
       - "scripts/export_live_feed.py"
+      - "scripts/refresh_brand_header.py"
       - ".github/workflows/export-live-feed.yml"
   workflow_dispatch:
 
@@ -25,6 +26,9 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Refresh shared header and normalize article covers
+        run: python scripts/refresh_brand_header.py
+
       - name: Generate live-feed.json
         run: python scripts/export_live_feed.py
 
@@ -32,7 +36,7 @@ jobs:
         run: |
           git config user.name "acarwork"
           git config user.email "acarwork.contact@gmail.com"
-          git add public/data/live-feed.json
+          git add -A public
           if git diff --staged --quiet; then
             echo "live-feed.json unchanged"
             exit 0
