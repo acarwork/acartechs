@@ -191,3 +191,31 @@
 .card:hover .photo img[src$="github-copilot-app-available-to-all.jpg"],
 .feature:hover>.photo img[src$="chatgpt-openai-yapay-zeka-asistani.png"],
 .card:hover .photo img[src$="chatgpt-openai-yapay-zeka-asistani.png"]{transform:none}
+
+/* Latest-news carousel: all six cards remain in the grid when JavaScript is unavailable. */
+.front-carousel{min-width:0}
+.front-carousel-viewport{min-width:0}
+.front-carousel-track{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;align-items:stretch}
+.front-card{min-width:0;overflow:hidden;border:1px solid #e2e9f2;border-radius:8px;background:#fff;padding-bottom:16px}
+.front-card>.photo{aspect-ratio:1.65;border-radius:7px 7px 0 0}
+.front-card>div{padding:0 16px}
+.front-card .meta{margin:13px 0 8px}
+.front-card h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:21px;line-height:1.28;margin:0 0 9px}
+.front-card p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;font-size:14px;line-height:1.6;margin:0}
+.front-carousel-controls{display:flex;justify-content:flex-end;align-items:center;gap:13px;margin-top:15px}
+.front-carousel-controls[hidden]{display:none}
+.front-carousel-controls button{width:42px;height:42px;border:1px solid #ccd8e7;border-radius:50%;background:#fff;color:#17314f;font-size:23px;line-height:1}
+.front-carousel-controls button:hover:not(:disabled){background:#edf5fc;border-color:#087dd1;color:#087dd1}
+.front-carousel-controls button:disabled{opacity:.4;cursor:default}
+.front-carousel-controls [data-carousel-status]{min-width:65px;text-align:center;font-size:14px;font-weight:700;color:#42566f;font-variant-numeric:tabular-nums}
+.front-carousel.is-ready .front-carousel-viewport{overflow:hidden}
+.front-carousel.is-ready .front-carousel-track{display:flex;gap:24px;will-change:transform;transition:transform .28s ease}
+.front-carousel.is-ready .front-card{flex:0 0 calc((100% - 48px)/3)}
+@media(max-width:760px){
+ .front-carousel-track{grid-template-columns:minmax(0,1fr);gap:14px}
+ .front-carousel.is-ready .front-carousel-track{gap:14px}
+ .front-carousel.is-ready .front-card{flex-basis:calc(100% - 34px)}
+ .front-carousel-controls{margin-top:12px}
+ .front-card h2{font-size:20px}
+}
+@media(prefers-reduced-motion:reduce){.front-carousel.is-ready .front-carousel-track{transition:none}}

@@ -16,3 +16,31 @@ input.addEventListener('input',()=>{searchVersion++;more.hidden=true;clearTimeou
 
 // Reuse category pictograms in the news filters without changing button labels.
 document.querySelectorAll('[data-filter]').forEach(button=>{const slug=button.dataset.filter==='all'?'':button.dataset.filter;const link=document.querySelector('.nav a[href="/'+(slug?slug+'/':'')+'"]');const icon=link?.querySelector('svg');if(icon&&!button.querySelector('svg')){button.prepend(icon.cloneNode(true));button.style.setProperty('--category-color',link.style.getPropertyValue('--category-color'));}});
+
+// The homepage carousel is manual by design: latest stories remain stable while they are read.
+(()=>{
+ const carousel=document.querySelector('[data-front-carousel]');
+ if(!carousel)return;
+ const viewport=carousel.querySelector('[data-carousel-viewport]'),track=carousel.querySelector('[data-carousel-track]');
+ const slides=[...carousel.querySelectorAll('[data-carousel-slide]')],controls=carousel.querySelector('[data-carousel-controls]');
+ const prev=carousel.querySelector('[data-carousel-prev]'),next=carousel.querySelector('[data-carousel-next]'),status=carousel.querySelector('[data-carousel-status]');
+ if(!viewport||!track||!controls||!prev||!next||!status||slides.length<=3)return;
+ const mobile=window.matchMedia('(max-width:760px)');let index=0,touchX=null,suppressClick=false;
+ const pageSize=()=>mobile.matches?1:3;
+ function update(){
+  const size=pageSize(),lastStart=Math.floor((slides.length-1)/size)*size;
+  index=Math.min(Math.floor(index/size)*size,lastStart);
+  const offset=slides[index].offsetLeft-slides[0].offsetLeft;
+  track.style.transform=`translateX(-${offset}px)`;
+  slides.forEach((slide,i)=>{const visible=i>=index&&i<index+size+(mobile.matches?1:0);slide.inert=!visible;slide.setAttribute('aria-hidden',String(!visible));slide.setAttribute('aria-label',`${i+1} / ${slides.length}`);});
+  prev.disabled=index===0;next.disabled=index>=lastStart;
+  status.textContent=mobile.matches?`${index+1} / ${slides.length}`:`${index+1}–${Math.min(index+size,slides.length)} / ${slides.length}`;
+ }
+ function move(direction){const size=pageSize(),lastStart=Math.floor((slides.length-1)/size)*size;index=Math.max(0,Math.min(lastStart,index+direction*size));update();}
+ prev.addEventListener('click',()=>move(-1));next.addEventListener('click',()=>move(1));
+ carousel.classList.add('is-ready');controls.hidden=false;update();
+ mobile.addEventListener?.('change',update);
+ viewport.addEventListener('touchstart',e=>{touchX=e.changedTouches[0]?.clientX??null;},{passive:true});
+ viewport.addEventListener('touchend',e=>{if(touchX===null)return;const dx=(e.changedTouches[0]?.clientX??touchX)-touchX;touchX=null;if(Math.abs(dx)>48){suppressClick=true;move(dx<0?1:-1);setTimeout(()=>{suppressClick=false;},500);}},{passive:true});
+ viewport.addEventListener('click',e=>{if(suppressClick){e.preventDefault();e.stopImmediatePropagation();suppressClick=false;}},true);
+})();

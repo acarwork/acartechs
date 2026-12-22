@@ -9,17 +9,18 @@ by_id={x['id']:x for x in items}
 def meta(x):return f'<div class="meta"><a class="category" href="/{x["category"]}/">{escape(x["categoryLabel"])}</a>'+ (f'<time datetime="{x["date"]}">{x["date"]}</time>' if x['date'] else '<span>Arşiv</span>')+'</div>'
 def card(x,cls='card',heading='h3',excerpt=True):
  image=x['image']
- loading='loading="eager" fetchpriority="high"' if 'feature-main' in cls else 'loading="eager"' if cls=='feature' else 'loading="lazy"'
+ loading='loading="eager" fetchpriority="high"' if 'feature-main' in cls or 'front-card-lead' in cls else 'loading="eager"' if cls=='feature' else 'loading="lazy"'
  photo=f'<a class="photo" href="{x["url"]}" aria-hidden="true" tabindex="-1"><img src="{escape(image,quote=True)}" alt="" width="800" height="500" {loading}></a>' if image else ''
- return f'<article class="{cls}{" no-cover" if not image else ""}" data-post data-category="{x["category"]}">'+photo+f'<div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
+ slide=' role="group" data-carousel-slide aria-roledescription="slide"' if 'front-card' in cls else ''
+ return f'<article class="{cls}{" no-cover" if not image else ""}"{slide} data-post data-category="{x["category"]}">'+photo+f'<div>{meta(x)}<{heading}><a href="{x["url"]}">{escape(x["title"])}</a></{heading}>'+ (f'<p>{escape(x["excerpt"])}</p>' if excerpt else '')+'</div></article>'
 p=PUBLIC/'index.html';s=p.read_text('utf-8')
-featured=items[:3]
+featured=items[:6]
 guide_ids={'windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','ofis-bilgisayari-alirken-nelere-dikkat-edilmeli'}
-briefs=[x for x in items if x['id'] not in guide_ids and x['id'] not in {y['id'] for y in featured}][:3]
-front=card(featured[0],'feature feature-main','h2')+'<div class="front-side">'+''.join(card(x,'feature','h2',False) for x in featured[1:])+'</div><aside class="front-right"><h2>Editörün seçtikleri</h2>'+''.join(f'<article class="brief">{meta(x)}<h3><a href="{x["url"]}">{escape(x["title"])}</a></h3></article>' for x in briefs)+'</aside>'
-s=re.sub(r'(<div class="front-grid">).*?(</section>)',lambda m:m.group(1)+front+'</div>'+m.group(2),s,count=1,flags=re.S)
+front_cards=''.join(card(x,'front-card front-card-lead' if i==0 else 'front-card','h2') for i,x in enumerate(featured))
+front='<div class="front-carousel" data-front-carousel><div class="front-carousel-viewport" data-carousel-viewport role="region" aria-label="En yeni haberler"><div class="front-carousel-track" id="latest-news-track" data-carousel-track>'+front_cards+'</div></div><div class="front-carousel-controls" data-carousel-controls hidden><button type="button" data-carousel-prev aria-label="Önceki haberler" aria-controls="latest-news-track">←</button><span data-carousel-status aria-live="polite">1 / '+str(len(featured))+'</span><button type="button" data-carousel-next aria-label="Sonraki haberler" aria-controls="latest-news-track">→</button></div></div>'
+s=re.sub(r'<div class="front-grid">.*?</div></section>',lambda m:front+'</section>',s,count=1,flags=re.S)
 s=s.replace('Siteden seçtiklerimiz','Gündem')
-lead_ids={x['id'] for x in featured+briefs}|guide_ids
+lead_ids={x['id'] for x in featured}|guide_ids
 feed_items=[x for x in items if x['id'] not in lead_ids][:10]
 s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in feed_items)+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
 labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi'}
