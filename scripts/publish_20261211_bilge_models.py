@@ -10,7 +10,7 @@ DESCRIPTION = (
     "BİLGE bir sohbet uygulaması değil, Türkçe yapay zekâ altyapısı. Beş modelin görevleri, "
     "indirme durumu, donanım gereksinimleri ve kıyaslama sonuçları."
 )
-PHOTO = "https://bilimteknik.tubitak.gov.tr/wp-content/uploads/sites/154/2026/12/bilge1.jpg"
+PHOTO = "https://acartechs.com/assets/magazine/tubitak-bilge-2026.jpg"
 MODELS = "https://bilge.gov.tr/acik-modellerimiz/"
 TERMS = "https://bilge.gov.tr/kullanici-bilgilendirme-ve-sorumluluk-metni/"
 LICENSE = "https://bilge.gov.tr/lisans/"
