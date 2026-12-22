@@ -18,7 +18,7 @@ featured=items[:6]
 guide_ids={'windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','ofis-bilgisayari-alirken-nelere-dikkat-edilmeli'}
 front_cards=''.join(card(x,'front-card front-card-lead' if i==0 else 'front-card','h2') for i,x in enumerate(featured))
 front='<div class="front-carousel" data-front-carousel><div class="front-carousel-viewport" data-carousel-viewport role="region" aria-label="En yeni haberler"><div class="front-carousel-track" id="latest-news-track" data-carousel-track>'+front_cards+'</div></div><div class="front-carousel-controls" data-carousel-controls hidden><button type="button" data-carousel-prev aria-label="Önceki haberler" aria-controls="latest-news-track">←</button><span data-carousel-status aria-live="polite">1 / '+str(len(featured))+'</span><button type="button" data-carousel-next aria-label="Sonraki haberler" aria-controls="latest-news-track">→</button></div></div>'
-s=re.sub(r'<div class="front-grid">.*?</div></section>',lambda m:front+'</section>',s,count=1,flags=re.S)
+s=re.sub(r'<div class="(?:front-grid|front-carousel)"[^>]*>.*?</div></section>',lambda m:front+'</section>',s,count=1,flags=re.S)
 s=s.replace('Siteden seçtiklerimiz','Gündem')
 lead_ids={x['id'] for x in featured}|guide_ids
 feed_items=[x for x in items if x['id'] not in lead_ids][:10]
