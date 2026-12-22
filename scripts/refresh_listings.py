@@ -22,7 +22,9 @@ front_cards=''.join(card(x,'front-slide front-slide-lead' if i==0 else 'front-sl
 front_side=''.join(card(x,'front-side-card','h2') for x in side_items)
 dots=''.join(f'<button type="button" data-carousel-to="{i}" aria-label="{i+1}. haberi göster"'+(' aria-current="true"' if i==0 else '')+'></button>' for i in range(len(slide_items)))
 front='<div class="front-feature-layout"><div class="front-carousel" data-front-carousel><div class="front-carousel-viewport" data-carousel-viewport role="region" aria-roledescription="carousel" aria-label="Öne çıkan haberler"><div class="front-carousel-track" id="latest-news-track" data-carousel-track>'+front_cards+'</div></div><div class="front-carousel-controls" data-carousel-controls hidden><div class="front-carousel-dots" aria-label="Haber slaytları">'+dots+'</div><span data-carousel-status aria-live="off">1 / '+str(len(slide_items))+'</span></div></div><aside class="front-side" aria-label="Son haberler">'+front_side+'</aside></div>'
-s=re.sub(r'<div class="(?:front-grid|front-carousel)"[^>]*>.*?</div></section>',lambda m:front+'</section>',s,count=1,flags=re.S)
+# Replace the entire feature area on each build. Matching only the first
+# carousel div left nested wrappers behind every time this script ran.
+s=re.sub(r'(<section class="front wrap"[^>]*>.*?<div class="section-label">.*?</div>).*?</section>',lambda m:m.group(1)+front+'</section>',s,count=1,flags=re.S)
 s=s.replace('<h2>Gündem</h2><a href="/haberler/">Tüm içerikler</a>','<h2>Öne çıkanlar</h2>')
 s=s.replace('</section><div class="wrap"><div class="content-layout">','</section><div class="wrap home-content-wrap"><div class="content-layout">')
 # Keep the news cards in a familiar homepage list without the custom feed/filter/archive panel.
