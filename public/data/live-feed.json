@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-22T15:42:11+03:00",
+  "updatedAt": "2026-12-22T16:10:03+03:00",
   "items": [
+    {
+      "id": "chrome-mart-2027-p256-ca-zincirlerini-reddetmeyi-planliyor",
+      "title": "Chrome, Mart 2027’de P-256 CA zincirlerini reddetmeyi planlıyor: Acartechs’te WE1 görüldü",
+      "url": "/chrome-mart-2027-p256-ca-zincirlerini-reddetmeyi-planliyor/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-22",
+      "iso": "2026-12-22T16:00:00+03:00",
+      "excerpt": "Chrome 15 Mart 2027’de P-256 CA içeren açık sertifika zincirlerini reddetmeyi planlıyor. Acartechs’in TLS ölçümü ve site sahiplerinin kontrol etmesi gerekenler.",
+      "image": "/assets/magazine/chrome-p256-ca-chain-2026.webp"
+    },
     {
       "id": "line-voom-sonrasi-alt-menu-ulkere-gore-degisiyor",
       "title": "LINE’ın alt menüsü ülkeye göre değişiyor: VOOM’un yerini üç farklı sekme alıyor",

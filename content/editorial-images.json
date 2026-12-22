@@ -11,6 +11,11 @@
       "article": "windows-11-depolama-alani-temizleme-rehberi",
       "path": "public/assets/magazine/windows-storage-guide.webp",
       "prompt": "Create a professional realistic editorial photograph for a practical Windows 11 tutorial about checking storage usage and freeing disk space. Wide landscape 16:10 composition in natural studio daylight. A modern laptop on a tidy desk with an immediately recognizable Windows 11 blue folded ribbon wallpaper and a small tasteful Windows four-square logo on the screen. Beside the laptop a clearly recognizable silver external SSD connected by USB-C, with a few neatly stacked document folders nearby. The visual must communicate computer storage and organizing files, not coding, gaming, RAM or a generic category icon. Screen should show a simple plausible storage management window but WITHOUT readable text, fabricated numbers or benchmark claims. Refined blue and neutral gray palette, realistic materials, clean professional technology magazine photography, no title text overlay, no watermark, no drawn icon or placeholder. This is an illustrative editorial image, not an authentic software screenshot."
+    },
+    {
+      "article": "chrome-mart-2027-p256-ca-zincirlerini-reddetmeyi-planliyor",
+      "path": "public/assets/magazine/chrome-p256-ca-chain-2026.webp",
+      "prompt": "Original landscape editorial illustration, no logos and no readable text: a website leaf certificate, a highlighted ECDSA P-256 intermediate CA certificate, and a root certificate connected as a TLS trust chain in a secure browser setting. Deep navy, cyan, amber accent. Illustrative, not a real screenshot or certificate output."
     }
   ]
 }
