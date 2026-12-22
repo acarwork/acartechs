@@ -25,7 +25,7 @@ document.querySelectorAll('[data-filter]').forEach(button=>{const slug=button.da
  const slides=[...carousel.querySelectorAll('[data-carousel-slide]')],controls=carousel.querySelector('[data-carousel-controls]');
  const toggle=carousel.querySelector('[data-carousel-toggle]'),status=carousel.querySelector('[data-carousel-status]'),dots=[...carousel.querySelectorAll('[data-carousel-to]')];
  if(!viewport||!track||!controls||!toggle||!status||slides.length<2)return;
- const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let index=0,paused=reduced.matches,hover=false,focus=false,touchX=null;
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)');let index=0,paused=reduced.matches,hover=false,focus=false,touchX=null,suppressClick=false;
  function update(){
   track.style.transform=`translateX(-${index*viewport.clientWidth}px)`;
   slides.forEach((slide,i)=>{const active=i===index;slide.inert=!active;slide.setAttribute('aria-hidden',String(!active));slide.setAttribute('aria-label',`${i+1} / ${slides.length}`);});
@@ -44,5 +44,6 @@ document.querySelectorAll('[data-filter]').forEach(button=>{const slug=button.da
  window.addEventListener('resize',update,{passive:true});
  window.setInterval(()=>{if(!paused&&!hover&&!focus&&!document.hidden)advance();},6500);
  viewport.addEventListener('touchstart',e=>{touchX=e.changedTouches[0]?.clientX??null;},{passive:true});
- viewport.addEventListener('touchend',e=>{if(touchX===null)return;const dx=(e.changedTouches[0]?.clientX??touchX)-touchX;touchX=null;if(Math.abs(dx)>48){index=(index+(dx<0?1:slides.length-1))%slides.length;update();}},{passive:true});
+ viewport.addEventListener('touchend',e=>{if(touchX===null)return;const dx=(e.changedTouches[0]?.clientX??touchX)-touchX;touchX=null;if(Math.abs(dx)>48){index=(index+(dx<0?1:slides.length-1))%slides.length;update();suppressClick=true;window.setTimeout(()=>{suppressClick=false;},500);}},{passive:true});
+ viewport.addEventListener('click',e=>{if(suppressClick){e.preventDefault();e.stopImmediatePropagation();suppressClick=false;}},true);
 })();
