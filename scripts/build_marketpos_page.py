@@ -5,8 +5,7 @@ import re
 
 def build_marketpos_page(public: Path) -> None:
     home = (public / 'index.html').read_text('utf-8')
-    head = home[:home.index('<main')]
-    foot = home[home.index('<footer'):]
+    head = home[:home.index('<body')]
     head = re.sub(r'<title>.*?</title>', '<title>MarketPOS | Market kasası ve stok yönetimi</title>', head)
     head = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="MarketPOS Pro ile barkodlu ve barkodsuz satış, stok takibi ve kasa işlemlerini tek ekranda yönetin.">', head)
     head = re.sub(r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="https://acartechs.com/marketpos/">', head)
@@ -14,7 +13,14 @@ def build_marketpos_page(public: Path) -> None:
     social = '<meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Acartechs"><meta property="og:type" content="website"><meta property="og:title" content="MarketPOS | Market kasası ve stok yönetimi"><meta property="og:description" content="Barkodlu ve barkodsuz satış, stok takibi ve kasa işlemleri MarketPOS Pro ile."><meta property="og:url" content="https://acartechs.com/marketpos/"><meta property="og:image" content="https://acartechs.com/assets/magazine/brand-cover.png"><meta name="twitter:card" content="summary_large_image">'
     head = head.replace('</head>', social + '<link rel="stylesheet" href="/assets/magazine/marketpos.css"></head>')
 
-    body = r'''<main id="main" class="marketpos-page" tabindex="-1">
+    body = r'''<body class="marketpos-product-site"><a class="skip" href="#main">İçeriğe geç</a>
+  <header class="mp-header"><div class="mp-header-inner">
+    <a class="mp-brand" href="/marketpos/" aria-label="MarketPOS ana sayfa"><span class="mp-brand-mark">MP</span><span>MarketPOS<small>PRO</small></span></a>
+    <button class="mp-menu-toggle" type="button" aria-expanded="false" aria-controls="mp-primary-nav"><span class="mp-menu-icon" aria-hidden="true">☰</span> Menü</button>
+    <nav class="mp-nav" id="mp-primary-nav" aria-label="MarketPOS sayfa menüsü"><a href="#ozellikler">Özellikler</a><a href="#nasil-calisir">Nasıl Çalışır</a><a href="#sss">Sık Sorulanlar</a><a href="#iletisim">İletişim</a></nav>
+    <a class="mp-return" href="/">Acartechs'e dön <span aria-hidden="true">↗</span></a>
+  </div></header>
+<main id="main" class="marketpos-page" tabindex="-1">
   <section class="mp-hero">
     <div class="mp-wrap mp-hero-grid">
       <div class="mp-hero-copy">
@@ -57,54 +63,22 @@ def build_marketpos_page(public: Path) -> None:
     </div>
   </div></section>
 
-  <section class="mp-section mp-flow"><div class="mp-wrap mp-flow-grid"><div><p class="mp-eyebrow">BASİT BİR KASA AKIŞI</p><h2>Üç adımda satış.</h2><p>Kasiyerin ürün ararken menüler arasında kaybolmaması için akışı kısa tuttuk.</p><a class="mp-button mp-button-primary" href="/iletisim/">Ürünü ve akışı sorun <span aria-hidden="true">↗</span></a></div><ol><li><b>1</b><div><h3>Ürünü bulun</h3><p>Barkodu okutun, kodu yazın ya da ürün adına göre arayın.</p></div></li><li><b>2</b><div><h3>Sepeti tamamlayın</h3><p>Adedi düzenleyin, barkodsuz ürünü ekleyin ve toplamı kontrol edin.</p></div></li><li><b>3</b><div><h3>Ödeme türünü kaydedin</h3><p>Nakit, kart kaydı veya veresiye seçerek satışı tamamlayın.</p></div></li></ol></div></section>
+  <section class="mp-section mp-flow" id="nasil-calisir"><div class="mp-wrap mp-flow-grid"><div><p class="mp-eyebrow">BASİT BİR KASA AKIŞI</p><h2>Üç adımda satış.</h2><p>Kasiyerin ürün ararken menüler arasında kaybolmaması için akışı kısa tuttuk.</p><a class="mp-button mp-button-primary" href="#iletisim">Ürünü ve akışı sorun <span aria-hidden="true">↗</span></a></div><ol><li><b>1</b><div><h3>Ürünü bulun</h3><p>Barkodu okutun, kodu yazın ya da ürün adına göre arayın.</p></div></li><li><b>2</b><div><h3>Sepeti tamamlayın</h3><p>Adedi düzenleyin, barkodsuz ürünü ekleyin ve toplamı kontrol edin.</p></div></li><li><b>3</b><div><h3>Ödeme türünü kaydedin</h3><p>Nakit, kart kaydı veya veresiye seçerek satışı tamamlayın.</p></div></li></ol></div></section>
 
   <section class="mp-local"><div class="mp-wrap mp-local-grid"><div class="mp-local-mark"><span>MP</span><i>●</i></div><div><p class="mp-eyebrow mp-eyebrow-dark">İNTERNET OLMASA DA</p><h2>Kasayı yerel bilgisayarınızda kullanın.</h2><p>MarketPOS masaüstü uygulaması SQLite veritabanıyla yerel çalışır. Ürün ve satış kayıtları uygulamanın bulunduğu bilgisayarda tutulur; bunun için internet bağlantısı gerekmez.</p></div><div class="mp-local-facts"><span><b>01</b> Yerel veritabanı</span><span><b>02</b> Masaüstü kullanım</span><span><b>03</b> Çevrimdışı kasa akışı</span></div></div></section>
 
   <section class="mp-section mp-honest"><div class="mp-wrap mp-honest-grid"><div><p class="mp-eyebrow mp-eyebrow-dark">AÇIK VE NET</p><h2>İşletmenize uygun mu?</h2><p>Beklentiyi doğru kuralım: MarketPOS şu an yerel masaüstü kasa ve stok akışı için hazırlanıyor.</p></div><div class="mp-honest-card"><h3>Bu sayfada anlatılanlar</h3><p>Windows masaüstü kullanımı, yerel SQLite kayıtları, barkodlu ve barkodsuz ürün akışı, satış ve stok yönetimi.</p><hr><h3>Bu sayfanın vaat etmedikleri</h3><p>Bulutlar arası senkronizasyon, çevrimiçi ödeme alma, e-belge/e-fatura gönderimi veya yasal mali fiş entegrasyonu vaat edilmiyor. Dijital satış özeti veya bilgi fişi, mali fiş yerine geçmez.</p></div></div></section>
 
-  <section class="mp-section mp-faq"><div class="mp-wrap mp-faq-grid"><div><p class="mp-eyebrow mp-eyebrow-dark">SIK SORULANLAR</p><h2>Kısa cevaplar.</h2></div><div><details><summary>İnternet kesilirse satış yapabilir miyim?</summary><p>Uygulama yerel SQLite veritabanıyla çalışır; temel kasa akışı internet bağlantısına bağlı değildir.</p></details><details><summary>Barkodsuz ürünü ekleyebilir miyim?</summary><p>Evet. Ürün ekleme ekranında barkodsuz ürün seçip ürün adı, fiyat ve birim bilgilerini girebilirsiniz.</p></details><details><summary>Kart ödemesini uygulama mı alıyor?</summary><p>Hayır. “Kart kaydı” satışta ödeme türünü belirtir; MarketPOS ödeme terminali veya banka işlemi gerçekleştirdiğini iddia etmez.</p></details><details><summary>Satış fişi mali fiş midir?</summary><p>Hayır. Uygulamadaki bilgi fişi ve satış özeti yasal mali fiş ya da e-belge değildir.</p></details></div></div></section>
+  <section class="mp-section mp-faq" id="sss"><div class="mp-wrap mp-faq-grid"><div><p class="mp-eyebrow mp-eyebrow-dark">SIK SORULANLAR</p><h2>Kısa cevaplar.</h2></div><div><details><summary>İnternet kesilirse satış yapabilir miyim?</summary><p>Uygulama yerel SQLite veritabanıyla çalışır; temel kasa akışı internet bağlantısına bağlı değildir.</p></details><details><summary>Barkodsuz ürünü ekleyebilir miyim?</summary><p>Evet. Ürün ekleme ekranında barkodsuz ürün seçip ürün adı, fiyat ve birim bilgilerini girebilirsiniz.</p></details><details><summary>Kart ödemesini uygulama mı alıyor?</summary><p>Hayır. “Kart kaydı” satışta ödeme türünü belirtir; MarketPOS ödeme terminali veya banka işlemi gerçekleştirdiğini iddia etmez.</p></details><details><summary>Satış fişi mali fiş midir?</summary><p>Hayır. Uygulamadaki bilgi fişi ve satış özeti yasal mali fiş ya da e-belge değildir.</p></details></div></div></section>
 
-  <section class="mp-cta"><div class="mp-wrap mp-cta-inner"><span class="mp-cta-mark">MP</span><div><p class="mp-eyebrow">MARKETPOS PRO</p><h2>Kasanızdaki iş akışını sadeleştirin.</h2><p>Uygulama ve kullanım hakkında bilgi almak için bize ulaşın.</p></div><a class="mp-button mp-button-light" href="/iletisim/">İletişime geçin <span aria-hidden="true">↗</span></a></div></section>
-</main>'''
+  <section class="mp-cta" id="iletisim"><div class="mp-wrap mp-cta-inner"><span class="mp-cta-mark">MP</span><div><p class="mp-eyebrow">MARKETPOS PRO</p><h2>Kasanızdaki iş akışını sadeleştirin.</h2><p>Uygulama ve kullanım hakkında bilgi almak için bize ulaşın.</p></div><a class="mp-button mp-button-light" href="/iletisim/">İletişime geçin <span aria-hidden="true">↗</span></a></div></section>
+</main>
+<footer class="mp-footer"><div class="mp-footer-inner"><a class="mp-footer-brand" href="/marketpos/">MarketPOS</a><span>bir Acartechs ürünü</span><nav aria-label="MarketPOS alt bilgisi"><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik</a><a href="/cerez-politikasi/">Çerezler</a></nav></div></footer>
+<script>(function(){var button=document.querySelector('.mp-menu-toggle');var nav=document.querySelector('#mp-primary-nav');if(!button||!nav)return;button.addEventListener('click',function(){var open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open)});nav.addEventListener('click',function(event){if(event.target.closest('a')){button.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}});document.addEventListener('keydown',function(event){if(event.key==='Escape'){button.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}})})();</script>
+</body></html>'''
     folder = public / 'marketpos'
     folder.mkdir(parents=True, exist_ok=True)
-    (folder / 'index.html').write_text(head + body + foot, 'utf-8')
-
-    old = public / 'rehberler'
-    old.mkdir(parents=True, exist_ok=True)
-    redirect_head = re.sub(r'<title>.*?</title>', '<title>MarketPOS | Acartechs</title>', head)
-    redirect_head = re.sub(r'<link rel="canonical"[^>]*>', '<link rel="canonical" href="https://acartechs.com/marketpos/">', redirect_head)
-    redirect_head = redirect_head.replace('</head>', '<meta http-equiv="refresh" content="0;url=/marketpos/"></head>')
-    fallback = '<main id="main"><div class="wrap body-width"><h1>MarketPOS</h1><p>Rehberler bölümü MarketPOS ürün sayfasına taşındı.</p><a class="more-link" href="/marketpos/">MarketPOS sayfasını aç →</a></div></main>'
-    (old / 'index.html').write_text(redirect_head + fallback + foot, 'utf-8')
-    refresh_marketpos_navigation(public)
-
-
-def refresh_marketpos_navigation(public: Path) -> None:
-    old_path = 'href="/rehberler/"'
-    for page in public.rglob('index.html'):
-        text = page.read_text('utf-8')
-        if '/assets/magazine/site.css' not in text:
-            continue
-        text = text.replace('placeholder="Haber, rehber veya konu ara…"', 'placeholder="Haber, konu veya araç ara…"')
-        text = text.replace('aria-label="Haber, rehber ve araçlarda ara"', 'aria-label="Haber, konu ve araçlarda ara"')
-        def rename_link(match: re.Match[str]) -> str:
-            link = match.group(0).replace(old_path, 'href="/marketpos/"')
-            link = re.sub(r'--category-color:[^"]+', '--category-color:#10b981', link)
-            link = re.sub(r'<path d="[^"]+"', '<path d="M3 8h18v13H3zM2 8l2-5h16l2 5M8 8v13m8-13v13M2 12h20"', link)
-            link = link.replace('<span>Rehberler</span>', '<span>MarketPOS</span>')
-            if page.parent.name != 'marketpos':
-                link = link.replace(' class="active" aria-current="page"', '')
-            return link
-        if old_path in text:
-            text = re.sub(r'<a\b(?=[^>]*href="/rehberler/")[^>]*>.*?</a>', rename_link, text, flags=re.S)
-        if page.parent.name == 'marketpos':
-            def activate_marketpos(match: re.Match[str]) -> str:
-                nav = re.sub(r' class="active" aria-current="page"', '', match.group(0))
-                return re.sub(r'<a href="/marketpos/"', '<a class="active" aria-current="page" href="/marketpos/"', nav, count=1)
-            text = re.sub(r'<nav class="nav wrap"[^>]*>.*?</nav>', activate_marketpos, text, count=1, flags=re.S)
-        page.write_text(text, 'utf-8')
+    (folder / 'index.html').write_text(head + body, 'utf-8')
 
 
 if __name__ == '__main__':
