@@ -20,12 +20,23 @@ def build_marketpos_page(public: Path) -> None:
     <nav class="mp-nav" id="mp-primary-nav" aria-label="MarketPOS sayfa menüsü"><a href="#ozellikler">Özellikler</a><a href="#nasil-calisir">Nasıl Çalışır</a><a href="#sss">Sık Sorulanlar</a><a href="#iletisim">İletişim</a></nav>
     <a class="mp-return" href="/">Acartechs'e dön <span aria-hidden="true">↗</span></a>
   </div></header>
+  <div class="mp-modal-backdrop" id="mp-coming-soon" hidden>
+    <section class="mp-modal" role="dialog" aria-modal="true" aria-labelledby="mp-modal-title" aria-describedby="mp-modal-copy" tabindex="-1">
+      <button class="mp-modal-close" type="button" aria-label="Pencereyi kapat">×</button>
+      <div class="mp-modal-content">
+        <a class="mp-modal-brand" href="/marketpos/" aria-label="MarketPOS"><span class="mp-modal-mark">MP</span><span>MarketPOS<small>PRO</small></span></a>
+        <h2 id="mp-modal-title">Çok Yakında</h2>
+        <p id="mp-modal-copy">MarketPOS Pro kullanıma açılmaya hazırlanıyor.</p>
+        <a class="mp-modal-action" href="/iletisim/">Bilgi alın <span aria-hidden="true">↗</span></a>
+        <a class="mp-modal-dismiss" href="#main">Sayfayı incele</a>
+      </div>
+    </section>
+  </div>
 <main id="main" class="marketpos-page" tabindex="-1">
   <section class="mp-hero">
     <div class="mp-wrap mp-hero-grid">
       <div class="mp-hero-copy">
-        <p class="mp-eyebrow mp-launch"><span></span> MARKETPOS PRO · ÇOK YAKINDA KULLANIMA AÇILIYOR</p>
-        <p class="mp-eyebrow"><span></span> MARKETPOS PRO · MARKET KASASI</p>
+        <p class="mp-eyebrow mp-eyebrow-dark"><span></span> MARKETPOS PRO · MARKET KASASI</p>
         <h1>Kasada hız.<br><em>İşletmede kontrol.</em></h1>
         <p class="mp-lead">Barkod okutun, barkodsuz ürünü ekleyin, satışı tamamlayın. Ürün ve stok işlemleri aynı anlaşılır akışta.</p>
         <div class="mp-hero-actions"><a class="mp-button mp-button-primary" href="#ozellikler">Özellikleri keşfet <span aria-hidden="true">↓</span></a><a class="mp-button mp-button-quiet" href="/iletisim/">MarketPOS hakkında bilgi alın <span aria-hidden="true">↗</span></a></div>
@@ -74,7 +85,7 @@ def build_marketpos_page(public: Path) -> None:
   <section class="mp-cta" id="iletisim"><div class="mp-wrap mp-cta-inner"><span class="mp-cta-mark">MP</span><div><p class="mp-eyebrow">MARKETPOS PRO</p><h2>Kasanızdaki iş akışını sadeleştirin.</h2><p>Uygulama ve kullanım hakkında bilgi almak için bize ulaşın.</p></div><a class="mp-button mp-button-light" href="/iletisim/">İletişime geçin <span aria-hidden="true">↗</span></a></div></section>
 </main>
 <footer class="mp-footer"><div class="mp-footer-inner"><a class="mp-footer-brand" href="/marketpos/">MarketPOS</a><span>bir Acartechs ürünü</span><nav aria-label="MarketPOS alt bilgisi"><a href="/iletisim/">İletişim</a><a href="/gizlilik-politikasi/">Gizlilik</a><a href="/cerez-politikasi/">Çerezler</a></nav></div></footer>
-<script>(function(){var button=document.querySelector('.mp-menu-toggle');var nav=document.querySelector('#mp-primary-nav');if(!button||!nav)return;button.addEventListener('click',function(){var open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open)});nav.addEventListener('click',function(event){if(event.target.closest('a')){button.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}});document.addEventListener('keydown',function(event){if(event.key==='Escape'){button.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}})})();</script>
+<script>(function(){var button=document.querySelector('.mp-menu-toggle');var nav=document.querySelector('#mp-primary-nav');if(button&&nav){button.addEventListener('click',function(){var open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));nav.classList.toggle('is-open',!open)});nav.addEventListener('click',function(event){if(event.target.closest('a')){button.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}});document.addEventListener('keydown',function(event){if(event.key==='Escape'){button.setAttribute('aria-expanded','false');nav.classList.remove('is-open')}})}var backdrop=document.querySelector('#mp-coming-soon');var dialog=backdrop&&backdrop.querySelector('.mp-modal');var close=backdrop&&backdrop.querySelector('.mp-modal-close');var dismiss=backdrop&&backdrop.querySelector('.mp-modal-dismiss');if(!backdrop||!dialog||!close)return;var key='marketpos-coming-soon-dismissed';var previousFocus=null;function storageHasDismissed(){try{return sessionStorage.getItem(key)==='1'}catch(error){return false}}function closeModal(){if(backdrop.hidden)return;backdrop.hidden=true;document.documentElement.classList.remove('mp-modal-open');document.body.classList.remove('mp-modal-open');try{sessionStorage.setItem(key,'1')}catch(error){}if(previousFocus&&previousFocus.isConnected)previousFocus.focus();else document.querySelector('#main').focus()}function openModal(){if(storageHasDismissed())return;previousFocus=document.activeElement===document.body?document.querySelector('#main'):document.activeElement;backdrop.hidden=false;document.documentElement.classList.add('mp-modal-open');document.body.classList.add('mp-modal-open');close.focus()}close.addEventListener('click',closeModal);if(dismiss)dismiss.addEventListener('click',function(event){event.preventDefault();closeModal()});backdrop.addEventListener('click',function(event){if(event.target===backdrop)closeModal()});document.addEventListener('focusin',function(event){if(!backdrop.hidden&&!dialog.contains(event.target))close.focus()});document.addEventListener('keydown',function(event){if(backdrop.hidden)return;if(event.key==='Escape'){event.preventDefault();closeModal();return}if(event.key!=='Tab')return;var items=Array.prototype.slice.call(dialog.querySelectorAll('a[href],button:not([disabled]),[tabindex]:not([tabindex="-1"])')).filter(function(item){return !item.hidden&&item.getClientRects().length});if(!items.length){event.preventDefault();dialog.focus();return}var first=items[0],last=items[items.length-1];if(event.shiftKey&&document.activeElement===first){event.preventDefault();last.focus()}else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus()}});openModal()})();</script>
 </body></html>'''
     folder = public / 'marketpos'
     folder.mkdir(parents=True, exist_ok=True)
