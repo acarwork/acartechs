@@ -68,6 +68,8 @@ for p in [*PUBLIC.rglob('index.html'),PUBLIC/'404.html']:
  skip=re.search(r'<a class="skip".*?</a>',prefix,re.S)
  if not skip:continue
  route='' if p.parent==PUBLIC else p.parent.name
+ if route=='marketpos':
+  continue
  own=next((x for x in items if x['id']==route),None)
  active=own['category'] if own else 'uygulamalar' if route in TOOLS else route if route in LABELS else None
  category=own['category'] if own else route if route in LABELS and route not in ('uygulamalar','marketpos') else None
