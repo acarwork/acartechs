@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:46:31+03:00",
+  "updatedAt": "2026-12-23T12:27:21+03:00",
   "items": [
     {
       "id": "chrome-mart-2027-p256-ca-zincirlerini-reddetmeyi-planliyor",
@@ -13,6 +13,17 @@
       "image": "/assets/magazine/chrome-p256-ca-chain-2026.webp"
     },
     {
+      "id": "apple-ios-27-3-1-uc-guvenlik-acigini-kapatiyor-eski-iphone-yamasi",
+      "title": "Apple iOS 27.3.1 ile üç açığı kapattı: Eski iPhone’lara hangi yama geldi?",
+      "url": "/apple-ios-27-3-1-uc-guvenlik-acigini-kapatiyor-eski-iphone-yamasi/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2026-12-22",
+      "iso": "2026-12-22T12:00:00+03:00",
+      "excerpt": "Apple’ın 21 Aralık güncellemeleri üç açığı gideriyor; hedefli saldırı uyarısının kapsamı, uyumlu iPhone ve iPad’ler ve eski cihazlara çıkan yamalar.",
+      "image": "/assets/magazine/apple-iphone-18-pro-press.jpg"
+    },
+    {
       "id": "haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik",
       "title": "Web sayfasındaki görsel neden yüklenmiyor? Adres, yanıt ve önbellek kontrolü",
       "url": "/haber-kapagi-gorunmuyor-acartechs-bilge-gorselini-nasil-duzelttik/",
@@ -22,6 +33,17 @@
       "iso": "2026-12-22T12:00:00+03:00",
       "excerpt": "Boş veya kırık görsel alanında Chrome DevTools ile dosya URL’sini, HTTP yanıtını, içerik türünü, responsive kaynakları ve CSS kırpmasını adım adım inceleyin.",
       "image": "/assets/magazine/image-debug-flow.svg"
+    },
+    {
+      "id": "microsoft-kuantum-sonrasi-sifreleme-hedefini-2027-sonuna-cekti",
+      "title": "Microsoft kuantum sonrası şifreleme hedefini 2027 sonuna çekti",
+      "url": "/microsoft-kuantum-sonrasi-sifreleme-hedefini-2027-sonuna-cekti/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-22",
+      "iso": "2026-12-22T12:00:00+03:00",
+      "excerpt": "Microsoft kritik ürün ve hizmetler için hibrit kriptografi hedefini iki yıl öne aldı. Kurumların bugün çıkarabileceği envanter ve öncelik adımları.",
+      "image": "/assets/magazine/microsoft-cryptography-readiness.webp"
     },
     {
       "id": "line-voom-sonrasi-alt-menu-ulkere-gore-degisiyor",
