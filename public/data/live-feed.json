@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-23T12:27:21+03:00",
+  "updatedAt": "2026-12-23T22:24:11+03:00",
   "items": [
+    {
+      "id": "cloudflare-autonomous-waf-saldiri-oruntulerini-izliyor",
+      "title": "Cloudflare’in yeni WAF özelliği tek isteğe değil saldırı örüntüsüne bakıyor",
+      "url": "/cloudflare-autonomous-waf-saldiri-oruntulerini-izliyor/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-23",
+      "iso": "2026-12-23T12:00:00+03:00",
+      "excerpt": "Autonomous WAF, kapalı beta sürecinde bir alan adının trafiğini zaman içinde inceliyor. Enterprise erişimi, uyarı sistemi ve test sonuçlarının sınırları.",
+      "image": "/assets/magazine/cloudflare-autonomous-waf.webp"
+    },
+    {
+      "id": "openai-voyager-gpt-ada-secili-kurumlara-erken-erisim",
+      "title": "OpenAI, GPT-Ada’yı Voyager üzerinden seçili kurumlara açıyor",
+      "url": "/openai-voyager-gpt-ada-secili-kurumlara-erken-erisim/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-23",
+      "iso": "2026-12-23T12:00:00+03:00",
+      "excerpt": "Voyager, GPT-Ada’yı küçük bir şirket ve araştırma kurumu grubuyla buluşturuyor. OpenAI’nin çip, yazılım ve ortak test sonuçlarını nasıl okumalı?",
+      "image": "/assets/magazine/openai-gpt-ada-riscv.webp"
+    },
     {
       "id": "chrome-mart-2027-p256-ca-zincirlerini-reddetmeyi-planliyor",
       "title": "Chrome, Mart 2027’de P-256 CA zincirlerini reddetmeyi planlıyor",

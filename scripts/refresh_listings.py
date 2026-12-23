@@ -16,8 +16,11 @@ def card(x,cls='card',heading='h3',excerpt=True):
 p=PUBLIC/'index.html';s=p.read_text('utf-8')
 featured=items[:8]
 guide_ids={'windows-11-depolama-alani-temizleme-rehberi','chrome-bellek-kullanimi-performans-rehberi','ofis-bilgisayari-alirken-nelere-dikkat-edilmeli'}
-side_items=featured[1:3]
-slide_items=[featured[0],*featured[3:8]]
+# Put the newest four items in the first viewport: the lead and next story
+# occupy the carousel, while the second and fourth appear in the side rail.
+# This keeps fresh stories findable on narrow phone layouts as well as desktop.
+side_items=[featured[1],featured[3]]
+slide_items=[featured[0],featured[2],*featured[4:8]]
 front_cards=''.join(card(x,'front-slide front-slide-lead' if i==0 else 'front-slide','h2') for i,x in enumerate(slide_items))
 front_side=''.join(card(x,'front-side-card','h2') for x in side_items)
 dots=''.join(f'<button type="button" data-carousel-to="{i}" aria-label="{i+1}. haberi göster"'+(' aria-current="true"' if i==0 else '')+'></button>' for i in range(len(slide_items)))
