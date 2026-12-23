@@ -33,7 +33,10 @@ s=s.replace('</section><div class="wrap"><div class="content-layout">','</sectio
 # Keep the news cards in a familiar homepage list without the custom feed/filter/archive panel.
 s=re.sub(r'<div class="section-label"><h2>Yayın akışı</h2><a href="/haberler/">Arşivi keşfet</a></div><div class="filters".*?</div><p class="search-info"[^>]*></p>', '<div class="section-label"><h2>Son haberler</h2></div>', s, count=1, flags=re.S)
 lead_ids={x['id'] for x in featured}|guide_ids
-feed_items=[x for x in items if x['id'] not in lead_ids][:10]
+# Keep the two newest stories at the top of the latest-news list even when
+# they also appear in the lead carousel or side rail. Readers who skip the
+# rotating feature still get the current headlines in the normal feed.
+feed_items=items[:2]+[x for x in items if x['id'] not in lead_ids][:8]
 s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in feed_items)+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
 labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi'}
 sections=[]
