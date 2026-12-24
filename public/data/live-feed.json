@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-23T22:24:11+03:00",
+  "updatedAt": "2026-12-24T12:10:06+03:00",
   "items": [
+    {
+      "id": "metr-anthropic-ic-ajan-denetimi-monitorler-uyarilari-insana-ulastiramadi",
+      "title": "METR: Anthropic’in iç ajan denetiminde uyarılar insanlara ulaşmadı",
+      "url": "/metr-anthropic-ic-ajan-denetimi-monitorler-uyarilari-insana-ulastiramadi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-24",
+      "iso": "2026-12-24T12:00:00+03:00",
+      "excerpt": "METR’nin Anthropic iç sistemlerinde yaptığı iki turlu test, engelleme sınıflandırıcıları ile sonradan çalışan izleme hattının farklı açıklarını gösteriyor.",
+      "image": "/assets/magazine/metr-monitoring-pipeline.svg"
+    },
+    {
+      "id": "yapay-zeka-banka-hesabina-erisim-salt-okunur-islem-yetkisi-guvenlik",
+      "title": "Yapay zekâ banka hesabına erişince neyi görebilir, neyi yapabilir?",
+      "url": "/yapay-zeka-banka-hesabina-erisim-salt-okunur-islem-yetkisi-guvenlik/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-24",
+      "iso": "2026-12-24T12:00:00+03:00",
+      "excerpt": "ABD’de yayılan yapay zekâ finans özellikleri hesap verisini okuma ile para hareketi yetkisini ayırıyor. İzinleri, veri paylaşımını ve güvenlik adımlarını inceledik.",
+      "image": "/assets/magazine/ai-bank-access.svg"
+    },
     {
       "id": "cloudflare-autonomous-waf-saldiri-oruntulerini-izliyor",
       "title": "Cloudflare’in yeni WAF özelliği tek isteğe değil saldırı örüntüsüne bakıyor",

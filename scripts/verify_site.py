@@ -3,7 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote
 import json,re,xml.etree.ElementTree as ET
-from export_live_feed import REDIRECT_PATHS
+from export_live_feed import REDIRECT_PATHS, parse_article
 PUBLIC=Path(__file__).resolve().parents[1]/'public'
 class Page(HTMLParser):
  def __init__(self,s):super().__init__();self.h1=0;self.ids=[];self.refs=[];self.canonical=[];self.feed(s)
@@ -33,7 +33,8 @@ for p in PUBLIC.rglob('index.html'):
    target=PUBLIC/unquote(u.path).lstrip('/')
    assert target.is_file() or (target/'index.html').is_file(),(p,'missing',u.path)
  for data in re.findall(r'<script type="application/ld\+json" data-magazine-schema>(.*?)</script>',s,re.S):
-  schema=json.loads(data);assert schema['@type']=='Article';assert schema['headline'];articles+=1
+  schema=json.loads(data);assert schema['@type']=='Article';assert schema['headline']
+  if parse_article(p) and p.parent.name!="acartechs-editor":articles+=1
 feed=json.loads((PUBLIC/'data/live-feed.json').read_text('utf-8'))
 assert len(feed['items'])==articles,(len(feed['items']),articles)
 assert len({x['id'] for x in feed['items']})==len(feed['items'])
