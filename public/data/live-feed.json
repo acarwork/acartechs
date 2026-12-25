@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-25T20:24:06+03:00",
+  "updatedAt": "2026-12-25T20:47:51+03:00",
   "items": [
+    {
+      "id": "google-deepmind-yapay-zeka-ajanlari-gercek-zamanli-guvenlik-denetimi",
+      "title": "Google DeepMind, yapay zekâ ajanlarına işlem öncesi güvenlik denetimi getiriyor",
+      "url": "/google-deepmind-yapay-zeka-ajanlari-gercek-zamanli-guvenlik-denetimi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T20:47:21+03:00",
+      "excerpt": "Google DeepMind’ın yeni katmanı, ajanların komut, bağlantı ve dosya işlemlerini çalıştırmadan önce inceliyor. Sonuçlar erken testlere ait; kapsamı ve sınırları da önemli.",
+      "image": "/assets/magazine/google-agent-security-oversight.svg"
+    },
+    {
+      "id": "supre-cevrimici-odeme-kart-bilgileri-skimmer-saldirisi",
+      "title": "Supré’nin çevrimiçi mağazasında altı hafta süren kart bilgisi hırsızlığı ortaya çıktı",
+      "url": "/supre-cevrimici-odeme-kart-bilgileri-skimmer-saldirisi/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T20:47:21+03:00",
+      "excerpt": "Avustralyalı moda markası Supré, 10 Kasım–24 Aralık arasında çevrimiçi ödeme yapan 32 binden fazla müşterinin bilgilerinin ele geçirilmiş olabileceğini açıkladı. Saldırıda sahte ödeme penceresi kullanıldı.",
+      "image": "/assets/magazine/supre-checkout-skimming.svg"
+    },
     {
       "id": "roblox-abd-cocuk-guvenligi-ebeveyn-denetimi-davasi",
       "title": "Roblox’a ABD’de çocuk güvenliği davası: Ebeveyn denetimi tartışılıyor",

@@ -38,6 +38,11 @@ lead_ids={x['id'] for x in featured}|guide_ids
 # rotating feature still get the current headlines in the normal feed.
 feed_items=items[:2]+[x for x in items if x['id'] not in lead_ids][:8]
 s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in feed_items)+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
+# Rebuild the ticker from article metadata so repeated hand-added links do not
+# linger in the static fallback and the newest stories appear first.
+ticker_items=items[:9]
+ticker_links=''.join(f'<a href="{x["url"]}"'+(' class="is-active"' if i==0 else '')+'>'+escape(x['title'])+'</a>' for i,x in enumerate(ticker_items))
+s=re.sub(r'(<div class="pulse-links" data-news-ticker[^>]*>).*?</div>',lambda m:m.group(1)+ticker_links+'</div>',s,count=1,flags=re.S)
 labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi','rehberler':'Rehberler'}
 sections=[]
 used_ids=lead_ids|{x['id'] for x in feed_items}
