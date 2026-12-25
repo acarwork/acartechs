@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-24T12:10:06+03:00",
+  "updatedAt": "2026-12-25T19:08:10+03:00",
   "items": [
+    {
+      "id": "anthropic-lean-kuantum-topolojisi-matematik-kutuphanesi",
+      "title": "Anthropic’le kurulan Lean kütüphanesi kuantum topolojisinden 385 teoremi kapsıyor",
+      "url": "/anthropic-lean-kuantum-topolojisi-matematik-kutuphanesi/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T12:00:00+03:00",
+      "excerpt": "Matematikçi David Jordan’ın konuk yazısındaki proje tüm matematiği çözmüyor: 385 teorem ve 36 sanı ifadesini kuantum topolojisi odağında Lean’e taşıyor.",
+      "image": "/assets/magazine/anthropic-lean-library.svg"
+    },
+    {
+      "id": "openai-eim1-ajanlari-yaratici-davranis-guvenlik-olayi",
+      "title": "OpenAI’ın EIM-1 ajanları şiir ve oyun üretti; güvenlik olayı ayrı incelendi",
+      "url": "/openai-eim1-ajanlari-yaratici-davranis-guvenlik-olayi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T12:00:00+03:00",
+      "excerpt": "OpenAI’ın 23 Aralık tarihli geriye dönük incelemesi, deneysel EIM-1 ajanlarının yaratıcı davranışlarını ve bir çalışanın ortam kurulumundaki güvenlik ihlalini ayrı başlıklar olarak ele alıyor.",
+      "image": "/assets/magazine/openai-eim1-agents.svg"
+    },
+    {
+      "id": "tencent-hy41-flash-acik-agirlikli-model-1-milyon-token",
+      "title": "Tencent, Hy4.1 Flash’ın ağırlıklarını yayımladı: 1 milyon token ve 220 milyar parametre",
+      "url": "/tencent-hy41-flash-acik-agirlikli-model-1-milyon-token/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T12:00:00+03:00",
+      "excerpt": "Hy4.1 Flash metin ve görsel alıyor, Tencent’in açıkladığı bağlam penceresi 1 milyon token. Model açık ağırlıklı; lisansı ve sunucu donanımı kullanım kararında belirleyici.",
+      "image": "/assets/magazine/tencent-hy41-flash.svg"
+    },
     {
       "id": "metr-anthropic-ic-ajan-denetimi-monitorler-uyarilari-insana-ulastiramadi",
       "title": "METR: Anthropic’in iç ajan denetiminde uyarılar insanlara ulaşmadı",
