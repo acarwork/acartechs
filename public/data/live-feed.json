@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:44:53+03:00",
+  "updatedAt": "2026-12-25T19:50:42+03:00",
   "items": [
     {
       "id": "anthropic-lean-kuantum-topolojisi-matematik-kutuphanesi",
@@ -11,6 +11,17 @@
       "iso": "2026-12-25T12:00:00+03:00",
       "excerpt": "Matematikçi David Jordan’ın konuk yazısındaki proje tüm matematiği çözmüyor: 385 teorem ve 36 sanı ifadesini kuantum topolojisi odağında Lean’e taşıyor.",
       "image": "/assets/magazine/anthropic-lean-library.svg"
+    },
+    {
+      "id": "facebook-hesabi-nasil-dondurulur-ve-kalici-silinir",
+      "title": "Facebook hesabı nasıl dondurulur veya kalıcı olarak silinir?",
+      "url": "/facebook-hesabi-nasil-dondurulur-ve-kalici-silinir/",
+      "category": "rehberler",
+      "categoryLabel": "Rehberler",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T12:00:00+03:00",
+      "excerpt": "Facebook hesabını geçici olarak dondurma ve kalıcı silme farkı; telefondan ve bilgisayardan izlenecek Hesaplar Merkezi adımları, veri yedeği ve dikkat edilmesi gerekenler.",
+      "image": "/assets/magazine/facebook-deactivate-delete-guide.svg"
     },
     {
       "id": "hollanda-meta-akilli-gozluk-satis-yasagi-mahkeme-karari",
