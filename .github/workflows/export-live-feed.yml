@@ -6,6 +6,7 @@ on:
     paths:
       - "public/**/index.html"
       - "scripts/export_live_feed.py"
+      - "scripts/refresh_metadata.py"
       - "scripts/refresh_brand_header.py"
       - ".github/workflows/export-live-feed.yml"
   workflow_dispatch:
@@ -25,6 +26,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+
+      - name: Refresh SEO metadata and sitemap
+        run: python scripts/refresh_metadata.py
 
       - name: Refresh shared header and normalize article covers
         run: python scripts/refresh_brand_header.py
