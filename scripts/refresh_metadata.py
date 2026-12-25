@@ -43,7 +43,7 @@ for p in PUBLIC.rglob('index.html'):
  s=re.sub(r'<script type="application/ld\+json" data-magazine-site-schema>.*?</script>','',s,flags=re.S)
  s=re.sub(r'<meta name="google-adsense-account"[^>]*>','',s)
  s=s.replace('</head>','<meta name="google-adsense-account" content="ca-pub-4367344438750629"></head>')
- tags=f'<meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Acartechs"><meta property="og:type" content="{"article" if article else "website"}"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{origin+route}"><meta property="og:image" content="{escape(image,quote=True)}"><meta name="twitter:card" content="summary_large_image">'
+ tags=f'<meta property="og:locale" content="tr_TR"><meta property="og:site_name" content="Acartechs"><meta property="og:type" content="{"article" if article else "website"}"><meta property="og:title" content="{escape(title,quote=True)}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{origin+route}"><meta property="og:image" content="{escape(image,quote=True)}"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="{escape(title,quote=True)}"><meta name="twitter:description" content="{desc}"><meta name="twitter:image" content="{escape(image,quote=True)}">'
  if article:
   schema={'@context':'https://schema.org','@type':'Article','headline':article['title'],'description':article['excerpt'],'mainEntityOfPage':origin+route,'image':image,'inLanguage':'tr-TR','author':{'@type':'Organization','name':'Acartechs Editör','url':origin+'/yazar/acartechs-editor/'},'publisher':{'@type':'Organization','name':'Acartechs','url':origin}}
   if not article['image']:schema.pop('image',None)
@@ -52,7 +52,7 @@ for p in PUBLIC.rglob('index.html'):
   if reviewed:schema['dateModified']=reviewed[1]
   tags+='<script type="application/ld+json" data-magazine-schema>'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script>'
  elif route=='/':
-  schema={'@context':'https://schema.org','@type':'WebSite','name':'Acartechs','url':origin+'/','inLanguage':'tr-TR','description':desc}
+  schema={'@context':'https://schema.org','@graph':[{'@type':'WebSite','@id':origin+'/#website','name':'Acartechs','alternateName':['acartechs.com'],'url':origin+'/','inLanguage':'tr-TR','description':desc},{'@type':'Organization','@id':origin+'/#organization','name':'Acartechs','alternateName':['acartechs.com'],'url':origin+'/'}]}
   tags+='<script type="application/ld+json" data-magazine-site-schema>'+json.dumps(schema,ensure_ascii=False).replace('</','<\\/')+'</script>'
  s=s.replace('</head>',tags+'</head>');p.write_text(s,'utf-8');urls.append(origin+route)
 xml='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+''.join('  <url><loc>'+escape(u)+'</loc></url>\n' for u in sorted(set(urls)))+'</urlset>\n'
