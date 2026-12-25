@@ -38,7 +38,7 @@ lead_ids={x['id'] for x in featured}|guide_ids
 # rotating feature still get the current headlines in the normal feed.
 feed_items=items[:2]+[x for x in items if x['id'] not in lead_ids][:8]
 s=re.sub(r'<div class="feed">.*?</section>',lambda m:'<div class="feed">'+''.join(card(x) for x in feed_items)+'</div><a class="more-link" href="/haberler/">Tüm haberleri gör →</a></section>',s,count=1,flags=re.S)
-labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi'}
+labels={'yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi','rehberler':'Rehberler'}
 sections=[]
 used_ids=lead_ids|{x['id'] for x in feed_items}
 for cat,label in labels.items():

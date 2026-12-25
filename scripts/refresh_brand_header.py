@@ -5,9 +5,9 @@ import re
 from export_live_feed import parse_article
 
 PUBLIC=Path(__file__).resolve().parents[1]/'public'
-LABELS={'':'Ana Sayfa','yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi','uygulamalar':'Araçlar','marketpos':'MarketPOS'}
-ICONS=["M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9", "M12 3v18M3 12h18M5 5l14 14M5 19 19 5M8 3h8v18H8z", "M7 2h10v20H7zM10 18h4", "M3 4h18v13H3zM8 21h8M12 17v4", "m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16", "M8 3h8v5h5v8h-5v5H8v-5H3V8h5zM9 9h6v6H9z", "M7 8h10c3 0 5 11 2 11l-4-4H9l-4 4C2 19 4 8 7 8ZM7 10v4m-2-2h4m6-1h.1m3 2h.1", "M3 7h18v14H3zM3 7l3-5h5L8 7m6 0 3-5h4l-3 5", "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z", "M3 8h18v13H3zM2 8l2-5h16l2 5M8 8v13m8-13v13M2 12h20"]
-ACCENTS=['#087dd1','#7953d4','#008b83','#3472c8','#b45a20','#087d9e','#a442a9','#c24563','#277c54','#10b981']
+LABELS={'':'Ana Sayfa','yapay-zeka':'Yapay Zekâ','mobil':'Mobil','bilgisayar':'Bilgisayar','yazilim':'Yazılım','teknoloji':'Teknoloji','oyun':'Oyun','sinema-dizi':'Sinema & Dizi','rehberler':'Rehberler','uygulamalar':'Araçlar','marketpos':'MarketPOS'}
+ICONS=["M3 10 12 3l9 7M5 9v12h5v-7h4v7h5V9", "M12 3v18M3 12h18M5 5l14 14M5 19 19 5M8 3h8v18H8z", "M7 2h10v20H7zM10 18h4", "M3 4h18v13H3zM8 21h8M12 17v4", "m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16", "M8 3h8v5h5v8h-5v5H8v-5H3V8h5zM9 9h6v6H9z", "M7 8h10c3 0 5 11 2 11l-4-4H9l-4 4C2 19 4 8 7 8ZM7 10v4m-2-2h4m6-1h.1m3 2h.1", "M3 7h18v14H3zM3 7l3-5h5L8 7m6 0 3-5h4l-3 5", "M4 4h16v16H4zM8 8h8M8 12h8M8 16h5", "M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z", "M3 8h18v13H3zM2 8l2-5h16l2 5M8 8v13m8-13v13M2 12h20"]
+ACCENTS=['#087dd1','#7953d4','#008b83','#3472c8','#b45a20','#087d9e','#a442a9','#c24563','#b45a20','#277c54','#10b981']
 def nav_icon(slug):
  i=list(LABELS).index(slug)
  return f'<svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{ICONS[i]}"/></svg>'

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T19:08:10+03:00",
+  "updatedAt": "2026-12-25T19:23:01+03:00",
   "items": [
     {
       "id": "anthropic-lean-kuantum-topolojisi-matematik-kutuphanesi",
@@ -11,6 +11,17 @@
       "iso": "2026-12-25T12:00:00+03:00",
       "excerpt": "Matematikçi David Jordan’ın konuk yazısındaki proje tüm matematiği çözmüyor: 385 teorem ve 36 sanı ifadesini kuantum topolojisi odağında Lean’e taşıyor.",
       "image": "/assets/magazine/anthropic-lean-library.svg"
+    },
+    {
+      "id": "instagram-hesabi-nasil-dondurulur-ve-kalici-silinir",
+      "title": "Instagram hesabı nasıl dondurulur veya kalıcı olarak silinir?",
+      "url": "/instagram-hesabi-nasil-dondurulur-ve-kalici-silinir/",
+      "category": "rehberler",
+      "categoryLabel": "Rehberler",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T12:00:00+03:00",
+      "excerpt": "Instagram hesabına ara vermek ile hesabı kalıcı silmek arasındaki farkı, Hesaplar Merkezi adımlarını ve işlem öncesi veri yedekleme uyarılarını açıklıyoruz.",
+      "image": "/assets/magazine/instagram-deactivate-delete-guide.svg"
     },
     {
       "id": "openai-eim1-ajanlari-yaratici-davranis-guvenlik-olayi",
