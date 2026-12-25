@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T19:50:42+03:00",
+  "updatedAt": "2026-12-25T20:24:06+03:00",
   "items": [
+    {
+      "id": "roblox-abd-cocuk-guvenligi-ebeveyn-denetimi-davasi",
+      "title": "Roblox’a ABD’de çocuk güvenliği davası: Ebeveyn denetimi tartışılıyor",
+      "url": "/roblox-abd-cocuk-guvenligi-ebeveyn-denetimi-davasi/",
+      "category": "oyun",
+      "categoryLabel": "Oyun",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T20:23:25+03:00",
+      "excerpt": "FTC, Pennsylvania ve Utah Roblox ile CEO’suna çocuk güvenliği, ebeveyn denetimleri ve çocukların gizliliği konusunda dava açtı. Şirket iddiaları reddediyor; dosyada henüz mahkeme kararı yok.",
+      "image": "/assets/magazine/roblox-ftc-parental-controls.svg"
+    },
     {
       "id": "anthropic-lean-kuantum-topolojisi-matematik-kutuphanesi",
       "title": "Anthropic’le kurulan Lean kütüphanesi kuantum topolojisinden 385 teoremi kapsıyor",
