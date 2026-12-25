@@ -81,8 +81,8 @@ for p in [*PUBLIC.rglob('index.html'),PUBLIC/'404.html']:
   prefix=prefix.replace('</head>','<link rel="stylesheet" href="/assets/magazine/edition.css"></head>')
  months=['Ocak','Şubat','Mart','Nisan','Mayıs','Haziran','Temmuz','Ağustos','Eylül','Ekim','Kasım','Aralık']
  def readable_date(m):
-  year,month,day=map(int,m.group(2).split('-'))
+  year,month,day=map(int,m.group(2)[:10].split('-'))
   return m.group(1)+f'{day} {months[month-1]} {year}</time>'
- rest=re.sub(r'(<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2})"[^>]*>).*?</time>',readable_date,rest)
+ rest=re.sub(r'(<time\b[^>]*datetime="(\d{4}-\d{2}-\d{2}(?:T[^"]*)?)"[^>]*>).*?</time>',readable_date,rest)
  p.write_text(prefix+rest,'utf-8');count+=1
 print('Applied editorial header:',count,'pages')

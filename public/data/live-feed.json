@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-25T20:47:51+03:00",
+  "updatedAt": "2026-12-25T23:12:43+03:00",
   "items": [
+    {
+      "id": "samsung-bespoke-ai-spacemax-702-litre-buzdolabi",
+      "title": "Samsung, 702 litrelik Bespoke AI buzdolabını CES 2027’de gösterecek",
+      "url": "/samsung-bespoke-ai-spacemax-702-litre-buzdolabi/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-25",
+      "iso": "2026-12-25T23:10:44+03:00",
+      "excerpt": "Samsung’un SpaceMax buzdolabı 702 litre kapasite ve ayarlanabilir FlexMove raflar sunuyor. Türkiye fiyatı, satış tarihi ve enerji verileri henüz açıklanmadı.",
+      "image": "/assets/magazine/samsung-bespoke-ai-spacemax-ces-2027.jpg"
+    },
     {
       "id": "google-deepmind-yapay-zeka-ajanlari-gercek-zamanli-guvenlik-denetimi",
       "title": "Google DeepMind, yapay zekâ ajanlarına işlem öncesi güvenlik denetimi getiriyor",
