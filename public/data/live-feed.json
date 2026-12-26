@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-25T23:12:43+03:00",
+  "updatedAt": "2026-12-26T12:22:13+03:00",
   "items": [
+    {
+      "id": "iss-sogutma-pompasi-ikinci-uzay-yuruyusu-27-aralik",
+      "title": "ISS’in soğutma pompası için ikinci uzay yürüyüşü 27 Aralık’ta planlandı",
+      "url": "/iss-sogutma-pompasi-ikinci-uzay-yuruyusu-27-aralik/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-26",
+      "iso": "2026-12-26T12:00:00+03:00",
+      "excerpt": "NASA, Uluslararası Uzay İstasyonu’nun arızalı soğutma pompasını değiştirme çalışmalarının ikinci uzay yürüyüşüyle 27 Aralık’ta sürmesini planlıyor. İlk yürüyüşte sıkışan bir bağlantı aparatı için ekipler yeni işlem hazırlıyor.",
+      "image": "/assets/magazine/iss-thermal-pump-spacewalk.jpg"
+    },
+    {
+      "id": "japonya-mynaportal-basvurularinda-kisisel-veri-sizintisi-ihtimali",
+      "title": "Japonya’nın e-Devlet başvurularında veri sızıntısı ihtimali: 300 bin kayıt inceleniyor",
+      "url": "/japonya-mynaportal-basvurularinda-kisisel-veri-sizintisi-ihtimali/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-26",
+      "iso": "2026-12-26T12:00:00+03:00",
+      "excerpt": "Japonya Dijital Ajansı, Mynaportal üzerinden kullanılan bazı başvuru sistemlerine yetkisiz erişim tespit edildiğini açıkladı. Yaklaşık 300 bin başvuruyla ilişkili veriler inceleniyor; kurum kimlerin etkilendiğini henüz kesinleştirmedi.",
+      "image": "/assets/magazine/japan-mynaportal-incident-diagram.png"
+    },
     {
       "id": "samsung-bespoke-ai-spacemax-702-litre-buzdolabi",
       "title": "Samsung, 702 litrelik Bespoke AI buzdolabını CES 2027’de gösterecek",

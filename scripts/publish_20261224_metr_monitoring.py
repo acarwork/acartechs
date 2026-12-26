@@ -70,3 +70,6 @@ target = PUBLIC / SLUG
 target.mkdir(parents=True, exist_ok=True)
 (target / "index.html").write_text(head + body + footer, "utf-8")
 print("Wrote", target / "index.html")
+
+from refresh_article_cover_art import refresh_covers
+refresh_covers()

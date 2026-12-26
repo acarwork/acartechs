@@ -127,4 +127,6 @@ if sitemap.exists():
         if url not in xml:
             xml = xml.replace("</urlset>", f"  <url><loc>{url}</loc></url>\n</urlset>")
     sitemap.write_text(xml, "utf-8")
-print("Published two article pages and original covers; sitemap entries ensured.")
+from refresh_article_cover_art import refresh_covers
+refresh_covers()
+print("Published two article pages with topic-specific editorial covers; sitemap entries ensured.")
