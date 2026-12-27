@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T20:39:43+03:00",
+  "updatedAt": "2026-12-27T20:59:40+03:00",
   "items": [
+    {
+      "id": "sk-hynix-hbm4e-seri-uretime-basladi-32-gb",
+      "title": "SK hynix, 32 GB HBM4E belleğin seri üretimine başladı",
+      "url": "/sk-hynix-hbm4e-seri-uretime-basladi-32-gb/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T20:57:14+03:00",
+      "excerpt": "Şirket, sekiz katmanlı HBM4E’nin erken seri üretimini duyurdu. 16 Gbps üzeri hız ve yüzde 20’yi aşan güç verimliliği SK hynix’in kendi karşılaştırması; müşteri yeterlilik testleri sürüyor.",
+      "image": "/assets/magazine/sk-hynix-hbm4e-newsroom.png"
+    },
+    {
+      "id": "zoox-san-francisco-ucretli-surucusuz-robotaksi-izin-basvurusu",
+      "title": "Zoox, San Francisco’da ücretli sürücüsüz robotaksi için izin istedi",
+      "url": "/zoox-san-francisco-ucretli-surucusuz-robotaksi-izin-basvurusu/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T20:57:14+03:00",
+      "excerpt": "Amazon’un robotaksi şirketi, California CPUC’ye şehir genelinde ücretli sürücüsüz yolcu hizmeti için başvurdu. Başvuru henüz onay değil; itiraz ve yanıtlar için son gün 7 Ocak 2027.",
+      "image": "/assets/magazine/zoox-san-francisco-press-optimized.jpg"
+    },
     {
       "id": "android-depolama-alani-doldu-guvenli-temizleme-fotograf-yedegi",
       "title": "Android depolama alanı doldu: güvenli temizleme ve fotoğraf yedeği",
