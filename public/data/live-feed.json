@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-27T19:09:55+03:00",
+  "updatedAt": "2026-12-27T19:38:21+03:00",
   "items": [
+    {
+      "id": "github-secret-scanning-anthropic-baseten-algi-layicilari",
+      "title": "GitHub secret scanning’e Anthropic ve Baseten anahtar algılayıcıları ekledi",
+      "url": "/github-secret-scanning-anthropic-baseten-algi-layicilari/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T19:33:51+03:00",
+      "excerpt": "Yeni kapsam Anthropic OAuth bilgileri, Baseten API anahtarları ve iki hizmetin daha sırlarını içeriyor. Push protection kapsamı ile plan şartlarını ayırdık.",
+      "image": "/assets/magazine/github-secret-scanning-push-protection.jpg"
+    },
+    {
+      "id": "sam-altman-abd-yapay-zeka-denetim-kurumu-onerisi",
+      "title": "Sam Altman, ABD’de yapay zekâ denetimi için federal kurum önerdi",
+      "url": "/sam-altman-abd-yapay-zeka-denetim-kurumu-onerisi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T19:33:51+03:00",
+      "excerpt": "OpenAI CEO’su, güçlü yapay zekâ sistemleri için güvenlik eşikleri ve denetim yetkisi olan bir federal kurum istiyor. Öneri henüz yürürlükte bir düzenleme değil.",
+      "image": "/assets/magazine/sam-altman-village-global-2022.jpg"
+    },
     {
       "id": "openai-chatgpt-codex-ses-uretimi-sinirlar",
       "title": "OpenAI, ChatGPT ve Codex’e ses üretimi ekledi: sınırlar neler?",
@@ -8,7 +30,7 @@
       "category": "yapay-zeka",
       "categoryLabel": "Yapay Zekâ",
       "date": "2026-12-27",
-      "iso": "2026-12-27T21:00:00+03:00",
+      "iso": "2026-12-27T19:11:23+03:00",
       "excerpt": "ChatGPT ve Codex, metin komutlarıyla efekt, ortam sesi, enstrümantal müzik ve konuşma üretebiliyor. Erişim koşullarını, geliştirici akışını ve API ile ses düzenleme sınırlarını inceledik.",
       "image": "/assets/magazine/openai-sound-generation-mixing-console.jpg"
     },
