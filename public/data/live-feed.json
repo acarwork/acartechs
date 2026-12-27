@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T20:25:39+03:00",
+  "updatedAt": "2026-12-27T20:39:43+03:00",
   "items": [
+    {
+      "id": "android-depolama-alani-doldu-guvenli-temizleme-fotograf-yedegi",
+      "title": "Android depolama alanı doldu: güvenli temizleme ve fotoğraf yedeği",
+      "url": "/android-depolama-alani-doldu-guvenli-temizleme-fotograf-yedegi/",
+      "category": "rehberler",
+      "categoryLabel": "Rehberler",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T20:36:00+03:00",
+      "excerpt": "Android telefonda yer açarken önce neyin alanı doldurduğunu görün; önbellek ile uygulama verisini ayırın ve fotoğraf yedeğini doğrulamadan yerel kopyaları silmeyin.",
+      "image": "/assets/magazine/android-storage-phone.jpg"
+    },
     {
       "id": "e-devlet-sms-kodu-gelmiyor-sim-kart-bloke-cozumu",
       "title": "e-Devlet SMS kodu gelmiyor: SIM kart blokesi nasıl çözülür?",
