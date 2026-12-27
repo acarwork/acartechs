@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T20:10:26+03:00",
+  "updatedAt": "2026-12-27T20:25:39+03:00",
   "items": [
+    {
+      "id": "e-devlet-sms-kodu-gelmiyor-sim-kart-bloke-cozumu",
+      "title": "e-Devlet SMS kodu gelmiyor: SIM kart blokesi nasıl çözülür?",
+      "url": "/e-devlet-sms-kodu-gelmiyor-sim-kart-bloke-cozumu/",
+      "category": "rehberler",
+      "categoryLabel": "Rehberler",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T20:23:00+03:00",
+      "excerpt": "e-Devlet iki aşamalı girişinde SMS kodu gelmiyorsa resmî kontrol adımları, yedek kod kullanımı ve SIM kart blokesi için doğrulama yolları.",
+      "image": "/assets/magazine/edevlet-sms-kodu-telefon.jpg"
+    },
     {
       "id": "uyap-vatandas-giris-ve-dosya-gorunmeme-sorunlari",
       "title": "UYAP Vatandaş’a giriş ve dosya görünmeme sorunları nasıl çözülür?",
