@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T19:38:21+03:00",
+  "updatedAt": "2026-12-27T19:56:51+03:00",
   "items": [
+    {
+      "id": "ikinci-el-telefon-alirken-odeme-oncesi-kontrol-listesi",
+      "title": "İkinci el telefon alırken kontrol listesi: iPhone ve Android",
+      "url": "/ikinci-el-telefon-alirken-odeme-oncesi-kontrol-listesi/",
+      "category": "rehberler",
+      "categoryLabel": "Rehberler",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T19:56:27+03:00",
+      "excerpt": "İkinci el telefon almadan önce hesap kilidini, ekranı, kamerayı, bağlantıyı ve pil bilgilerini satıcının yanında nasıl kontrol edeceğinizi anlatan pratik liste.",
+      "image": "/assets/magazine/used-phone-checking-commons.jpg"
+    },
     {
       "id": "github-secret-scanning-anthropic-baseten-algi-layicilari",
       "title": "GitHub secret scanning’e Anthropic ve Baseten anahtar algılayıcıları ekledi",
