@@ -258,7 +258,7 @@ def parse_article(path: Path) -> dict | None:
     # commonly put style/size attributes between class and src.
     image = ""
     cover_tag = re.search(
-        r'<img\b(?=[^>]*\bclass=["\'][^"\']*\barticle-cover\b[^"\']*["\'])[^>]*>',
+        r'<img\b(?=[^>]*\bclass=["\'][^"\']*\barticle-cover\b(?!-backdrop)[^"\']*["\'])[^>]*>',
         html,
         re.I,
     )

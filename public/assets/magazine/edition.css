@@ -243,4 +243,5 @@
 .article-visual .article-cover-frame>.article-cover-backdrop{filter:blur(18px) brightness(.68);transform:scale(1.07)}
 .article-visual .article-cover-frame>.article-cover{z-index:1;object-fit:contain;border-radius:8px;background:transparent}
 .article-visual figcaption{margin-top:8px}
+.photo img[src$="instagram-accounts-center-meta.png"],.photo img[src$="tencent-hy41-benchmark.png"],.photo img[src$="metr-round1-monitoring.png"]{object-fit:contain;background:#fff}
 @media(max-width:760px){.article-visual .article-cover-frame{aspect-ratio:4/3}}

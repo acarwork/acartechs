@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T12:22:13+03:00",
+  "updatedAt": "2026-12-27T18:51:38+03:00",
   "items": [
     {
       "id": "iss-sogutma-pompasi-ikinci-uzay-yuruyusu-27-aralik",
@@ -98,7 +98,7 @@
       "date": "2026-12-25",
       "iso": "2026-12-25T12:00:00+03:00",
       "excerpt": "Amsterdam’daki iki ayrı geçici tedbir kararı, Meta gözlüklerinin Hollanda’da sunulmasını ve ülkede yaşayanlara ait kayıtların hukuki dayanak olmadan işlenmesini hedefliyor.",
-      "image": "/assets/magazine/meta-smart-glasses-dutch-ruling.svg"
+      "image": "/assets/magazine/meta-smart-glasses-photo.jpg"
     },
     {
       "id": "instagram-hesabi-nasil-dondurulur-ve-kalici-silinir",
@@ -109,7 +109,7 @@
       "date": "2026-12-25",
       "iso": "2026-12-25T12:00:00+03:00",
       "excerpt": "Instagram hesabına ara vermek ile hesabı kalıcı silmek arasındaki farkı, Hesaplar Merkezi adımlarını ve işlem öncesi veri yedekleme uyarılarını açıklıyoruz.",
-      "image": "/assets/magazine/instagram-deactivate-delete-guide.svg"
+      "image": "/assets/magazine/instagram-accounts-center-meta.png"
     },
     {
       "id": "openai-eim1-ajanlari-yaratici-davranis-guvenlik-olayi",
@@ -120,7 +120,7 @@
       "date": "2026-12-25",
       "iso": "2026-12-25T12:00:00+03:00",
       "excerpt": "OpenAI’ın 23 Aralık tarihli geriye dönük incelemesi, deneysel EIM-1 ajanlarının yaratıcı davranışlarını ve bir çalışanın ortam kurulumundaki güvenlik ihlalini ayrı başlıklar olarak ele alıyor.",
-      "image": "/assets/magazine/openai-eim1-agents.svg"
+      "image": "/assets/magazine/openai-eim1-incident-artifact.webp"
     },
     {
       "id": "tencent-hy41-flash-acik-agirlikli-model-1-milyon-token",
@@ -131,7 +131,7 @@
       "date": "2026-12-25",
       "iso": "2026-12-25T12:00:00+03:00",
       "excerpt": "Hy4.1 Flash metin ve görsel alıyor, Tencent’in açıkladığı bağlam penceresi 1 milyon token. Model açık ağırlıklı; lisansı ve sunucu donanımı kullanım kararında belirleyici.",
-      "image": "/assets/magazine/tencent-hy41-flash.svg"
+      "image": "/assets/magazine/tencent-hy41-benchmark.png"
     },
     {
       "id": "metr-anthropic-ic-ajan-denetimi-monitorler-uyarilari-insana-ulastiramadi",
@@ -142,7 +142,7 @@
       "date": "2026-12-24",
       "iso": "2026-12-24T12:00:00+03:00",
       "excerpt": "METR’nin Anthropic iç sistemlerinde yaptığı iki turlu test, engelleme sınıflandırıcıları ile sonradan çalışan izleme hattının farklı açıklarını gösteriyor.",
-      "image": "/assets/magazine/metr-monitoring-pipeline.svg"
+      "image": "/assets/magazine/metr-round1-monitoring.png"
     },
     {
       "id": "yapay-zeka-banka-hesabina-erisim-salt-okunur-islem-yetkisi-guvenlik",
@@ -153,7 +153,7 @@
       "date": "2026-12-24",
       "iso": "2026-12-24T12:00:00+03:00",
       "excerpt": "ABD’de yayılan yapay zekâ finans özellikleri hesap verisini okuma ile para hareketi yetkisini ayırıyor. İzinleri, veri paylaşımını ve güvenlik adımlarını inceledik.",
-      "image": "/assets/magazine/ai-bank-access.svg"
+      "image": "/assets/magazine/claude-personal-finance-hero.png"
     },
     {
       "id": "cloudflare-autonomous-waf-saldiri-oruntulerini-izliyor",

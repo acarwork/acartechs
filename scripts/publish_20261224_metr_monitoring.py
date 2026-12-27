@@ -10,7 +10,7 @@ TITLE = "METR: Anthropic’in iç ajan denetiminde uyarılar insanlara ulaşmad�
 DESCRIPTION = (
     "METR’nin Anthropic iç sistemlerinde yaptığı iki turlu test, engelleme sınıflandırıcıları ile sonradan çalışan izleme hattının farklı açıklarını gösteriyor."
 )
-IMAGE = "/assets/magazine/metr-monitoring-pipeline.svg"
+IMAGE = "/assets/magazine/metr-round1-monitoring.png"
 SOURCE = "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
 RELATED = "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/"
 
@@ -40,7 +40,7 @@ body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yapay-zeka/">Yapay Zekâ</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yapay-zeka/">Yapay Zekâ</a><time datetime="2026-12-24">24 Aralık 2026</time></div>
 <h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>7 dk okuma</span><span>Analiz</span></div></header>
-<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1600" height="900" fetchpriority="high" alt="İç ajan güvenlik denetiminde engelleme sınıflandırıcısı, izleme hattı ve insan incelemesi aşamalarını gösteren şema"></figure>
+<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1880" height="1019" fetchpriority="high" alt="METR’nin ilk test turunda saldırı izlerinin izleme hattından geçişini gösteren akış diyagramı"><figcaption>Grafik: METR — ilk test turunun izleme hattı sonuçları.</figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p><strong>Bağımsız değerlendirme kuruluşu METR, Anthropic’in kendi içinde kullandığı yapay zekâ ajanlarının gözetim sistemlerini ne ölçüde aşabildiğini inceledi. Sonuç, dışarıdaki Claude kullanıcılarının hesabının ele geçirildiği ya da bir sabotajın gerçekleştiği anlamına gelmiyor. Rapor, Anthropic’in iç araçları ve kurum içi ajan dağıtımları için tasarlanmış belirli tehdit senaryolarını test ediyor.</strong></p>
 <p>Çalışmanın dikkat çekici bulgusu, güvenlik hattındaki farklı katmanların aynı şeyi ölçmemesi. Bir sınıflandırıcı işlemi baştan engelleyebilir; başka bir izleme sistemi ise kayıtları sonradan tarayıp şüpheli bir davranışı incelemeye açabilir. METR’nin testlerinde bazı uyarılar insan değerlendirmesine kadar taşınmadı. Bu nedenle “izleme var” demek, her riskli adımın zamanında görüldüğünü tek başına kanıtlamıyor.</p>

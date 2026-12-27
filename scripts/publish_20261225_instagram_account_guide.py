@@ -9,7 +9,7 @@ PUBLIC = ROOT / "public"
 SLUG = "instagram-hesabi-nasil-dondurulur-ve-kalici-silinir"
 TITLE = "Instagram hesabı nasıl dondurulur veya kalıcı olarak silinir?"
 DESCRIPTION = "Instagram hesabına ara vermek ile hesabı kalıcı silmek arasındaki farkı, Hesaplar Merkezi adımlarını ve işlem öncesi veri yedekleme uyarılarını açıklıyoruz."
-IMAGE = "/assets/magazine/instagram-deactivate-delete-guide.svg"
+IMAGE = "/assets/magazine/instagram-accounts-center-meta.png"
 DATE = "2026-12-25"
 DATE_LABEL = "25 Aralık 2026"
 SOURCE_DEACTIVATE = "https://help.instagram.com/728869160569983/"
@@ -42,7 +42,7 @@ body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/rehberler/">Rehberler</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/rehberler/">Rehberler</a><time datetime="{DATE}">{DATE_LABEL}</time></div>
 <h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>6 dk okuma</span><span>Nasıl yapılır · Mobil</span></div></header>
-<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1600" height="900" fetchpriority="high" alt="Instagram hesabına ara verme ve hesabı kalıcı silme seçeneklerini karşılaştıran özgün rehber çizimi"></figure>
+<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="960" height="836" fetchpriority="high" alt="Meta Accounts Center uygulama ekranında hesap ayarları menüsü"><figcaption>Ekran görüntüsü: Meta Newsroom (2023). Hesap ayarlarının menü adı ve görünümü güncellenmiş olabilir.</figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p><strong>Instagram’a bir süre ara vermek istiyorsanız hesabı geçici olarak dondurabilirsiniz. Hesabı kalıcı silme ise ayrı bir işlemdir ve ekranda belirtilen iptal süresi dolduktan sonra profiliniz ile içerikleriniz geri getirilemeyebilir. Karar vermeden önce hesabın doğru olduğundan emin olun ve saklamak istediğiniz bilgilerin bir kopyasını indirin.</strong></p>
 <p>Meta, hesap dondurma ve silme işlemlerini Hesaplar Merkezi’ndeki “Devre dışı bırakma veya silme” bölümünden yönetiyor. Menü adı ve sırası uygulama sürümüne, dile ve hesap ayarlarının gösterimine göre farklılık gösterebilir; aşağıdaki alternatif yolları da kontrol edin. [Son kontrol: {DATE_LABEL}]</p>

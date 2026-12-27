@@ -10,7 +10,7 @@ TITLE = "Yapay zekâ banka hesabına erişince neyi görebilir, neyi yapabilir?"
 DESCRIPTION = (
     "ABD’de yayılan yapay zekâ finans özellikleri hesap verisini okuma ile para hareketi yetkisini ayırıyor. İzinleri, veri paylaşımını ve güvenlik adımlarını inceledik."
 )
-IMAGE = "/assets/magazine/ai-bank-access.svg"
+IMAGE = "/assets/magazine/claude-personal-finance-hero.png"
 AP = "https://apnews.com/article/ai-agents-personal-finance-privacy-security-safety-63f72f88299f32a39278ca4db9e6df96"
 CLAUDE = "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude"
 BOA = "https://web.bankofamerica.com/en/security/library/agentic-ai"
@@ -42,7 +42,7 @@ body = f'''<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/yapay-zeka/">Yapay Zekâ</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/yapay-zeka/">Yapay Zekâ</a><time datetime="2026-12-24">24 Aralık 2026</time></div>
 <h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>7 dk okuma</span><span>Haber</span></div></header>
-<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1600" height="900" fetchpriority="high" alt="Banka hesabında salt okunur veri izni ile para transferi yetkisinin farklı güvenlik düzeyleri olduğunu gösteren şema"></figure>
+<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="3168" height="1782" fetchpriority="high" alt="Claude Personal Finance beta arayüzünde kişisel finans soruları"><figcaption>Ekran görüntüsü: Claude / Anthropic. Özellik, kaynağın yayımlandığı tarihte ABD’de beta olarak sunuluyordu.</figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p><strong>Yapay zekâ şirketleri sohbet botlarını banka ve kişisel finans verilerine bağlamaya başladı. Bu bağlantı, uygulamaya göre yalnızca bakiye ve harcamaları analiz etme izni verebilir ya da gerçek işlemlere kadar uzanabilir. Aynı ekranda “hesabı bağla” seçeneğinin görünmesi, iki yetki türünün aynı olduğu anlamına gelmiyor.</strong></p>
 <p>Associated Press’in 24 Aralık tarihli haberine göre bazı finans kurumları, müşterilerin yapay zekâ ajanlarına hesap erişimi vermesiyle doğabilecek sorumlulukları sözleşmelerinde ayrıca açıklamaya başladı. Bu, her bankada geçerli tek bir kural olduğu anlamına gelmiyor; sözleşme ve hukuki sonuçlar ülkeye, hesaba ve hizmete göre değişebilir. Anthropic’in Claude kişisel finans özelliği ile Gemini tarafındaki Plaid bağlantıları da şu an ABD’de sunulan örnekler. Türkiye’de aynı özelliklerin kullanılabilir olduğunu varsaymamak gerekiyor.</p>

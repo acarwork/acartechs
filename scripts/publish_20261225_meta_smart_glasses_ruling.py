@@ -9,7 +9,7 @@ PUBLIC = ROOT / "public"
 SLUG = "hollanda-meta-akilli-gozluk-satis-yasagi-mahkeme-karari"
 TITLE = "Amsterdam mahkemesinden Meta gözlüklerine geçici satış yasağı"
 DESCRIPTION = "Amsterdam’daki iki ayrı geçici tedbir kararı, Meta gözlüklerinin Hollanda’da sunulmasını ve ülkede yaşayanlara ait kayıtların hukuki dayanak olmadan işlenmesini hedefliyor."
-IMAGE = "/assets/magazine/meta-smart-glasses-dutch-ruling.svg"
+IMAGE = "/assets/magazine/meta-smart-glasses-photo.jpg"
 DATE = "2026-12-25"
 DATE_LABEL = "25 Aralık 2026"
 COURT = "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2026/12/verkoop-meta-bril-in-nederland-verboden"
@@ -44,7 +44,7 @@ body = f"""<main tabindex="-1" id="main"><div class="wrap">
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/teknoloji/">Teknoloji</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/teknoloji/">Teknoloji</a><time datetime="{DATE}">{DATE_LABEL}</time></div>
 <h1>{escape(TITLE)}</h1><p>{escape(DESCRIPTION)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">Acartechs Editör</a><span>6 dk okuma</span><span>Haber · Gizlilik</span></div></header>
-<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1600" height="900" fetchpriority="high" alt="Kamera ve kayıt ışığı bulunan akıllı gözlüğü, mahremiyet ve veri işleme simgeleriyle gösteren özgün Acartechs çizimi"></figure>
+<figure class="article-visual"><img class="article-cover" src="{IMAGE}" width="1200" height="675" fetchpriority="high" alt="Ray-Ban Meta akıllı gözlüklerini takan üç kişi"><figcaption>Fotoğraf: Meta Newsroom</figcaption></figure>
 <div class="article-layout"><div class="article-text">
 <p><strong>Amsterdam’daki mahkeme, 24 Aralık’ta iki ayrı geçici tedbir kararında Meta akıllı gözlüklerinin Hollanda’da halka sunulmasını yasakladı ve Hollanda’da yaşayan kişilere ait kayıtların hukuki dayanak olmadan işlenmesine sınır koydu. Kararlar, gizli kayıt riski ile görüntü ve ses verisinin kullanımı üzerine. Bu, Avrupa genelinde verilmiş nihai bir yasak değil.</strong></p>
 <p>Dosyalardan biri Offlimits ve Firewall kuruluşlarının, diğeri Consumentenbond’un başvurusuyla açıldı. İlk karar, gözlüğün Hollanda’da sunulmasını ve kişisel verilerin işlenmesini; ikinci karar ise Meta Ireland’ın kayıtları geçerli hukuki dayanak olmadan işlemesini ele alıyor. Bu nedenle tarihleri ve para cezası tavanlarını tek bir hüküm gibi toplamak yanıltıcı olabilir.</p>

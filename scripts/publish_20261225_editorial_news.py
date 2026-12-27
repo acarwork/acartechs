@@ -17,8 +17,10 @@ ARTICLES = [
         "category": "yapay-zeka", "category_label": "Yapay Zekâ",
         "title": "OpenAI’ın EIM-1 ajanları şiir ve oyun üretti; güvenlik olayı ayrı incelendi",
         "description": "OpenAI’ın 23 Aralık tarihli geriye dönük incelemesi, deneysel EIM-1 ajanlarının yaratıcı davranışlarını ve bir çalışanın ortam kurulumundaki güvenlik ihlalini ayrı başlıklar olarak ele alıyor.",
-        "image": "/assets/magazine/openai-eim1-agents.svg",
-        "alt": "Bir teknik görev panosundan şiir, müzik ve oyun üretimine uzanan EIM-1 ajan oturumunu temsil eden özgün çizim",
+        "image": "/assets/magazine/openai-eim1-incident-artifact.webp",
+        "image_width": 1000, "image_height": 642,
+        "alt": "OpenAI’ın EIM-1 raporunda paylaşılan sanal oyun sahnesinde uçan turna kuşu ve karakterler",
+        "caption": "Görsel: OpenAI — EIM-1 ajan oturumunda oluşturulan sanal oyun sahnesi.",
         "sources": [
             ("OpenAI — A sonnet for another machine: A report of surprising agent behavior in EIM-1", "https://openai.com/index/surprising-agent-behavior-in-eim1/"),
             ("OpenAI — Internal model security incident report", "https://openai.com/safety/misalignment-reports/"),
@@ -43,8 +45,10 @@ ARTICLES = [
         "category": "yapay-zeka", "category_label": "Yapay Zekâ",
         "title": "Tencent, Hy4.1 Flash’ın ağırlıklarını yayımladı: 1 milyon token ve 220 milyar parametre",
         "description": "Hy4.1 Flash metin ve görsel alıyor, Tencent’in açıkladığı bağlam penceresi 1 milyon token. Model açık ağırlıklı; lisansı ve sunucu donanımı kullanım kararında belirleyici.",
-        "image": "/assets/magazine/tencent-hy41-flash.svg",
-        "alt": "Açık ağırlıklı Hy4.1 Flash modelinin uzun bağlam, görsel girdi ve sunucu gereksinimlerini anlatan özgün teknik çizim",
+        "image": "/assets/magazine/tencent-hy41-benchmark.png",
+        "image_width": 3072, "image_height": 2040,
+        "alt": "Tencent’in Hy4.1 Flash için yayımladığı WorkIndex 2.0 performans ve görev maliyeti grafiği",
+        "caption": "Grafik: Tencent Hunyuan model kartı — WorkIndex 2.0 kıyaslaması; şirketin kendi ölçümü.",
         "sources": [
             ("Tencent Hunyuan — Hy4.1 Flash model kartı ve teknik belgeleri", "https://github.com/Tencent-Hunyuan/Hy4.1-flash"),
             ("Tencent Hunyuan — Hugging Face model ağırlıkları", "https://huggingface.co/tencent/Hy4.1-flash"),
@@ -115,7 +119,8 @@ footer = home[home.index("<footer"):]
 
 for item in ARTICLES:
     slug, title, description, image = item["slug"], item["title"], item["description"], item["image"]
-    (ASSETS / Path(image).name).write_text(cover_svg(item), "utf-8")
+    if Path(image).suffix.lower() == ".svg":
+        (ASSETS / Path(image).name).write_text(cover_svg(item), "utf-8")
     head = head_template
     replacements = {
         r"<title>.*?</title>": f"<title>{escape(title)} · Acartechs</title>",
@@ -144,7 +149,7 @@ for item in ARTICLES:
 <nav class="breadcrumb" aria-label="Konum"><a href="/">Ana sayfa</a> / <a href="/{item['category']}/">{escape(item['category_label'])}</a></nav>
 <article><header class="article-intro"><div class="meta"><a class="category" href="/{item['category']}/">{escape(item['category_label'])}</a><time datetime="{DATE}">{DATE_LABEL}</time></div>
 <h1>{escape(title)}</h1><p>{escape(description)}</p><div class="meta"><a rel="author" href="/yazar/acartechs-editor/">{EDITOR}</a><span>7 dk okuma</span><span>Haber</span></div></header>
-<figure class="article-visual"><img class="article-cover" src="{image}" width="1600" height="900" fetchpriority="high" alt="{escape(item['alt'], quote=True)}"></figure>
+<figure class="article-visual"><img class="article-cover" src="{image}" width="{item.get('image_width', 1600)}" height="{item.get('image_height', 900)}" fetchpriority="high" alt="{escape(item['alt'], quote=True)}"><figcaption>{escape(item.get('caption', ''))}</figcaption></figure>
 <div class="article-layout"><div class="article-text">{item['body']}
 <section class="source-note"><h2>Kaynaklar</h2><ul>{source_links}</ul></section>
 </div><aside><section class="side-panel"><h2>Bu yazıda</h2><a class="side-link" href="#two-threads">{('İki ayrı bulgu' if slug.startswith('openai') else 'Modelin kapsamı' if slug.startswith('tencent') else 'Tanımlar ve ispat')}</a><a class="side-link" href="#what-report-says">{('Şirket incelemesinin sonucu' if slug.startswith('openai') else 'Benchmark sınırları' if slug.startswith('tencent') else 'Ajanlar ve matematikçiler')}</a><a class="side-link" href="#practical-lesson">{('Ekipler için ders' if slug.startswith('openai') else 'Kimler için anlamlı?' if slug.startswith('tencent') else 'Kapsam ve açıklama')}</a><a class="side-link" href="#limits">Bulguların sınırları</a></section><section class="side-panel"><h2>Keşfet</h2><a class="side-link" href="/yapay-zeka/">Yapay zekâ haberleri →</a><a class="side-link" href="/haberler/">Haber arşivi →</a></section></aside></div></article></div></main>'''
