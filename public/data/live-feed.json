@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-27T18:51:38+03:00",
+  "updatedAt": "2026-12-27T19:09:55+03:00",
   "items": [
+    {
+      "id": "openai-chatgpt-codex-ses-uretimi-sinirlar",
+      "title": "OpenAI, ChatGPT ve Codex’e ses üretimi ekledi: sınırlar neler?",
+      "url": "/openai-chatgpt-codex-ses-uretimi-sinirlar/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-27",
+      "iso": "2026-12-27T21:00:00+03:00",
+      "excerpt": "ChatGPT ve Codex, metin komutlarıyla efekt, ortam sesi, enstrümantal müzik ve konuşma üretebiliyor. Erişim koşullarını, geliştirici akışını ve API ile ses düzenleme sınırlarını inceledik.",
+      "image": "/assets/magazine/openai-sound-generation-mixing-console.jpg"
+    },
     {
       "id": "iss-sogutma-pompasi-ikinci-uzay-yuruyusu-27-aralik",
       "title": "ISS’in soğutma pompası için ikinci uzay yürüyüşü 27 Aralık’ta planlandı",
