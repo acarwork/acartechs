@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-27T20:59:40+03:00",
+  "updatedAt": "2026-12-28T17:54:07+03:00",
   "items": [
+    {
+      "id": "singapur-ai-destekli-siber-saldirilar-artex-uyarisi",
+      "title": "Singapur, veri ihlallerinde ARTEX dâhil yapay zekâ araçlarının kullanıldığını açıkladı",
+      "url": "/singapur-ai-destekli-siber-saldirilar-artex-uyarisi/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T17:40:00+03:00",
+      "excerpt": "Singapur polisi ve CSA, son kurum saldırılarında agentic offensive framework’lerin kullanıldığını bildirdi. Açıklama mağdur isimleri veya olay sayısı vermiyor; MFA, açık sistemleri azaltma ve sızan anahtarları yenileme öneriyor.",
+      "image": "/assets/magazine/cyberport-network-operations-centre.jpg"
+    },
+    {
+      "id": "google-gemini-sifreleme-kriptoanaliz-korumalari",
+      "title": "Google, Gemini’nin kriptografi saldırılarında kullanımına yeni sınırlar getiriyor",
+      "url": "/google-gemini-sifreleme-kriptoanaliz-korumalari/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T17:39:00+03:00",
+      "excerpt": "DeepMind, Gemini Carbon ve Neon’da kriptografiyi zayıflatmaya yönelik istekleri sınırlayan korumaları dağıtmaya başladı. Şirket, savunma amaçlı güvenlik çalışmaları ve eğitim kullanımının devam edeceğini söylüyor.",
+      "image": "/assets/magazine/gemini-cryptanalysis-google-deepmind.jpg"
+    },
+    {
+      "id": "samsung-display-1100hz-qd-oled-ces-2027",
+      "title": "Samsung Display, CES 2027’de 1.100 Hz QD-OLED paneli gösterecek",
+      "url": "/samsung-display-1100hz-qd-oled-ces-2027/",
+      "category": "bilgisayar",
+      "categoryLabel": "Bilgisayar",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T17:38:00+03:00",
+      "excerpt": "27 inç panel yüksek çözünürlük modunda 600 Hz, hız modunda 1.100 Hz sunacak. Bu, fuarda tanıtılacak panel duyurusu; satış tarihi, fiyat ve nihai monitör özellikleri açıklanmış değil.",
+      "image": "/assets/magazine/samsung-display-ces-1100hz-qd-oled.jpg"
+    },
     {
       "id": "sk-hynix-hbm4e-seri-uretime-basladi-32-gb",
       "title": "SK hynix, 32 GB HBM4E belleğin seri üretimine başladı",
