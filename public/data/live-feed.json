@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-28T18:16:03+03:00",
+  "updatedAt": "2026-12-28T18:27:36+03:00",
   "items": [
+    {
+      "id": "nothing-phone-4c-hindistanda-tanitildi",
+      "title": "Nothing Phone (4c) tanıtıldı: 120 Hz LCD, 4 GB RAM ve microSD desteği",
+      "url": "/nothing-phone-4c-hindistanda-tanitildi/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T18:27:00+03:00",
+      "excerpt": "Nothing’in Hindistan’da tanıttığı Phone (4c), HD+ LCD ve 4 GB RAM ile daha erişilebilir bir segmente giriyor. 3,5 mm kulaklık girişi ve microSD desteği de sunuyor; Türkiye satışı açıklanmadı.",
+      "image": "/assets/magazine/nothing-phone-4c-official.jpg"
+    },
     {
       "id": "cin-yapay-zeka-yasa-taslagi-ilk-inceleme-81-madde",
       "title": "Çin’in yapay zekâ yasa taslağı ilk incelemeye sunuldu: 81 madde, 6 bölüm",
