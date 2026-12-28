@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-28T17:54:07+03:00",
+  "updatedAt": "2026-12-28T18:16:03+03:00",
   "items": [
+    {
+      "id": "cin-yapay-zeka-yasa-taslagi-ilk-inceleme-81-madde",
+      "title": "Çin’in yapay zekâ yasa taslağı ilk incelemeye sunuldu: 81 madde, 6 bölüm",
+      "url": "/cin-yapay-zeka-yasa-taslagi-ilk-inceleme-81-madde/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T18:03:00+03:00",
+      "excerpt": "Çin’in Ulusal Halk Kongresi Daimî Komitesi, 28 Aralık’ta yapay zekâ alanına yönelik kapsamlı yasa taslağını ilk incelemeye aldı. Taslak henüz kabul edilmiş ya da yürürlüğe girmiş bir yasa değil.",
+      "image": "/assets/magazine/china-great-hall-people-cc-by-4.jpg"
+    },
+    {
+      "id": "singapur-megaspeed-sunucu-sorusturmasi-mufettis-atandi",
+      "title": "Singapur, Megaspeed ve bağlantılı üç şirketi incelemek için müfettiş atadı",
+      "url": "/singapur-megaspeed-sunucu-sorusturmasi-mufettis-atandi/",
+      "category": "bilgisayar",
+      "categoryLabel": "Bilgisayar",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T18:03:00+03:00",
+      "excerpt": "Singapur Maliye Bakanlığı, sunucu alımlarındaki olası yanlış beyanlar ve bağlantılı faaliyetler üzerine dört şirketin işlerini incelemek üzere yasal yetkili müfettiş görevlendirdi. Atama, suçluluk kararı değil.",
+      "image": "/assets/magazine/nvidia-gpu-cluster-cc-by-2.jpg"
+    },
     {
       "id": "singapur-ai-destekli-siber-saldirilar-artex-uyarisi",
       "title": "Singapur, veri ihlallerinde ARTEX dâhil yapay zekâ araçlarının kullanıldığını açıkladı",
