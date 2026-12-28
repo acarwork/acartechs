@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T18:50:43+03:00",
+  "updatedAt": "2026-12-28T19:49:13+03:00",
   "items": [
     {
       "id": "oppo-pad-6-kuresel-ozellikler-opd2620-tayland-on-siparis",
@@ -22,6 +22,61 @@
       "iso": "2026-12-28T20:10:00+03:00",
       "excerpt": "TCL’in 11 inç NXTPAPER tableti 31 Aralık’ta Güney Kore’de satışa çıkacak. 90 Hz ekran ve 426 gramlık gövde okuma ile taşınabilirliği öne çıkarırken T-Pen 2 ayrı satılıyor.",
       "image": "/assets/magazine/tcl-tab-a1-nxtpaper-official.jpg"
+    },
+    {
+      "id": "whatsapp-uc-uca-sifrelemede-kuantum-sonrasi-koruma",
+      "title": "WhatsApp, bire bir sohbetlerde kuantum sonrası korumayı dağıtmaya başladı",
+      "url": "/whatsapp-uc-uca-sifrelemede-kuantum-sonrasi-koruma/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T19:46:00+03:00",
+      "excerpt": "Meta, WhatsApp’ın uçtan uca şifrelemesine hibrit kuantum sonrası koruma eklemeye başladı. İlk kapsam mobil ve web’de bire bir mesajlar; diğer yüzeyler için 2027’nin ilk yarısı hedefleniyor.",
+      "image": "/assets/magazine/whatsapp-pqc-meta.png"
+    },
+    {
+      "id": "guney-kore-agentic-ai-kisisel-veri-rehberi",
+      "title": "Güney Kore, yapay zekâ ajanlarında kişisel veri için dört temel ilke yayımladı",
+      "url": "/guney-kore-agentic-ai-kisisel-veri-rehberi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T19:45:00+03:00",
+      "excerpt": "Kore Kişisel Bilgileri Koruma Komisyonu’nun yeni rehberi sorumluluk, en az veri ve yetki, hukuki dayanak ile kullanıcı kontrolüne odaklanıyor. Metin Türkiye’deki KVKK için yeni bir kural değil.",
+      "image": "/assets/magazine/pipc-agentic-ai-privacy-guide-cover.png"
+    },
+    {
+      "id": "foxconn-fih-ces-2027-arac-bilgisayar-mimarisi",
+      "title": "Foxconn’un FIH birimi CES 2027’de araç bilgisayarı ve bağlantı mimarisini gösterecek",
+      "url": "/foxconn-fih-ces-2027-arac-bilgisayar-mimarisi/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T19:44:00+03:00",
+      "excerpt": "FIH, kokpit, L2 sürüş destekleri ve gövde işlevlerini tek hesaplama platformunda birleştiren EPC demosu ile çok modemli TCU’yu sergileyecek. Bu bir fuar gösterimi; üretim aracı veya L4 otonomi kanıtı değil.",
+      "image": "/assets/magazine/fih-automotive-platform.png"
+    },
+    {
+      "id": "android-transitive-pairing-ucak-eglence-bluetooth",
+      "title": "Android telefonu, uçak ekranına kişisel Bluetooth kulaklık bağlamaya aracılık edebilecek",
+      "url": "/android-transitive-pairing-ucak-eglence-bluetooth/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T19:43:00+03:00",
+      "excerpt": "Google Play services v26.50 notlarında Transitive Pairing özelliğini duyurdu. Amaç kişisel Bluetooth kulaklıkları uçak içi eğlence sistemlerine bağlamak; havayolu, uçak ve kulaklık uyumluluğuna dair liste paylaşılmadı.",
+      "image": "/assets/magazine/google-transitive-pairing-westjet.jpg"
+    },
+    {
+      "id": "google-play-uygulama-bellek-esikleri-subat-2027",
+      "title": "Google Play’de uygulama belleği ve DEX optimizasyonu için son tarih 15 Şubat",
+      "url": "/google-play-uygulama-bellek-esikleri-subat-2027/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-28",
+      "iso": "2026-12-28T19:42:00+03:00",
+      "excerpt": "Play, uygulama belleği, bitmap kullanımı ve büyük DEX paketleri için eşikler açıklıyor. 15 Şubat 2027’den sonra görünürlük veya yayınlama kısıtları uygulanabilir; geliştiriciler Android vitals ve App Bundle Explorer’dan kontrol edebilir.",
+      "image": "/assets/magazine/google-play-memory-policy.jpg"
     },
     {
       "id": "nothing-phone-4c-hindistanda-tanitildi",
