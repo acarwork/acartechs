@@ -117,6 +117,9 @@ const DYNAMIC_HEAD = `
 .acartechs-news-feed article:hover a,.acartechs-trending-list a:hover{transform:translateY(-2px)}
 .acartechs-fresh-pill{display:none!important}
 .acartechs-topbar,.acartechs-nav,.acartechs-nav-list,.acartechs-nav-list>.menu-item{position:relative;z-index:40}
+.nav{box-sizing:border-box;justify-content:center;gap:8px 14px;flex-wrap:wrap;min-width:0;overflow:visible}
+.nav a{flex:0 0 auto}
+@media(max-width:640px){.nav{justify-content:flex-start;gap:6px 10px}}
 .acartechs-nav-list .sub-menu{position:absolute;z-index:60!important}
 .acartechs-login-modal,.acartechs-modal-card{z-index:10050!important}
 .acartechs-arcade-banner,.acartechs-arcade-thumb,.acartechs-arcade-banner-cta{position:relative;z-index:8}

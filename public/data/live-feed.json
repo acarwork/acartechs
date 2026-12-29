@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-29T19:19:52+03:00",
+  "updatedAt": "2026-12-29T20:00:59+03:00",
   "items": [
+    {
+      "id": "openssh-10-7-yayimlandi-guvenlik-duzeltmeleri-degisiklikler",
+      "title": "OpenSSH 10.7 yayımlandı: güvenlik düzeltmeleri ve yaklaşan değişiklikler",
+      "url": "/openssh-10-7-yayimlandi-guvenlik-duzeltmeleri-degisiklikler/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-30",
+      "iso": "2026-12-30T12:05:00+03:00",
+      "excerpt": "OpenSSH 10.7, güvenlik etkisi bulunan düzeltmeler ve yeni anahtar türü içeriyor. Sürüm notları ayrıca sıkıştırma ile scp -R için gelecek değişiklikleri önceden bildiriyor.",
+      "image": "/assets/magazine/openssh-terminal-thinkpad-cc-by.jpg"
+    },
+    {
+      "id": "codex-cloud-iphone-ipad-etkilesimli-onizleme",
+      "title": "Codex Cloud, iPhone ve iPad uygulamalarına tarayıcıda etkileşimli önizleme ekledi",
+      "url": "/codex-cloud-iphone-ipad-etkilesimli-onizleme/",
+      "category": "yazilim",
+      "categoryLabel": "Yazılım",
+      "date": "2026-12-30",
+      "iso": "2026-12-30T12:04:00+03:00",
+      "excerpt": "Codex Cloud erişimi bulunan uygun planlardaki kullanıcılar SwiftUI tabanlı arayüzleri tarayıcıda deneyebiliyor. Önizleme, uygulamayı derleyip imzalamanın veya cihaza yüklemenin yerini almıyor.",
+      "image": "/assets/magazine/codex-cloud-iphone-preview-9to5mac.jpg"
+    },
+    {
+      "id": "samsung-isocell-hpu-200mp-sensor-seri-uretim",
+      "title": "Samsung ISOCELL HPU: 200 MP sensör 1/1,1 inç boyutuyla seri üretimde",
+      "url": "/samsung-isocell-hpu-200mp-sensor-seri-uretim/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2026-12-30",
+      "iso": "2026-12-30T12:03:00+03:00",
+      "excerpt": "Samsung’un ISOCELL HPU sensörü 0,7 mikrometre pikselleri ve 1/1,1 inç optik formatıyla seri üretimde. Bu teknik bilgiler belirli bir telefonun kamerasını veya fotoğraf kalitesini doğrulamıyor.",
+      "image": "/assets/magazine/samsung-isocell-hpu-official.jpg"
+    },
+    {
+      "id": "moore-threads-mtt-s6000-ai-hizlandirici-musa-2026",
+      "title": "Moore Threads MTT S6000’i tanıttı: ürün hedefi ve belirsiz kalan noktalar",
+      "url": "/moore-threads-mtt-s6000-ai-hizlandirici-musa-2026/",
+      "category": "bilgisayar",
+      "categoryLabel": "Bilgisayar",
+      "date": "2026-12-30",
+      "iso": "2026-12-30T12:02:00+03:00",
+      "excerpt": "Moore Threads, MTT S6000’i büyük yapay zekâ modellerinin eğitimi ve çıkarımı için konumlandırıyor. Şirket müşteri görüşmelerinden söz ediyor; bağımsız performans ve satış geliri henüz açıklanmadı.",
+      "image": "/assets/magazine/moore-threads-ai-servers-cc-by.jpg"
+    },
+    {
+      "id": "lg-gram-pro-2027-17-inc-rtx-5060-ces",
+      "title": "LG, 1,57 kg’lık RTX 5060’lı 17 inç gram Pro’yu CES 2027’de gösterecek",
+      "url": "/lg-gram-pro-2027-17-inc-rtx-5060-ces/",
+      "category": "bilgisayar",
+      "categoryLabel": "Bilgisayar",
+      "date": "2026-12-30",
+      "iso": "2026-12-30T12:01:00+03:00",
+      "excerpt": "LG’nin 2027 gram Pro duyurusunda 17, 16 ve 14 inç modeller bulunuyor. Fiyat, Türkiye satış tarihi ve bağımsız pil ya da performans sonuçları açıklanmış değil.",
+      "image": "/assets/magazine/lg-gram-pro-2027-official.jpg"
+    },
     {
       "id": "cin-ayakli-robot-ihracat-kontrolleri-yururluge-girdi",
       "title": "Çin’in ayaklı robot ihracat kontrolleri yürürlüğe girdi: kapsamı ne?",
