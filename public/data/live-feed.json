@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T18:58:01+03:00",
+  "updatedAt": "2026-12-29T19:12:15+03:00",
   "items": [
+    {
+      "id": "google-deepmind-ai-ajanlari-eylem-oncesi-guvenlik-denetimi",
+      "title": "Google DeepMind, AI ajanlarının eylemlerini çalıştırmadan önce denetliyor",
+      "url": "/google-deepmind-ai-ajanlari-eylem-oncesi-guvenlik-denetimi/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2026-12-29",
+      "iso": "2026-12-29T19:15:00+03:00",
+      "excerpt": "Yeni güvenlik katmanı komutları, bağlantıları ve dosya işlemlerini yürütmeden önce kurallarla ve sınırlı AI kontrolleriyle inceliyor. Google’ın test sonuçları neyi gösteriyor, neyi göstermiyor?",
+      "image": "/assets/magazine/deepmind-agent-security-layers.jpg"
+    },
     {
       "id": "samsung-hw-q1000j-2027-soundbar-13-2-4-kanal",
       "title": "Samsung HW-Q1000J’yi duyurdu: 13.2.4 kanal ve çift subwoofer ne getiriyor?",
