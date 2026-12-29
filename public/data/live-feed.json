@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-29T19:12:15+03:00",
+  "updatedAt": "2026-12-29T19:19:52+03:00",
   "items": [
     {
-      "id": "google-deepmind-ai-ajanlari-eylem-oncesi-guvenlik-denetimi",
-      "title": "Google DeepMind, AI ajanlarının eylemlerini çalıştırmadan önce denetliyor",
-      "url": "/google-deepmind-ai-ajanlari-eylem-oncesi-guvenlik-denetimi/",
-      "category": "yapay-zeka",
-      "categoryLabel": "Yapay Zekâ",
+      "id": "cin-ayakli-robot-ihracat-kontrolleri-yururluge-girdi",
+      "title": "Çin’in ayaklı robot ihracat kontrolleri yürürlüğe girdi: kapsamı ne?",
+      "url": "/cin-ayakli-robot-ihracat-kontrolleri-yururluge-girdi/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
       "date": "2026-12-29",
-      "iso": "2026-12-29T19:15:00+03:00",
-      "excerpt": "Yeni güvenlik katmanı komutları, bağlantıları ve dosya işlemlerini yürütmeden önce kurallarla ve sınırlı AI kontrolleriyle inceliyor. Google’ın test sonuçları neyi gösteriyor, neyi göstermiyor?",
-      "image": "/assets/magazine/deepmind-agent-security-layers.jpg"
+      "iso": "2026-12-29T20:00:00+03:00",
+      "excerpt": "Çin, belirli yüksek performanslı ayaklı robotları, eklemleri, yazılım ve teknolojileri ihracat lisansı kapsamına aldı. Düzenleme tüm robotları yasaklamıyor.",
+      "image": "/assets/magazine/svan-m2-quadruped-robot.jpg"
     },
     {
       "id": "samsung-hw-q1000j-2027-soundbar-13-2-4-kanal",
