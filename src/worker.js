@@ -117,9 +117,8 @@ const DYNAMIC_HEAD = `
 .acartechs-news-feed article:hover a,.acartechs-trending-list a:hover{transform:translateY(-2px)}
 .acartechs-fresh-pill{display:none!important}
 .acartechs-topbar,.acartechs-nav,.acartechs-nav-list,.acartechs-nav-list>.menu-item{position:relative;z-index:40}
-.nav{box-sizing:border-box;justify-content:center;gap:8px 14px;flex-wrap:wrap;min-width:0;overflow:visible}
-.nav a{flex:0 0 auto}
-@media(max-width:640px){.nav{justify-content:flex-start;gap:6px 10px}}
+@media(min-width:1024px){.nav{box-sizing:border-box;display:flex;justify-content:space-between;flex-wrap:nowrap;overflow:visible;min-width:0;gap:2px;font-size:13px}.nav>a{flex:0 0 auto;gap:4px;padding:10px 3px}.nav .nav-icon{width:17px;height:17px}.nav>a[href="/marketpos/"]{margin-left:4px;background:#ecfdf5;color:#047857;box-shadow:inset 0 0 0 1px #a7f3d0}.nav>a[href="/marketpos/"]:hover,.nav>a[href="/marketpos/"].active{background:#d1fae5;color:#047857;box-shadow:inset 0 0 0 1px #10b981}}
+@media(max-width:1023px){.nav{box-sizing:border-box;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;white-space:nowrap;gap:7px;min-width:0}.nav::-webkit-scrollbar{display:none}}
 .acartechs-nav-list .sub-menu{position:absolute;z-index:60!important}
 .acartechs-login-modal,.acartechs-modal-card{z-index:10050!important}
 .acartechs-arcade-banner,.acartechs-arcade-thumb,.acartechs-arcade-banner-cta{position:relative;z-index:8}
