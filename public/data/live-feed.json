@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-31T23:05:16+03:00",
+  "updatedAt": "2026-12-31T23:23:49+03:00",
   "items": [
+    {
+      "id": "lg-onspire-ces-2027-arac-ici-yapay-zeka-cozumleri",
+      "title": "LG, Onspire ile araç içi yapay zekâ çözümlerini tek çatı altında topladı",
+      "url": "/lg-onspire-ces-2027-arac-ici-yapay-zeka-cozumleri/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2026-12-31",
+      "iso": "2026-12-31T23:16:00+03:00",
+      "excerpt": "LG Onspire; algılama, işlem, bağlantı, ekran ve yapay zekâ yazılımını otomobil üreticilerine yönelik bir sistem yaklaşımında birleştiriyor. CES’teki gösterim davetli müşterilerle sınırlı; seri üretim takvimi açıklanmadı.",
+      "image": "/assets/magazine/lg-onspire-ces-2027.jpg"
+    },
+    {
+      "id": "doogee-ces-2027-yedi-genis-ekranli-telefon",
+      "title": "DOOGEE, CES 2027’de 5,26–7,45 inç arası yedi geniş ekranlı telefonu gösterecek",
+      "url": "/doogee-ces-2027-yedi-genis-ekranli-telefon/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2026-12-31",
+      "iso": "2026-12-31T23:15:00+03:00",
+      "excerpt": "Wide ailesi; küçük Wide Mini’den 7,45 inçlik Wide Ace Pro’ya kadar farklı ekran oranları sunuyor. DOOGEE modelleri CES’te tanıtacak, ancak fiyat ve satış takvimi açıklanmış değil.",
+      "image": "/assets/magazine/doogee-wide-series-ces-2027.jpg"
+    },
+    {
+      "id": "khadas-vim-5-block-sesle-uygulama-ces-2027",
+      "title": "Khadas, sesle uygulama taslağı çıkaran VIM 5 Block’u CES’te gösterecek",
+      "url": "/khadas-vim-5-block-sesle-uygulama-ces-2027/",
+      "category": "bilgisayar",
+      "categoryLabel": "Bilgisayar",
+      "date": "2026-12-31",
+      "iso": "2026-12-31T23:14:00+03:00",
+      "excerpt": "4,7 inç dokunmatik ekranlı VIM 5 Block, sesle tarif edilen uygulamayı cihaz üzerinde denemeyi hedefliyor. Khadas, çalışan prototipi CES 2027’de sergileyecek; fiyat ve satış ayrıntıları henüz yok.",
+      "image": "/assets/magazine/khadas-vim5-block-ces-2027.jpg"
+    },
     {
       "id": "honor-tablet-x10-note-cinde-satisa-cikti-75-inc-5g",
       "title": "HONOR Tablet X10 Note Çin’de satışa çıktı: 7,5 inç ekran ve 5G",
