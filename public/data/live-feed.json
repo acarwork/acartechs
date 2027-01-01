@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T21:16:39+03:00",
+  "updatedAt": "2027-01-01T21:24:15+03:00",
   "items": [
     {
       "id": "samsung-ces-2027-ai-companion-bilinenler-belirsizler",
@@ -11,6 +11,17 @@
       "iso": "2027-01-01T21:25:00+03:00",
       "excerpt": "Samsung, 4 Ocak’taki The First Look 2027’de yeni bir AI companion tanıtacağını söylüyor. Ürünün türü, cihaz desteği, fiyatı ve Türkiye erişimi henüz açıklanmadı.",
       "image": "/assets/magazine/samsung-first-look-2027-ai-companion.jpg"
+    },
+    {
+      "id": "playstation-plus-ocak-2027-oyunlari-ghost-yotei-legends-ayri-deneyim",
+      "title": "PS Plus Ocak 2027 oyunları açıklandı: Ghost of Yōtei Legends ana oyun değil",
+      "url": "/playstation-plus-ocak-2027-oyunlari-ghost-yotei-legends-ayri-deneyim/",
+      "category": "oyun",
+      "categoryLabel": "Oyun",
+      "date": "2027-01-01",
+      "iso": "2027-01-01T21:24:00+03:00",
+      "excerpt": "Sony, Ocak 2027 PlayStation Plus seçkisine dört oyun ekliyor. Ghost of Yōtei Legends’ın ana oyundan ayrı olduğu, platformlar ve son tarihlerle birlikte.",
+      "image": "/assets/magazine/playstation-plus-january-2027-games.jpg"
     },
     {
       "id": "android-12-kuantum-sonrasi-ag-korumasi-ocak-2027",
