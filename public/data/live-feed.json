@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T20:59:13+03:00",
+  "updatedAt": "2027-01-01T21:07:32+03:00",
   "items": [
+    {
+      "id": "android-12-kuantum-sonrasi-ag-korumasi-ocak-2027",
+      "title": "Android 12 ve üzeri cihazlara kuantum-sonrası bağlantı koruması geliyor: Ne değişecek?",
+      "url": "/android-12-kuantum-sonrasi-ag-korumasi-ocak-2027/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2027-01-01",
+      "iso": "2027-01-01T21:15:00+03:00",
+      "excerpt": "Google, desteklenen Android 12 ve üzeri cihazlarda uygulama bağlantıları için hibrit kuantum-sonrası TLS yöntemini ocak boyunca dağıtmayı planlıyor. Sunucu ve uygulama desteği de gerekiyor.",
+      "image": "/assets/magazine/android-quantum-resistant-network-2027.webp"
+    },
     {
       "id": "android-gelistirici-dogrulamasi-ocak-2027-kuresel-yayilim",
       "title": "Android geliştirici doğrulaması ocakta küresel yayılıma başlıyor: Türkiye’de ne değişecek?",
