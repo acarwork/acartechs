@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T21:07:32+03:00",
+  "updatedAt": "2027-01-01T21:16:39+03:00",
   "items": [
+    {
+      "id": "samsung-ces-2027-ai-companion-bilinenler-belirsizler",
+      "title": "Samsung, CES 2027’de yeni bir “AI companion” tanıtacak: Neler biliniyor?",
+      "url": "/samsung-ces-2027-ai-companion-bilinenler-belirsizler/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-01",
+      "iso": "2027-01-01T21:25:00+03:00",
+      "excerpt": "Samsung, 4 Ocak’taki The First Look 2027’de yeni bir AI companion tanıtacağını söylüyor. Ürünün türü, cihaz desteği, fiyatı ve Türkiye erişimi henüz açıklanmadı.",
+      "image": "/assets/magazine/samsung-first-look-2027-ai-companion.jpg"
+    },
     {
       "id": "android-12-kuantum-sonrasi-ag-korumasi-ocak-2027",
       "title": "Android 12 ve üzeri cihazlara kuantum-sonrası bağlantı koruması geliyor: Ne değişecek?",
