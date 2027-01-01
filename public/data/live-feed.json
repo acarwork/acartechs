@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T20:47:29+03:00",
+  "updatedAt": "2027-01-01T20:59:13+03:00",
   "items": [
+    {
+      "id": "android-gelistirici-dogrulamasi-ocak-2027-kuresel-yayilim",
+      "title": "Android geliştirici doğrulaması ocakta küresel yayılıma başlıyor: Türkiye’de ne değişecek?",
+      "url": "/android-gelistirici-dogrulamasi-ocak-2027-kuresel-yayilim/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2027-01-01",
+      "iso": "2027-01-01T21:10:00+03:00",
+      "excerpt": "Google, Android geliştirici doğrulamasını Ocak 2027’de yeni ülke ve kurulum kaynaklarına kademeli genişletiyor. Türkiye için kesin tarih açıklanmadı; APK yükleme tamamen kalkmıyor.",
+      "image": "/assets/magazine/android-developer-verification-global-rollout-2027.webp"
+    },
     {
       "id": "tcl-ces-2027-115-inc-sqd-mini-led-tv-monitor",
       "title": "TCL, CES 2027’de 115 inç SQD-Mini LED TV ve yeni monitörünü gösterecek",
