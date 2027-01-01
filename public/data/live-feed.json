@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T21:24:15+03:00",
+  "updatedAt": "2027-01-01T21:40:42+03:00",
   "items": [
+    {
+      "id": "doogee-tab-g3-g4-ces-2027-7-inc-868-inc-4g",
+      "title": "DOOGEE, CES 2027’de 7 ve 8,68 inç Tab G3 ile Tab G4’ü gösterecek",
+      "url": "/doogee-tab-g3-g4-ces-2027-7-inc-868-inc-4g/",
+      "category": "mobil",
+      "categoryLabel": "Mobil",
+      "date": "2027-01-01",
+      "iso": "2027-01-01T21:40:00+03:00",
+      "excerpt": "DOOGEE’nin küçük tabletlerinden Tab G3 7 inç, Tab G4 8,68 inç ekran ve şirketin duyurusuna göre bağımsız 4G LTE bağlantısı sunacak. Fiyat ve temel donanım ayrıntıları henüz yok.",
+      "image": "/assets/magazine/doogee-tab-g3-g4-ces-2027.jpg"
+    },
     {
       "id": "samsung-ces-2027-ai-companion-bilinenler-belirsizler",
       "title": "Samsung, CES 2027’de yeni bir “AI companion” tanıtacak: Neler biliniyor?",
