@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2027-01-01T21:40:42+03:00",
+  "updatedAt": "2027-01-02T23:32:17+03:00",
   "items": [
+    {
+      "id": "lg-innotek-robot-kamera-palm-kamera-sensor-ces-2027",
+      "title": "LG Innotek, CES 2027’de robot kamerası, avuç içi kamerası ve dokunsal el gösterecek",
+      "url": "/lg-innotek-robot-kamera-palm-kamera-sensor-ces-2027/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-02",
+      "iso": "2027-01-02T23:22:00+03:00",
+      "excerpt": "LG Innotek robotlar için kamera, çoklu sensör modülü ve dokunma algılayan el çözümlerini tanıtacak. Bunlar tamamlanmış ev robotları değil, farklı üreticilerin sistemlerine yönelik bileşenler.",
+      "image": "/assets/magazine/lg-innotek-physical-ai-ces-2027.webp"
+    },
+    {
+      "id": "lg-display-97-inc-oled-panel-ces-2027-parlaklik-iddiasi",
+      "title": "LG Display, CES 2027’de 97 inç OLED panelini gösterecek: yüzde 140 parlaklık iddiası",
+      "url": "/lg-display-97-inc-oled-panel-ces-2027-parlaklik-iddiasi/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-02",
+      "iso": "2027-01-02T23:21:00+03:00",
+      "excerpt": "LG Display yeni 97 inç OLED TV panelini CES 2027’de sergileyecek. Yüzde 140 parlaklık artışı şirketin önceki nesille karşılaştırması; TV modeli, nit değeri ve fiyat açıklanmadı.",
+      "image": "/assets/magazine/lg-display-97-inch-oled-ces-2027.webp"
+    },
+    {
+      "id": "agility-robotics-digit-5-ces-2027-prototip-demo",
+      "title": "Agility Robotics, Digit 5’i CES 2027’de ilk kez halka gösterecek: robot hâlâ prototip",
+      "url": "/agility-robotics-digit-5-ces-2027-prototip-demo/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-02",
+      "iso": "2027-01-02T23:20:00+03:00",
+      "excerpt": "Digit 5’in CES’teki canlı gösterimleri robotun yeni yeteneklerine ilk bakışı sunacak. Agility ürünün prototip olduğunu belirtiyor; erken erişim ve genel satış takvimi şirket hedefi, kesin tarih değil.",
+      "image": "/assets/magazine/agility-digit-5-ces-2027.webp"
+    },
     {
       "id": "doogee-tab-g3-g4-ces-2027-7-inc-868-inc-4g",
       "title": "DOOGEE, CES 2027’de 7 ve 8,68 inç Tab G3 ile Tab G4’ü gösterecek",
