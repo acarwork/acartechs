@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2027-01-02T23:49:37+03:00",
+  "updatedAt": "2027-01-03T00:12:17+03:00",
   "items": [
+    {
+      "id": "reolink-ces-2027-custom-ai-detection-foldcam-argus",
+      "title": "Reolink, CES 2027’de abonesiz AI algılama ve katlanabilir kamera ön izlemesi yapacak",
+      "url": "/reolink-ces-2027-custom-ai-detection-foldcam-argus/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-03",
+      "iso": "2027-01-03T00:12:00+03:00",
+      "excerpt": "Şirket, Custom AI Detection, FoldCam ve güneş panelli yeni Argus kamerasını fuarda gösterecek. Model uyumluluğu, görüntü çözünürlüğü, fiyat ve Türkiye satış planı henüz açıklanmadı.",
+      "image": "/assets/magazine/reolink-ces-2027-custom-ai-foldcam.png"
+    },
+    {
+      "id": "bmw-elektrikli-m3-ces-2027-850-hp-650-km-on-degerler",
+      "title": "BMW elektrikli M3’ü CES 2027’de tanıtacak: 850 hp ve 650 km menzil ön değerleri",
+      "url": "/bmw-elektrikli-m3-ces-2027-850-hp-650-km-on-degerler/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-03",
+      "iso": "2027-01-03T00:11:00+03:00",
+      "excerpt": "BMW’nin açıklamasına göre dört motorlu yeni M3 yaklaşık 850 hp, 1.200 Nm ve 100 kWh’ı aşan batarya taşıyacak. Yaklaşık 650 km WLTP menzili ön değer; seri üretim tarihi, fiyat ve Türkiye planı açıklanmadı.",
+      "image": "/assets/magazine/bmw-electric-m3-ces-2027.jpg"
+    },
+    {
+      "id": "new-york-raise-act-yapay-zeka-guvenlik-yasasi-kimi-kapsiyor",
+      "title": "New York’un RAISE Act yasası yürürlüğe girdi: Hangi yapay zekâ şirketleri kapsama giriyor?",
+      "url": "/new-york-raise-act-yapay-zeka-guvenlik-yasasi-kimi-kapsiyor/",
+      "category": "yapay-zeka",
+      "categoryLabel": "Yapay Zekâ",
+      "date": "2027-01-03",
+      "iso": "2027-01-03T00:10:00+03:00",
+      "excerpt": "1 Ocak’ta yürürlüğe giren RAISE Act, her sohbet botuna değil; kanundaki hesaplama eşiğini aşan temel model geliştiricilerine ve 500 milyon doların üzerindeki büyük geliştiricilere yönelik. Yasa güvenlik çerçevesi, şeffaflık ve olay bildirim",
+      "image": "/assets/magazine/new-york-raise-act-ai-safety-2027.png"
+    },
     {
       "id": "samsung-c-lab-ces-2027-startuplar-ai-robotik-saglik",
       "title": "Samsung C-Lab, CES 2027’de yapay zekâ ve robotik alanından 15 girişimi sergileyecek",
