@@ -82,7 +82,7 @@ ARTICLES = [
         "image": "/assets/magazine/lg-innotek-physical-ai-ces-2027.webp",
         "width": 1132, "height": 1440,
         "alt": "LG Innotek’in CES 2027 fiziksel yapay zekâ duyurusundaki robot görüş modülü ve robot eli tanıtım görseli",
-        "caption": 'Görsel: <a href="https://www.prnewswire.com/news-releases/lg-innotek-to-unveil-innovative-solutions-for-the-physical-ai-era-at-ces-2027-302975173.html" target="_blank" rel="noopener">LG Innotek / PR Newswire</a>.',
+        "caption": 'Resmî tanıtım görseli: <a href="https://www.prnewswire.com/news-releases/lg-innotek-to-unveil-innovative-solutions-for-the-physical-ai-era-at-ces-2027-302975173.html" target="_blank" rel="noopener">LG Innotek / PR Newswire</a>.',
         "aside": [("Hangi robot parçaları tanıtılacak?", "#parts"), ("Sensör füzyonu ne işe yarıyor?", "#sensing"), ("Robot eli nesneyi nasıl kavrıyor?", "#hand"), ("Tam ürün mü, bileşen mi?", "#scope")],
         "sources": [
             ("LG Innotek — CES 2027 fiziksel AI çözümleri", "https://lgcorp.com/media/release/30944"),
