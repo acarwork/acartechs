@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2027-01-02T23:32:17+03:00",
+  "updatedAt": "2027-01-02T23:49:37+03:00",
   "items": [
+    {
+      "id": "samsung-c-lab-ces-2027-startuplar-ai-robotik-saglik",
+      "title": "Samsung C-Lab, CES 2027’de yapay zekâ ve robotik alanından 15 girişimi sergileyecek",
+      "url": "/samsung-c-lab-ces-2027-startuplar-ai-robotik-saglik/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-02",
+      "iso": "2027-01-02T23:49:00+03:00",
+      "excerpt": "Las Vegas’taki C-Lab alanında AI, robotik ve dijital sağlık girişimleri yer alacak. NanoForge AI, Glucofit ve ReboStep örneklerinin CES’te tanıtılması ticari yaygınlık veya klinik kanıt anlamına gelmiyor.",
+      "image": "/assets/magazine/samsung-c-lab-ces-2027.jpg"
+    },
+    {
+      "id": "samsung-display-qd-oled-1100hz-ces-2027",
+      "title": "Samsung Display, 1.100 Hz QD-OLED panelini CES 2027’de gösterecek",
+      "url": "/samsung-display-qd-oled-1100hz-ces-2027/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-02",
+      "iso": "2027-01-02T23:48:00+03:00",
+      "excerpt": "27 inç panelin yüksek çözünürlük modunda 600 Hz, yüksek yenileme modunda 1.100 Hz sunduğu açıklanıyor. Samsung Display panel üreticisi; hangi markanın bunu satışa sunacağı henüz belli değil.",
+      "image": "/assets/magazine/samsung-display-qd-oled-ces-2027.jpg"
+    },
+    {
+      "id": "asus-rog-oled-oyun-monitoru-750hz-ces-2027",
+      "title": "ASUS ROG’un OLED monitörleri 750 Hz’e HD modda ulaşıyor",
+      "url": "/asus-rog-oled-oyun-monitoru-750hz-ces-2027/",
+      "category": "teknoloji",
+      "categoryLabel": "Teknoloji",
+      "date": "2027-01-02",
+      "iso": "2027-01-02T23:47:00+03:00",
+      "excerpt": "ASUS’un CES 2027 için duyurduğu XG27AQDNG Gen2, QHD’de 400 Hz, Full HD’de 520 Hz ve HD’de 750 Hz’e kadar çalışacak. Bu değerler üretici verisi; fiyat ve Türkiye çıkış tarihi açıklanmadı.",
+      "image": "/assets/magazine/asus-rog-oled-xg27aqdng-gen2-ces-2027.png"
+    },
     {
       "id": "lg-innotek-robot-kamera-palm-kamera-sensor-ces-2027",
       "title": "LG Innotek, CES 2027’de robot kamerası, avuç içi kamerası ve dokunsal el gösterecek",
